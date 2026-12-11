@@ -1,0 +1,5 @@
+# macOS folder metadata
+.DS_Store
+
+# Raw TDX ticket export: full ticket descriptions, not for publishing
+pi-qwen4-uncat/tickets_noservicedefined.jsonl

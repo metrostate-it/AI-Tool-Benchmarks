@@ -1,0 +1,798 @@
+ticket_id	category	reason
+20442559	DOC	Create KB article for CF/RF technology support
+20448220	HW	Evaluate 2-in-1 laptop for a faculty member
+20449593	LOG	Student cannot log in to thin clients
+20449648	THN	Multi-step thin client config-group upgrade
+20442872	CLS	Extend-display script for Hy-Flex instructor stations
+20449498	SW	Allow popups for testing site on VDI browser
+20449587	LOG	Student cannot log in to thin clients after reset
+20449638	ACC	Adobe employee account cleanup/federation
+20447435	ACC	Alumni temporary access to student email
+20448373	REC	Monthly admin access review
+20447399	OSL	Custom Windows login screen per cyber classroom station
+20446092	CLS	Remote access for digital signage computers
+20449646	THN	Two-step thin client upgrade
+20449044	OSL	Win10 2004 machine still reporting to SCCM
+20449408	THN	Multi-step thin client upgrade and location check
+20449407	THN	Locate thin client to plan upgrade path
+20449063	SW	Software inventory before rebuilding forensic PC
+20449387	THN	Thin client upgrade in NM L105
+20449386	THN	Thin client config-group upgrade
+20449689	HW	Replace credit card terminal at Gateway Services
+20449494	BDG	New student ID card
+20448443	REC	Monthly vulnerability management
+20448789	OSL	Windows 11 22H2 end-of-life remediation
+20446951	DOC	Endpoint Support KB review
+20449649	THN	Three-step thin client upgrade
+20449072	ACC	Admin access to SoftDocs
+20448209	HW	Fall 2026 recycling inventory tracking
+20447779	DOC	Customize dashboard CSV export/report
+20449704	THN	Update thin client tags in Wyse management
+20449371	DOC	Website/social media TDX form text changes
+20449582	THN	Upgrade SEC 121 thin clients
+20449692	BDG	New student ID badge
+20449472	THN	Upgrade thin clients to ThinOS 10
+20448518	REC	Monthly 911 endpoint location certification
+20449378	CLS	SJH 252 touch panel unpaired from Zoom Room
+20449657	REC	Monthly vulnerability management
+20449573	CLS	Digital signage offline
+20449626	BDG	ID badge for new StarID
+20449614	CLS	Routine classroom checks
+20449589	LOG	Student thin client login fixed by password reset
+20441433	OSL	Extend screen timeout on CAR computer
+20448707	NET	Open port 1433 between servers
+20449421	NET	Server access to Keywatcher
+20448574	OSL	Lock down iPads with Jamf
+20440292	DOC	Employee accommodation process project
+20449376	ACC	Add new student employee to TDX groups
+20447349	DOC	Fix routing of emergency preparedness TDX form
+20448790	OSL	Windows 11 22H2 remediation
+20448793	OSL	Windows 11 22H2 remediation
+20448978	THN	Lab thin clients with root cert/802.1X error
+20448989	THN	Thin clients in 205 with root cert error
+20449369	OSL	Rename computer to correct room number
+20448521	DOC	KB write-up on cross-listed course grades
+20449475	BDG	Reprint badge
+20449471	BDG	Lost badge
+20449281	THN	Upgrade Student Center thin clients to 10.x
+20448517	SW	Software for auditorium booth Mac/PCs
+20449397	BDG	Expired badge
+20446320	ACA	LockDown Browser setup for on-campus exam
+20449138	ACA	D2L course copy
+20449388	CLS	Routine classroom checks
+20449375	CLS	SJH 250 conference room panel/Zoom issue
+20448791	OSL	Windows 11 22H2 remediation
+20449274	LOG	Student password reset help
+20449273	CLS	Routine classroom checks
+20449263	DOC	ITSM feedback intake form
+20449257	ACC	Bitwarden access
+20449256	BDG	First badge
+20449139	CLS	Routine classroom checks
+20449123	BDG	Worn-out ID replacement
+20449122	BDG	Returning student ID badge
+20449121	BDG	New student ID
+20449120	BDG	Replace old ID card
+20449092	ACC	PSPSC guest accounts for Spring
+20449059	SW	Software install assistance
+20448944	DOC	Update outdated MyMetro KB/service content
+20449060	BDG	New student ID
+20449058	SW	SPSS install on Mac
+20447916	ACC	M365 email/A1 license for student worker
+20448105	ACC	M365 email/A1 license for student worker
+20448258	ACC	Shared drive access
+20448495	ACC	Qualtrics sharing permissions
+20449018	CLS	Routine classroom checks
+20449012	HW	Replace failed desktop in 103
+20448543	OSL	Lab image for desktop
+20448747	OSL	Staff image for laptop
+20448865	ACA	D2L course copy
+20448947	CLS	Routine classroom checks
+20448600	HW	iPad stuck in restore mode
+20448903	BDG	Replacement badge
+20448573	OSL	Win10 22H2 machines to upgrade or retire
+20448899	BDG	First ID
+20448888	BDG	ID badge request
+20448887	BDG	Expired badge replacement
+20448825	BDG	Badge no longer working
+20447489	OSL	Run updates on user laptop
+20448584	ACC	Users lack access to support site login
+20439987	OSL	macOS upgrade Jamf could not push
+20448639	REC	Monthly harvesting maintenance
+20446919	REC	Monthly harvesting maintenance
+20446969	REC	Monthly admin access review
+20447047	REC	Monthly vulnerability management
+20447461	NET	Resize Umbrella DNS virtual appliances
+20448133	ACA	Exam-day LockDown Browser help for faculty
+20448749	BDG	New badge
+20448746	OSL	Staff image for laptop
+20448744	BDG	Reprinted badge
+20448742	CLS	Routine classroom checks
+20448605	REC	Holiday closure message on phone system (recurring holiday task)
+20448438	LOG	HTC student cannot log in to thin clients
+20448564	SW	Loaner laptop software request
+20444534	OSL	Group policy so CF can sign in to laptops over eduroam
+20443278	OSL	Image Surface Pro with staff image
+20448529	OSL	Test staff image on loaner laptop
+20448621	LOG	HTC student cannot log in to thin clients
+20443540	ACA	D2L course reset and copy
+20448557	ACA	Retrieve D2L work from withdrawn student
+20448249	ACC	Adobe account for new employee
+20448520	THN	Check thin client printing and wifi in Mec building
+20448620	LOG	Student printing help on thin clients
+20448619	LOG	Student printing from personal laptop
+20448618	LOG	Student printing help
+20448614	HW	External webcam request
+20448615	HW	External webcam request
+20448566	ACC	Remove former student worker from TDX
+20448599	BDG	Expired badge replacement
+20448596	CLS	Routine classroom checks
+20447124	REC	Monthly 911 endpoint location certification
+20448571	BDG	Reprint lost badge
+20448510	LOG	StarID password not synced on laptop
+20448522	OSL	Staff image for laptop
+20448540	BDG	Reprinted student badge
+20448304	THN	Arrange thin clients in SEC 121
+20448445	ACC	Assign Power BI Pro license
+20448437	CLS	Routine classroom checks
+20447028	OSL	Set up MacBook for film editing
+20448213	ACA	D2L course copies
+20448042	CLS	Temporary remote attendance setup in classroom
+20448025	ACA	D2L embedded video not working
+20448023	ACA	D2L grade items split for grad/undergrad
+20448021	ACC	Add student worker to AD group
+20447925	NET	PHP vulnerability question
+20447913	ACC	Add student worker to AD group
+20445886	DOC	Room KB article for FH L119
+20441902	OSL	Upgrade unsupported macOS
+20448293	THN	Verify thin client logins in 205, replace keyboards
+20448292	CLS	Troubleshoot Extron control panel in classroom 108
+20448289	CLS	Routine classroom checks
+20448233	SW	Install instructor software
+20448272	HW	Release retired Apple assets from ASM/Jamf
+20448248	ACC	Adobe account for new employee
+20447066	NET	Allow iPad MAC addresses on Metro_Legacy wifi
+20447200	OSL	Test login on DBA laptops
+20448104	ACC	Webex account activation
+20448103	ACC	Webex account activation
+20448185	SW	Accessibility help for dark background in PowerPoint
+20448183	CLS	Routine classroom checks
+20448142	BDG	First badge
+20448140	ACA	Enable LockDown Browser/Monitor for Spring courses
+20448071	LOG	Student wrong-password login and printing help
+20448070	LOG	Student scanning and printing help
+20448064	LOG	Student password reset and web print help
+20448062	CLS	Routine classroom checks
+20447112	ACA	Classroom setup for DBA exam
+20445796	HW	Cell phone upgrade exchange
+20445797	HW	Recover cell phone from departing user
+20439989	OSL	Manual macOS upgrade
+20447915	ACC	Student worker access to ID card printer group
+20448015	BDG	New badge
+20448012	BDG	New ID
+20447468	LOG	Change lab printer screen option to Release
+20447605	CLS	Room technology orientation for presenter
+20447924	CLS	Routine classroom checks
+20444040	NET	Cannot connect to eduroam
+20447893	BDG	Nursing badge
+20447862	BDG	Returning student ID badge
+20443924	OSL	Schedule Dell Command Update via SCCM
+20447005	CLS	Room technology demonstration for conference
+20445349	REC	Monthly admin access review
+20445882	CLS	Fix L119 IVS decoder cameras and audio
+20447736	BDG	New badge
+20447727	CLS	Routine classroom checks
+20444973	REC	Monthly vulnerability management
+20447692	ACC	Student requesting re-enabled Outlook access
+20447603	HW	Test laptops on docking stations
+20447600	BDG	New student ID card
+20447478	CLS	Owl setup for class in H2200
+20447414	HW	Poster printer setup and laptop cart lock
+20447477	HW	Set up computer at UED front desk
+20447454	HW	Laptop returned at employee separation
+20447449	ACA	D2L quiz integrity, LockDown Browser and Turnitin consult
+20447318	ACA	D2L quiz visibility for students
+20447411	OSL	Student loaner laptops imaged and updated
+20445884	HW	Update asset inventory for office move
+20447387	BDG	New ID
+20447368	LOG	Student printing and printer login help
+20446971	ACC	CAP server access for new director
+20447022	NET	Update .NET on iPaaS server for proxy upgrade
+20447365	CLS	Routine classroom checks
+20447097	ACA	D2L content module locked for students
+20447267	CLS	Routine classroom checks
+20447247	LOG	Student password reset for thin client and printer
+20447233	OSL	Student loaner laptops imaged and updated
+20447217	BDG	Replace old badge
+20442276	CLS	Temporary Owl setup in UED conference room
+20447153	LOG	Student web print walkthrough
+20447152	CLS	Routine classroom checks
+20445080	REC	Monthly 911 endpoint location certification
+20447139	BDG	Replacement badge
+20447109	ACA	Review D2L quiz settings for midterm
+20447054	OSL	Student loaner laptops imaged and updated
+20447051	OSL	Student loaner laptops imaged and updated
+20447037	HW	Replace faulty thin client mouse
+20444423	ACA	Feedback on new D2L content experience
+20441295	NET	Create table in METREP analytics database
+20446715	SW	Office install problem on personal computer
+20446704	BDG	Delete misprinted RFID card for reuse
+20446470	ACA	D2L assistance for DSCI course
+20446738	ACC	Staff-only listserv question
+20447020	OSL	Student loaner laptops imaged and returned
+20447025	CLS	Routine classroom checks
+20447014	HW	Replace faulty thin client mice
+20446876	ACA	Merge D2L course sections
+20446832	CLS	Routine classroom checks
+20446831	CLS	Routine classroom checks with AV power fixes
+20445716	HW	Prepare printers and laptops for HLC visit
+20446748	ACC	Adobe account for staff
+20446708	ACC	Remove former student employee TDX access
+20446742	BDG	Damaged badge replacement
+20446690	BDG	Badge reprint after RFID mismatch
+20446668	HW	Change Verizon cost center for cell line
+20446665	BDG	Expired card
+20446656	BDG	Faculty ID for former student
+20446583	OSL	Student loaner laptops cleaned and updated
+20446579	ACA	D2L new shell, course copy and enrollments
+20444702	SW	Microsoft Bookings setup help
+20445970	ACC	Add student worker to employee group
+20446034	OSL	Student loaner laptops imaged and returned
+20446150	ACA	D2L course copy and gradebook updates
+20446151	ACC	Enable employee email for student worker
+20446188	ACC	TDX access for new HR staff
+20446207	ACA	Question on D2L shells for PLA/SDIS courses
+20446309	ACC	Force password reset on fraudulent StarID
+20446540	CLS	Routine classroom checks
+20445475	THN	Auto sign-in thin clients to MyLab-MEC pool
+20446455	BDG	Nursing badge
+20446428	BDG	Nursing badge
+20446426	BDG	Nursing badge
+20446415	LOG	Student printer paper-size help
+20446413	HW	Replace faulty lab keyboard
+20446412	CLS	Routine classroom checks
+20446410	CLS	Routine classroom checks noting missing Acrobat
+20446408	CLS	Routine classroom checks
+20446065	DOC	Fix field access and text on automated HR form
+20446384	BDG	Second ID request
+20446370	BDG	New student ID
+20445984	LOG	Student D2L login error (EPPN)
+20446356	BDG	Lost badge
+20444785	CLS	Configure ShareLink Pro room sharing
+20446182	ACC	Adobe account for new HR employee
+20446324	BDG	Lost badge
+20446306	BDG	First ID badge
+20442298	ACC	Read/write access to DHCP server
+20445092	NET	Phone jack install
+20440137	NET	Connect EMT training mannequin to wifi
+20443936	NET	Azure group sync not populating IVS groups
+20443942	NET	Group-membership scripts for door access
+20445409	NET	Open firewall ports on script server
+20446143	OSL	Student loaner laptops cleaned and imaged
+20446155	ACA	D2L support during staffing emergency
+20446130	BDG	Lost badge
+20445978	SW	Student cannot download Microsoft Project
+20446110	BDG	ID replacement not working on printer
+20440074	OSL	Mac lifecycle replacement planning
+20446028	CLS	Routine classroom checks
+20446027	OSL	Laptop imaging completed
+20446003	BDG	First ID badge
+20445615	BDG	New student ID
+20445975	LOG	Student identity verification to unblock D2L
+20445983	LOG	Student cannot sign in to email
+20445982	SW	Access Photoshop through Virtual Lab
+20445906	BDG	Faculty badge
+20445904	BDG	Expired card replacement
+20443135	REC	Executive biweekly status feed
+20445856	ACA	D2L content updates for faculty
+20445847	BDG	Lost badge
+20445765	BDG	New student
+20445634	THN	Test reimaged lab thin clients
+20445614	SW	Install M365 Office on new personal computer
+20445087	ACA	D2L gradebook cleanup help
+20444720	DOC	Digital automation (form/workflow) request
+20444549	SW	Install M365 apps for Copilot user (from ticket form fields)
+20445712	LOG	Instructor needs printing help
+20445473	ACA	D2L assignment and gradebook setup help
+20445390	OSL	Student loaner laptop imaged and updated
+20445198	NET	Website blocked by web filter as grayware
+20445310	SW	Kurzweil read-aloud help
+20445613	BDG	Replacement card
+20441629	OSL	TRIO laptop refresh and iPad end-of-life review
+20445065	HW	Prepare AMD try-and-buy test computers
+20445604	CLS	Classroom technology training for visiting instructor
+20445597	ACA	Update D2L lecture content
+20445296	REC	Monthly harvesting maintenance
+20444630	CLS	Room technology and ID card overview meeting
+20445534	BDG	New student ID
+20445533	BDG	New student ID
+20445478	OSL	Create local accounts on nursing laptops
+20445527	BDG	Lost ID card
+20445385	DOC	Send safety-training calendar invites to all faculty
+20444859	SW	Microsoft Project on personal computer
+20445083	HW	Non-working keyboard in SEC 212
+20443136	CLS	M2800 control panel and extended display issue
+20442152	CLS	M2700 classroom station session issue
+20442592	CLS	M1500 projector display settings swapped
+20442153	CLS	M2300 instructor station hangs at Group Policy
+20442029	CLS	M2200 classroom display issue
+20441966	CLS	M2500 black screen and display scaling
+20445514	BDG	Expired ID
+20445505	ACA	D2L assignment due dates and ALEKS questions
+20444929	ACA	Hide D2L course until start date
+20444865	DOC	Outside request to interview IT staff (declined)
+20444852	BDG	Card reader door access question
+20442335	CLS	M1300 control panel projector mapping
+20442590	CLS	Extended display shows no signal
+20443020	CLS	M2400 classroom login hangs
+20442026	CLS	M1900 classroom login freeze
+20442025	CLS	M2100 classroom display issue
+20442022	CLS	M2500 multiple room AV/login issues
+20441964	CLS	M2800/M2500 instructor station issues
+20441954	CLS	M2900 black screen at login
+20441926	CLS	M2600 black screen delays at login
+20445195	ACC	Guest accounts for SCSU class at PSPSC
+20445332	OSL	Staff image laptop
+20439599	HW	Replace library security camera computer
+20443300	ACC	Callback about virtual account
+20445176	LOG	Student signed into instructor account by mistake
+20445442	ACA	D2L discussion group changes
+20444688	ACA	D2L gradebook display settings
+20444594	BDG	Upload ID card cross-reference list
+20445432	SW	Convert Apple Pages document for student
+20445206	OSL	Student loaner laptops imaged and updated
+20445279	ACA	D2L extra credit on discussion
+20445410	BDG	Expired badge for returning student
+20445394	BDG	New student
+20441775	REC	Recurring holiday closure checklist
+20445073	ACA	Reopen past D2L course for students
+20441354	NET	Building network test
+20445314	ACA	D2L discussion link not showing in content
+20445308	ACA	Transfer and update past course content
+20445307	ACA	D2L content link to Kanopy invalid
+20445265	ACA	D2L course setup walkthrough
+20445264	CLS	Room technology follow-up after video problem
+20445262	LOG	Student printing help
+20445259	ACA	Student asks about D2L course not yet open
+20445260	CLS	Follow-up on L210 room technology
+20445254	LOG	Instructor login help on lab station
+20445230	BDG	Nursing badge reprint
+20445218	BDG	Replacement ID
+20445205	OSL	Loaner laptops imaged and updated (generic form title)
+20442511	REC	Monthly vulnerability management
+20442435	REC	Monthly admin access review
+20445177	ACA	D2L new content experience questions
+20445175	ACA	D2L class progress/login history question
+20445174	ACA	Student content access in D2L course
+20445172	ACA	Fix D2L content release dates
+20445171	ACA	Clean up duplicate D2L assignment folders
+20445170	ACA	Help posting D2L video announcement
+20445133	BDG	Expired card
+20443001	ACC	Adobe account for new employee
+20444863	CLS	Classroom technology standby for class start
+20442553	ACC	Adobe Creative Cloud for new faculty
+20445069	BDG	New student
+20445037	BDG	New student
+20444321	ACC	Add student employee to VDI desktops
+20445013	ACA	Student re-enrollment for course access
+20445015	BDG	New student ID
+20444517	OSL	Student loaner laptops imaged for fall
+20444242	CLS	M1700 classroom VM login and app issues
+20442934	CLS	M1300 control panel projector mapping
+20444977	BDG	New student
+20444550	OSL	Student loaner laptops imaged and updated
+20444455	ACC	Copilot license
+20444955	BDG	Lost badge replacement
+20444954	BDG	New student
+20444943	CLS	Routine classroom checks
+20444332	OSL	Student loaner laptops imaged for fall
+20444926	ACA	Create D2L student groups
+20444925	ACA	Create D2L student groups
+20442698	ACA	D2L course setup help from syllabus
+20444908	BDG	New student badge
+20444907	BDG	New student badge
+20444870	OSL	Laptops cleaned and imaged (generic form title)
+20444820	SW	Basic copy/paste help on new laptop
+20444819	ACA	D2L course copy
+20444803	CLS	Routine classroom checks
+20444797	ACA	Export D2L HTML syllabus
+20444699	CLS	Classroom technology help at class start
+20444795	ACA	D2L gradebook exemptions and private discussions
+20444011	ACA	D2L weighted gradebook and discussion setup
+20444777	CLS	Routine classroom checks
+20444770	BDG	First ID badge
+20442603	REC	Monthly 911 endpoint location certification
+20444105	HW	Set up student loaner check-out station in FHL113
+20444098	HW	Set up loaner laptop cabinet in FHL113
+20443907	OSL	Loaner laptops imaged and QC'd
+20442249	ACC	Adobe account for new employee
+20444726	ACA	D2L group private forum visibility
+20444721	ACA	D2L course copy with groups and forums
+20444719	DOC	Digital automation (form/workflow) request
+20444717	BDG	ID card mismatch, reprinted
+20444707	ACA	Zoom co-host setup for accommodation interpreters
+20444682	CLS	Routine classroom checks
+20444668	BDG	First badge
+20444654	LOG	Student sign-in and printing help
+20444641	BDG	First badge
+20444168	DOC	Envisionware usage statistics report
+20443939	HW	Set up dual-monitor workstation in FH 148
+20444582	BDG	New student badge
+20444581	BDG	New student badge
+20444580	BDG	New student
+20444575	BDG	New student ID
+20444574	BDG	First badge
+20444573	BDG	New student ID
+20444567	BDG	New student badge
+20444553	BDG	New student
+20444515	OSL	Student loaner laptop prep (title only)
+20444523	ACA	D2L new content experience student view
+20443130	OSL	Student loaner laptops reimaged
+20444522	ACA	D2L course copy
+20444520	ACA	D2L gradebook item removal
+20444519	ACA	McGraw Hill/ALEKS D2L integration issue
+20444516	ACA	D2L gradebook setup from syllabus
+20439595	ACC	PSPSC guest accounts for Summer
+20444444	BDG	New student ID
+20443918	NET	Configure ShareLink network ports on classroom VLAN
+20444435	ACA	Add Barnes & Noble First Day link in D2L
+20443640	ACA	Student D2L old courses and trainings
+20443935	CLS	Configure FH L106 rooms for Zoom/ShareLink
+20444413	ACA	Zoom breakout room teaching consult
+20444412	ACA	D2L quiz journal and gradebook consult
+20444334	ACA	Reset D2L course shell
+20444373	BDG	New staff badge
+20444355	BDG	New student
+20444294	BDG	New student
+20444293	BDG	New student
+20444292	BDG	New student
+20444291	BDG	New student
+20444290	ACA	Merge D2L course sites
+20444287	ACA	Add D2L Q&A discussions
+20442615	ACC	Copilot license
+20444261	SW	Install XAMPP on student loaner laptop
+20443708	HW	Set up monitors in new office
+20443790	ACA	D2L course design consult
+20444254	BDG	New student
+20444249	BDG	New badge
+20444248	BDG	ID reprint
+20444247	BDG	New student
+20443912	ACA	Use protected Excel sheet in D2L assignment
+20444241	BDG	New student
+20444240	BDG	New student
+20444232	BDG	First ID badge
+20444228	BDG	New student ID
+20444222	BDG	New student badge
+20444220	BDG	New student badge
+20444215	BDG	New student
+20444214	BDG	New student
+20444211	BDG	New student
+20444210	BDG	New student badge
+20444207	BDG	Badge reprint
+20444204	BDG	New badge
+20444201	BDG	New badge
+20444186	BDG	First badge
+20444184	BDG	First badge
+20444183	BDG	First badge
+20444182	BDG	First badge
+20443969	ACA	Respondus LockDown Browser eligibility
+20444181	BDG	First badge
+20444180	BDG	First badge
+20444177	BDG	First badge
+20444176	BDG	First badge
+20444175	BDG	First badge
+20442182	REC	Seasonal service desk hours KB update
+20444083	ACA	Enable Respondus LockDown Browser
+20444039	BDG	Check whether ID card is working
+20444024	ACA	D2L private Q&A discussion
+20444001	BDG	Lost badge
+20443998	BDG	New student ID
+20443997	ACA	D2L personal Q&A setup
+20443996	BDG	New student ID
+20443987	CLS	Routine classroom checks with update errors
+20443982	ACA	Update D2L syllabus and lecture files
+20443979	BDG	First ID
+20443299	ACA	D2L gradebook assistance
+20443968	BDG	First ID badge
+20442056	ACA	D2L setup and grading help for new CF
+20443955	BDG	First ID request
+20443952	ACA	D2L shell for PLA students and course copy
+20443941	ACA	D2L general and personal Q&A setup
+20443940	BDG	First ID request
+20443925	BDG	Replacement ID
+20443420	CLS	M2400 projector tearing and artifacts
+20443902	ACA	Student cannot access D2L courses before open date
+20443885	BDG	First ID
+20443869	ACA	D2L new content experience assignment setup
+20443849	ACA	Replace VoiceThread in D2L course
+20443844	BDG	New student ID
+20443841	ACA	Add provost handouts to D2L courses
+20443831	BDG	First ID request
+20443830	BDG	First ID request
+20443812	ACA	D2L course setup and copy
+20443822	BDG	First ID request
+20443820	BDG	First ID request
+20443802	ACA	Upload syllabi and clean up D2L course
+20443273	HW	Printer moved; update print management and PaperCut
+20443770	ACA	D2L new content experience consult
+20443743	BDG	New student
+20443742	ACA	Set up D2L weekly assignment folders
+20443735	ACA	How to update document in D2L
+20443716	BDG	New student
+20443680	BDG	Badge not working, replaced
+20443662	ACA	D2L course reset and copy
+20443627	CLS	Room 107 check after classroom upgrade
+20443626	CLS	Room 106 check after classroom upgrade
+20443486	CLS	Technology check-in for department meeting room
+20443618	BDG	New student
+20443610	BDG	New student
+20443574	ACA	Add Barnes & Noble First Day link
+20443571	ACA	Add First Day links after course copy
+20443548	BDG	New student
+20443543	BDG	New student
+20441550	NET	New ISRS database tables and warehouse update
+20441674	ACA	Rebuild TaskStream handbook in D2L
+20442915	HW	Headset for library study room
+20442917	ACC	Webex account for extension
+20442935	HW	Student borrowed laptop charger
+20443469	BDG	Replace old ID
+20443468	BDG	First ID
+20443007	ACA	D2L drop-lowest grade setting
+20443438	BDG	New student
+20443435	BDG	New student
+20443026	ACA	D2L custom grade calculation for CompTIA score
+20443424	BDG	First ID request
+20443421	BDG	New student
+20443414	BDG	New student
+20443412	BDG	New student
+20443086	OSL	Student loaner laptops imaged
+20443105	OSL	Replace aging student loaner laptops
+20443127	ACA	Barnes & Noble First Day setup in D2L
+20443409	ACA	D2L discussion not showing in content
+20443235	ACA	Academic integrity options for in-class writing
+20443406	BDG	New student
+20443405	ACA	D2L course copy (title only)
+20443399	BDG	New student
+20443398	BDG	Reprint after library printer failure
+20443388	BDG	New student
+20443375	BDG	Replacement ID
+20443368	ACA	D2L private discussions setup
+20443367	BDG	First ID
+20443366	ACA	Delete D2L grade item
+20443310	HW	Install docking station and replace keyboard
+20443285	ACA	D2L course reassignment check
+20442820	ACA	D2L course copy and banner help
+20443238	ACA	D2L gradebook setup
+20443112	REC	Executive biweekly status feed
+20443221	CLS	Routine classroom checks
+20443208	ACA	D2L gradebook display change
+20443173	ACA	D2L course merge and co-teaching access
+20443165	BDG	New security officer badge
+20443132	BDG	Replace old ID
+20443114	BDG	New staff badge
+20443091	BDG	New employee badge
+20443084	BDG	New student ID
+20443083	BDG	New student
+20443082	BDG	New student
+20443079	BDG	Replacement badge
+20443073	BDG	New student
+20443070	BDG	First ID request
+20443064	ACA	D2L course updates from new syllabus
+20443059	BDG	New student
+20443053	BDG	New student badge
+20443052	BDG	New employee
+20443049	BDG	New employee ID
+20443048	BDG	New employee ID
+20443046	BDG	New employee ID
+20442798	REC	Monthly harvesting maintenance
+20442013	HW	Ongoing faculty laptop problems
+20442997	BDG	New ID
+20442991	BDG	New ID
+20442951	ACA	D2L personal Q&A setup
+20442938	ACA	Merge D2L course shells
+20442919	ACA	D2L dev site reset and release conditions
+20442903	BDG	First ID request
+20442902	BDG	First ID request
+20442859	ACA	D2L Q&A discussion setup
+20442533	HW	Replace Dell dock with StarTech dock
+20442325	LOG	HTC student account disabled at thin client
+20442874	BDG	New CSG worker badge
+20442852	ACA	Reset D2L course after instructor change
+20440894	REC	Monthly 911 endpoint location certification
+20442184	REC	Seasonal service desk phone hours update
+20442775	ACC	Adobe account for new faculty
+20442567	CLS	Meeting room technology support
+20442425	ACA	Enable Zoom integration in D2L
+20442682	LOG	Student cannot sign in to thin clients
+20442762	CLS	Routine classroom checks
+20442756	BDG	New student ID
+20442732	ACA	D2L course setup from syllabus
+20442731	BDG	New ID
+20442730	BDG	New ID
+20442702	ACA	Create D2L discussion
+20442676	ACA	D2L course updates for fall
+20442669	ACA	Merge cross-listed D2L courses
+20442636	BDG	New staff badge
+20442631	BDG	New student badge
+20441022	LOG	Student cannot sign in to lab computers
+20442616	BDG	New ID
+20442566	BDG	New student ID card
+20442547	BDG	Badge not opening parking ramp
+20442493	ACA	D2L discussion forum setup
+20442522	HW	Copier hard drive disposal certification
+20442314	ACC	Federated Adobe ID for Mac user
+20442316	ACC	Federated Adobe ID for faculty
+20442482	ACA	Temporary D2L account and dev site for new CF
+20442174	ACA	Update Norton LTI links in D2L
+20442035	DOC	Digital automation (form/workflow) request
+20441095	OSL	Check and update library iPads
+20442461	ACA	D2L activity check for fraud review
+20442452	ACA	D2L activity check for identity-theft claim
+20442406	CLS	Routine classroom checks
+20442348	ACA	Recreate D2L personal Q&A
+20442293	ACC	Adobe account for new faculty
+20442057	ACC	Activate employee email for student workers
+20442290	BDG	New staff badge
+20441722	DOC	Refresh CDATS D2L module with KB links
+20442275	CLS	Update department Owl camera
+20442027	SW	Adobe CC stuck installing on imaged laptop
+20441343	OSL	Desktop lab imaging
+20442273	BDG	Expiring card extended
+20442232	ACA	D2L content statistics in new content experience
+20442208	BDG	New student
+20442206	BDG	New student
+20442204	BDG	New student
+20442175	ACA	Merge D2L course sites
+20442023	CLS	M2900 lost connection during room check
+20442134	BDG	New student badge
+20442131	ACA	D2L course updates and First Day link
+20440940	NET	Firewall rules for PrintAware auditing app
+20441106	REC	Monthly vulnerability management
+20441049	REC	Monthly admin access review
+20441274	ACC	Webex/M365 license for student worker
+20441999	ACC	Adobe account for new faculty
+20441998	ACC	Adobe account for new faculty
+20442062	CLS	Replace projector in room 103
+20442061	CLS	Routine classroom checks
+20442058	ACA	D2L module and discussion help
+20441458	CLS	Mac USB-C display issue in LIB 306
+20442028	CLS	Group Policy update errors on classroom stations
+20441342	OSL	Desktop imaging task sequence failure
+20441663	ACA	Remove old D2L courses
+20441621	SW	Convert Pages document for faculty
+20441965	CLS	M2800 rear TV left on during check
+20441914	ACA	D2L gradebook and Zoom teaching consult
+20441907	BDG	Faded badge not working on doors
+20441888	BDG	Replacement badge
+20441879	ACC	Adobe account for Adobe Express
+20441601	CLS	M2700 classroom station black screen
+20441720	OSL	Laptop imaging
+20440680	BDG	Badge for library intern
+20441540	ACC	Vendor guest login for IVS install
+20440635	REC	Recurring holiday closure checklist
+20441776	BDG	New student
+20441245	CLS	Classroom station login freeze and projector
+20441639	ACC	Adobe account for new employee
+20441678	ACA	D2L course copy
+20441465	OSL	Laptop imaging
+20441706	CLS	Routine classroom checks (black screen found)
+20441155	ACA	Request for Genio integration in D2L
+20441451	OSL	Student loaners imaged (generic form title)
+20441582	OSL	Upgrade unsupported macOS
+20441079	CLS	Hyflex lecture-capture mode inconsistent across rooms
+20440324	DOC	Build USO Mission and Vision nomination form
+20441634	ACA	Add exemplary student work to D2L course
+20441568	BDG	New staff card
+20441517	BDG	New ID request
+20441506	HW	Wired mouse request
+20441504	BDG	New student card
+20439520	REC	Monthly admin access review
+20439601	REC	Monthly vulnerability management
+20440388	SW	VirtualBox install blocked on loaner laptop
+20441217	OSL	Reimage Windows 10 laptop to current OS
+20441403	BDG	Nursing student badge
+20441402	BDG	New student ID
+20441394	BDG	New student ID
+20441252	ACA	Student help with virtual meeting assignment
+20441362	CLS	Routine classroom checks
+20441349	CLS	Swap document camera in 209/211
+20441028	ACA	D2L gradebook, quiz and agent review for fall course
+20441331	ACA	Journal assignment options in D2L
+20441319	CLS	M2800 wall display left on
+20441320	CLS	Classroom station black screen at faculty login
+20441314	CLS	M2110 room display shows unavailable
+20441312	ACA	Add student journal example to D2L course
+20441296	CLS	Instructor cannot log in to M1900 lab station
+20440888	OSL	Laptop imaging failure (BIOS/boot)
+20440622	NET	Cisco phones for three classrooms
+20440093	LOG	Student printing issue at MEC
+20441278	BDG	Lost card
+20441247	BDG	New student ID
+20441246	BDG	New student ID
+20441036	OSL	Laptop imaging failure
+20441207	BDG	Worn-out ID
+20441197	BDG	Reprint ID with better photo
+20440882	CLS	VGA adapter question for classroom AV upgrade
+20440403	OSL	QC imaged laptops and verify Adobe deployment
+20441104	ACA	Add student paper to D2L course
+20440889	CLS	M2800 wall TV left on
+20440825	ACC	Provision Adobe account and push Creative Cloud
+20440927	NET	Docked laptop cannot reach domain over wired network
+20441038	REC	Monthly harvesting maintenance
+20441034	HW	Move monitors into new office
+20441035	CLS	Wrong audio output in M1900
+20441037	OSL	Staff laptop imaging
+20441033	CLS	Routine classroom checks
+20440978	ACA	Upload student paper to D2L course
+20440970	ACA	D2L activity check for fraudulent student
+20440965	CLS	M1500 document camera would not power on
+20440962	CLS	Update M1800 audio output instruction sheet
+20440404	OSL	Staff laptop imaging and assignment
+20440697	OSL	Staff laptop imaging
+20440875	DOC	Update VoiceThread KB article
+20440800	DOC	Test USO update notification
+20440473	NET	Faculty laptop wifi problem at home
+20440829	ACC	Former student temporary email access
+20440830	ACC	Former student temporary email access
+20440827	DOC	Test ticket for Bomgar link
+20440821	ACA	D2L quiz second attempt and extension
+20440500	BDG	Additional IET suite access cards
+20440562	ACA	D2L bonus grade items
+20440778	BDG	New student badge
+20440733	CLS	Break down classroom stations for upgrade project
+20439688	REC	Monthly 911 endpoint location certification
+20440447	NET	Allow iPad on Metro_Legacy wifi
+20440028	OSL	Image classroom instructor stations
+20440029	OSL	Image classroom instructor stations
+20440650	DOC	Update Respondus KB article
+20440570	ACC	Adobe account for new employee
+20440094	CLS	Owl camera setup for class in H2200
+20440569	ACA	D2L access for incoming CF
+20440472	NET	Faculty laptop wifi problem at home
+20440615	BDG	Lost nursing badge
+20440088	ACA	D2L quiz grade cap formula
+20439536	SW	BlueZone for new HR employee
+20440477	BDG	New student badge
+20440219	BDG	Restore student worker door access on badge
+20440469	BDG	New badge
+20440461	BDG	New student badge
+20440459	BDG	New badge
+20439907	ACC	Support site login access
+20440400	BDG	New student badge
+20440236	CLS	Rename room 104 audio devices and test Zoom/Teams
+20440309	BDG	New badge
+20439930	HW	Remove retired assets from ASM and Jamf
+20440008	OSL	Student loaner laptops imaged for 2026/27
+20439960	ACA	Check D2L restricted group discussion
+20439924	OSL	Student loaner laptops imaged for 2026/27
+20440138	OSL	Laptop imaging for staff
+20440139	HW	Scrub laptops for surplus
+20440228	BDG	New student
+20440227	BDG	New CSG worker badge
+20439554	OSL	Student loaner laptops checked and updated
+20440211	BDG	New student ID
+20439844	HW	Lab desktop will not power on
+20440136	LOG	Faculty cannot log into classroom technology
+20439827	REC	Monthly harvesting maintenance
+20440067	CLS	Determine classroom camera needs
+20440083	ACA	D2L activity check for flagged-fraud student
+20440076	ACA	Incomplete access for withdrawn student
+20439615	HW	Coordinate e-waste disposal
+20439986	OSL	Manual macOS upgrade on auditorium iMac
+20440048	BDG	New badge
+20440038	DOC	Review expiring HyFlex KB article
+20439977	ACA	Post student examples to D2L course
+20439967	ACA	D2L participation report for registration appeal
+20439929	DOC	Consolidate Respondus KB articles
+20439923	BDG	New security officer badge
+20439809	SW	Lab desktop missing MNCrash program
+20439523	BDG	Restore student worker suite access on card
+20439618	ACC	A1 license group for student worker
+20439846	HW	Storage room cleanup and cable recycling
+20439843	LOG	Student web print help; broken printer cable found
+20439841	ACA	Export D2L quizzes to Word
+20439818	CLS	Faculty classroom AV and wifi assistance at MEC
+20439819	HW	IT storage cleanup and recycling
+20439765	ACA	Combined D2L shell for cross-listed sections
+20439585	ACC	TDX access for student worker
+20439533	ACC	Adobe account for new HR employee
+20439661	ACA	D2L participation report for registration appeal

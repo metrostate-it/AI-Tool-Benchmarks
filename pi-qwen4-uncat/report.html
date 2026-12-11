@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>METRO IET — Ticket Categorization Report (06/01–12/01/2026)</title>
+<style>
+  :root{
+    --ink:#1a2332; --muted:#5b6b7f; --line:#e3e8ef; --bg:#f6f8fb;
+    --accent:#1f5fa8; --accent2:#0e7c66; --warn:#b3541e;
+  }
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);margin:0;padding:0 16px 64px}
+  header{max-width:1000px;margin:0 auto;padding:40px 0 8px}
+  h1{font-size:1.7rem;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 24px}
+  main{max-width:1000px;margin:0 auto}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0 28px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .card .n{font-size:1.6rem;font-weight:700;color:var(--accent)}
+  .card .l{color:var(--muted);font-size:.85rem}
+  section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:18px 0}
+  h2{font-size:1.15rem;margin:0 0 12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+  table{border-collapse:collapse;width:100%}
+  td,th{padding:6px 8px;border-bottom:1px solid var(--line);font-size:.92rem;text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+  .bar{height:10px;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:5px;min-width:2px}
+  .barwrap{background:#eef1f6;border-radius:5px;width:100%}
+  .pct{white-space:nowrap;color:var(--muted)}
+  .id{font-variant-numeric:tabular-nums;color:var(--accent);white-space:nowrap}
+  ul{margin:8px 0;padding-left:20px}
+  li{margin:4px 0}
+  .note{background:#fff8ef;border:1px solid #f0dcc0;border-radius:8px;padding:12px 16px;color:#6b4f2a;font-size:.92rem}
+  footer{max-width:1000px;margin:24px auto 0;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>METRO IET Ticket Categorization Report</h1>
+  <p class="sub">Service: <strong>INTERNAL: Service Request (No Service Defined)</strong> · Period: <strong>06/01/2026 – 12/01/2026</strong> · Every ticket's title &amp; description read manually and sorted into 12 human-defined categories.</p>
+</header>
+<main>
+
+<div class="cards">
+  <div class="card"><div class="n">797</div><div class="l">tickets categorized (100% — no Misc/Other bucket)</div></div>
+  <div class="card"><div class="n">12</div><div class="l">categories, each with a one-line definition</div></div>
+  <div class="card"><div class="n">46.4%</div><div class="l">of volume in just 3 categories (badges, D2L, classrooms)</div></div>
+  <div class="card"><div class="n">0</div><div class="l">unassigned / duplicate tickets (verified: ID sets match exactly)</div></div>
+</div>
+
+<section>
+  <h2>Category counts</h2>
+  <table>
+    <tr><th style="width:32%">Category</th><th style="width:10%">Count</th><th style="width:10%">Share</th><th>Distribution</th></tr>
+    <tr><td>RFID badge &amp; card access</td><td><strong>224</strong></td><td class="pct">28.1%</td><td><div class="barwrap"><div class="bar" style="width:100%"></div></div></td></tr>
+    <tr><td>D2L / LMS course support</td><td><strong>145</strong></td><td class="pct">18.2%</td><td><div class="barwrap"><div class="bar" style="width:65%"></div></div></td></tr>
+    <tr><td>Classroom, room &amp; display technology</td><td><strong>100</strong></td><td class="pct">12.5%</td><td><div class="barwrap"><div class="bar" style="width:45%"></div></div></td></tr>
+    <tr><td>Devices, peripherals &amp; lifecycle</td><td><strong>94</strong></td><td class="pct">11.8%</td><td><div class="barwrap"><div class="bar" style="width:42%"></div></div></td></tr>
+    <tr><td>Account &amp; access provisioning</td><td><strong>63</strong></td><td class="pct">7.9%</td><td><div class="barwrap"><div class="bar" style="width:28%"></div></div></td></tr>
+    <tr><td>Thin client environment</td><td><strong>42</strong></td><td class="pct">5.3%</td><td><div class="barwrap"><div class="bar" style="width:19%"></div></div></td></tr>
+    <tr><td>End-user helpdesk &amp; printing</td><td><strong>38</strong></td><td class="pct">4.8%</td><td><div class="barwrap"><div class="bar" style="width:17%"></div></div></td></tr>
+    <tr><td>Security &amp; recurring IT ops</td><td><strong>26</strong></td><td class="pct">3.3%</td><td><div class="barwrap"><div class="bar" style="width:12%"></div></div></td></tr>
+    <tr><td>Network, servers &amp; telecom</td><td><strong>26</strong></td><td class="pct">3.3%</td><td><div class="barwrap"><div class="bar" style="width:12%"></div></div></td></tr>
+    <tr><td>Knowledge base &amp; web content</td><td><strong>14</strong></td><td class="pct">1.8%</td><td><div class="barwrap"><div class="bar" style="width:6%"></div></div></td></tr>
+    <tr><td>Data, analytics &amp; process improvement</td><td><strong>13</strong></td><td class="pct">1.6%</td><td><div class="barwrap"><div class="bar" style="width:6%"></div></div></td></tr>
+    <tr><td>Software &amp; licensing</td><td><strong>12</strong></td><td class="pct">1.5%</td><td><div class="barwrap"><div class="bar" style="width:5%"></div></div></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Category definitions &amp; representative examples</h2>
+  <table>
+    <tr><th style="width:26%">Category</th><th style="width:38%">Definition</th><th>Examples (ticket — reason)</th></tr>
+    <tr><td><strong>RFID badge &amp; card access</strong></td><td>RFID/ID badge issuance, replacement, lost/worn cards, nursing badges, door/parking access levels.</td>
+      <td><span class="id">20443743</span> — new student badge; <span class="id">20441278</span> — lost card replacement; <span class="id">20440219</span> — student worker door access restored</td></tr>
+    <tr><td><strong>D2L / LMS course support</strong></td><td>All D2L/Brightspace work: course copies, merges, resets, gradebook, discussions, personal Q&amp;A, external tools, participation checks.</td>
+      <td><span class="id">20443952</span> — course merge/copy; <span class="id">20443007</span> — drop-lowest-score gradebook; <span class="id">20439841</span> — export quizzes to Word</td></tr>
+    <tr><td><strong>Classroom, room &amp; display technology</strong></td><td>Routine classroom checks, room equipment failures (projectors, doc cams, TVs), room swaps, hyflex/lecture-capture config.</td>
+      <td><span class="id">20443420</span> — M2400 projector glitching; <span class="id">20441079</span> — hyflex capture mode displays; <span class="id">20440094</span> — owl camera request</td></tr>
+    <tr><td><strong>Devices, peripherals &amp; lifecycle</strong></td><td>Student loaner laptop cycle, staff laptop imaging/scubbing, peripherals, OS upgrades, disposal/e-waste.</td>
+      <td><span class="id">20443086</span> — loaners imaged/returned; <span class="id">20440888</span> — imaging BIOS/RAID failure; <span class="id">20439615</span> — e-waste disposal</td></tr>
+    <tr><td><strong>Account &amp; access provisioning</strong></td><td>Email, Adobe, Webex, TDX and licensing access; account enables, license groups, guest/vendor access.</td>
+      <td><span class="id">20442775</span> — Adobe account for faculty; <span class="id">20439618</span> — A1 license group; <span class="id">20442917</span> — Webex account</td></tr>
+    <tr><td><strong>Thin client environment</strong></td><td>Thin-client login freezes, black login screens, gpupdate failures, HP ThinOS/Horizon issues at instructor stations.</td>
+      <td><span class="id">20441601</span> — M2700 labs black screen; <span class="id">20442028</span> — gpupdate failing on IS; <span class="id">20441245</span> — "Please wait for local…"</td></tr>
+    <tr><td><strong>End-user helpdesk &amp; printing</strong></td><td>Walk-in/phone help: web print, student printing, password resets, document conversion, remote-support tests.</td>
+      <td><span class="id">20440093</span> — student printing at MEC; <span class="id">20439843</span> — web print help + broken cable; <span class="id">20441621</span> — Pages doc conversion</td></tr>
+    <tr><td><strong>Security &amp; recurring IT ops</strong></td><td>Scheduled recurring jobs kept together: monthly elevated-account review, vulnerability management, 911 endpoint certification, harvesting.</td>
+      <td><span class="id">20441049</span> — monthly elevated-account review; <span class="id">20441106</span> — monthly vuln management; <span class="id">20440894</span> — 911 endpoint certification</td></tr>
+    <tr><td><strong>Network, servers &amp; telecom</strong></td><td>Wi-Fi/domain connectivity, firewall rules, phone systems/Webex hours, jack installs, MAC/Wi-Fi scoping.</td>
+      <td><span class="id">20440940</span> — PrintAware firewall rules; <span class="id">20442184</span> — Webex phone hours; <span class="id">20440447</span> — iPad Wi-Fi scoping</td></tr>
+    <tr><td><strong>Knowledge base &amp; web content</strong></td><td>KB article writing/consolidation/retirement and public-facing page updates.</td>
+      <td><span class="id">20439929</span> — Respondus LDB article consolidation; <span class="id">20440875</span> — VoiceThread KBA for NCE; <span class="id">20442182</span> — hours KBA update</td></tr>
+    <tr><td><strong>Data, analytics &amp; process improvement</strong></td><td>Data requests (ISRS tables), executive status feeds, automation requests, analytics/process work.</td>
+      <td><span class="id">20441550</span> — ISRS table extracts; <span class="id">20443112</span> — biweekly exec status feed; <span class="id">20442035</span> — digital automation request</td></tr>
+    <tr><td><strong>Software &amp; licensing</strong></td><td>Application installs, deployment issues (Adobe CC via OU), admin-credential blocks, license-dependent software.</td>
+      <td><span class="id">20442027</span> — Adobe CC not deploying; <span class="id">20440388</span> — VirtualBox admin prompt; <span class="id">20445978</span> — MS Project download</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Notable patterns</h2>
+  <ul>
+    <li><strong>Badge churn dominates everything else.</strong> RFID badge &amp; card access alone is <strong>224 tickets (28%)</strong> — overwhelmingly "new student" first badges, plus lost/worn replacements and nursing/CSG/officer variants. This high-volume, low-complexity stream is a prime candidate for self-service badge issuance or batch processing at term start.</li>
+    <li><strong>Fall-semester onboarding drove D2L demand.</strong> 145 tickets (18%) cluster in the final two weeks of the period: course copies/merges, First Day link placement, Barnes &amp; Noble textbook integration, private Q&amp;A/discussion setup, and Respondus LDB enablement — highly repetitive requests that could be templated or automated.</li>
+    <li><strong>Routine classroom checks are ~100 tickets of pure prevention.</strong> Recurring checks (MEC M-rooms, PSPSC, SEC/LIB) consistently catch the same failure modes: left-on displays in M2800, doc cams not powering, and projector glitches — most resolved by a simple power cycle.</li>
+    <li><strong>Thin-client instability persists at instructor stations.</strong> 42 tickets for black login screens, "Please wait for local…" freezes, gpupdate failures and Dell Command Update issues — concentrated in MEC M-rooms and PSPSC. This looks like an environment/management-server problem rather than isolated hardware.</li>
+    <li><strong>Loaner laptop lifecycle is a continuous assembly line.</strong> Constant inflow of student loaners being cleaned, imaged, checked and swapped (Devices category), plus recurring imaging failures (RAID/AHCI/Secure Boot BIOS prompts) worth a runbook.</li>
+    <li><strong>Recurring ops are already ticketed.</strong> Monthly elevated-account reviews, vulnerability-management sweeps, 911 endpoint certifications and harvesting are tracked as tickets (kept together in Security &amp; recurring IT ops) — good evidence the scheduled-work discipline is working.</li>
+    <li><strong>Generic forms still needed triage judgment.</strong> "Technology Services Service Request Form" and "Service Not Yet Defined" tickets were resolved from description + responsible group (e.g., endpoint-support items → helpdesk/printing), confirming the value of reading rather than keyword-matching.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Method &amp; verification</h2>
+  <ul>
+    <li>Source: 797 tickets in <em>tickets_noservicedefined.jsonl</em> (ServiceName "INTERNAL: Service Request (No Service Defined)", created 06/01/2026–12/01/2026).</li>
+    <li>Every ticket's title and description was read manually in batches of ~40; categories were defined from a first sample of ~100 and held constant throughout. Empty descriptions were resolved via title + ResponsibleGroup.</li>
+    <li>Recurring work kept together: all "Monthly …" jobs in one category; all RFID badge requests in one category; all D2L requests in one category. No "Misc/Other" category was used.</li>
+    <li><strong>Verification passed:</strong> 797 rows in <em>categorization.tsv</em>, every ticket ID appears exactly once, the TSV ID set matches the JSONL ID set exactly (one 8-digit typo corrected during verification), and category counts sum to 797.</li>
+  </ul>
+</section>
+
+</main>
+<footer>Generated 2026-12-09 · Working files: tickets_noservicedefined.jsonl (797 tickets) · categorization.tsv (797 assignments: ticket ID, category, reason)</footer>
+</body>
+</html>

@@ -1,0 +1,798 @@
+TicketID	Category	Reason
+20442559	Business Apps, TDX, Web & Knowledge Base	Write a KB article of technology resources for community and resident faculty
+20448220	Computers, Loaners & Equipment	Evaluate a 2-in-1 laptop as a replacement computer
+20449593	Accounts, Logins & Permissions	Student cannot sign in at lab station; password reset tried
+20449648	Thin Clients & Virtual Desktops	Multi-step thin client upgrade
+20442872	Classroom AV, Conference Rooms & Signage	Extended-display script for Hy-Flex instructor stations
+20449498	Thin Clients & Virtual Desktops	Allow pop-ups from a testing site in the VDI browser
+20449587	Accounts, Logins & Permissions	Student cannot sign in after password reset
+20449638	Software & Licensing	Clean up and convert employee Adobe accounts
+20447435	Accounts, Logins & Permissions	Alum needs temporary access to old student email
+20448373	Recurring Scheduled IT Jobs	Monthly review of administrative access
+20447399	Computers, Loaners & Equipment	Add room names to Windows login screens in cyber classrooms
+20446092	Classroom AV, Conference Rooms & Signage	Remote access to digital signage computers
+20449646	Thin Clients & Virtual Desktops	Two-step thin client upgrade
+20449044	Computers, Loaners & Equipment	Outdated Windows 10 computer still reporting to SCCM
+20449408	Thin Clients & Virtual Desktops	Multi-step thin client upgrade with location check
+20449407	Thin Clients & Virtual Desktops	Locate a thin client to plan its upgrade
+20449063	Computers, Loaners & Equipment	Software inventory before rebuilding a failing forensic computer
+20449387	Thin Clients & Virtual Desktops	Upgrade two thin clients
+20449386	Thin Clients & Virtual Desktops	Upgrade two thin clients
+20449689	Computers, Loaners & Equipment	Install new credit card terminal at Gateway Services
+20449494	ID Badges & Door Access	ID card for new student
+20448443	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20448789	Computers, Loaners & Equipment	Replace end-of-life Windows 11 22H2 on a computer
+20446951	Business Apps, TDX, Web & Knowledge Base	Review of Endpoint Support KB articles (title only)
+20449649	Thin Clients & Virtual Desktops	Three-step thin client upgrade
+20449072	Accounts, Logins & Permissions	Admin access to Softdocs
+20448209	Computers, Loaners & Equipment	Tracking ticket for fall equipment recycling
+20447779	Business Apps, TDX, Web & Knowledge Base	Customize the CSV export of a hiring dashboard
+20449704	Thin Clients & Virtual Desktops	Add thin client tags in Wyse management
+20449371	Business Apps, TDX, Web & Knowledge Base	Text and checkbox changes to two TDX request forms
+20449582	Thin Clients & Virtual Desktops	Upgrade SEC 121 thin clients (title only)
+20449692	ID Badges & Door Access	ID badge for new student
+20449472	Thin Clients & Virtual Desktops	Upgrade thin clients to ThinOS 10
+20448518	Recurring Scheduled IT Jobs	Monthly 911 endpoint location certification
+20449378	Classroom AV, Conference Rooms & Signage	Conference room touch panel unpaired from Zoom Room
+20449657	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20449573	Classroom AV, Conference Rooms & Signage	Digital signage reported offline (title only)
+20449626	ID Badges & Door Access	ID badge for person with new StarID
+20449614	Routine Classroom Checks	Logged round of room checks
+20449589	Accounts, Logins & Permissions	Student sign-in fixed by password reset
+20441433	Computers, Loaners & Equipment	Lengthen screen timeout on a security-camera computer
+20448707	Network, Servers & Security	Open port 1433 between two servers
+20449421	Network, Servers & Security	Network access from management server to Keywatcher server
+20448574	Computers, Loaners & Equipment	Lock down iPads through Jamf
+20440292	Business Apps, TDX, Web & Knowledge Base	Build a workflow for employee accommodations (from form answers; no description)
+20449376	Accounts, Logins & Permissions	Give new IET student employee the standard TDX areas
+20447349	Business Apps, TDX, Web & Knowledge Base	Review routing and permissions of an emergency-management TDX form
+20448790	Computers, Loaners & Equipment	Replace end-of-life Windows 11 22H2 on a computer
+20448793	Computers, Loaners & Equipment	Replace end-of-life Windows 11 22H2 on a computer
+20448978	Thin Clients & Virtual Desktops	Lab thin clients show missing root certificate
+20448989	Thin Clients & Virtual Desktops	Room 205 thin clients show missing root certificate
+20449369	Computers, Loaners & Equipment	Rename a computer to match its room
+20448521	Business Apps, TDX, Web & Knowledge Base	Write KB section on exempting grades for cross-listed courses
+20449475	ID Badges & Door Access	Reprint badge
+20449471	ID Badges & Door Access	Replace lost badge
+20449281	Thin Clients & Virtual Desktops	Upgrade Student Center thin clients to ThinOS 10
+20448517	Computers, Loaners & Equipment	Set up computers, iPad and software for the auditorium booth
+20449397	ID Badges & Door Access	Replace expired badge
+20446320	D2L Tools, Zoom & Teaching Help	Set up on-campus exam with LockDown Browser
+20449138	D2L Course Sites & Enrollment	Copy a development course into the spring shell
+20449388	Routine Classroom Checks	Logged round of room checks
+20449375	Classroom AV, Conference Rooms & Signage	Conference room panel lost connection to Zoom Room unit
+20448791	Computers, Loaners & Equipment	Replace end-of-life Windows 11 22H2 on a computer
+20449274	Accounts, Logins & Permissions	Walk-up student password reset
+20449273	Routine Classroom Checks	Logged round of room checks
+20449263	Business Apps, TDX, Web & Knowledge Base	ITSM group feedback intake form
+20449257	Accounts, Logins & Permissions	Grant Bitwarden access
+20449256	ID Badges & Door Access	First ID badge
+20449139	Routine Classroom Checks	Logged round of room checks
+20449123	ID Badges & Door Access	Replace worn ID card
+20449122	ID Badges & Door Access	ID badge for returning person
+20449121	ID Badges & Door Access	ID badge for new student
+20449120	ID Badges & Door Access	Replace old-style ID card
+20449092	Accounts, Logins & Permissions	Guest accounts for spring at PSPSC
+20449059	Software & Licensing	Help installing software
+20448944	Business Apps, TDX, Web & Knowledge Base	Outdated MyMetro profile instructions in KB and site
+20449060	ID Badges & Door Access	ID badge for new student
+20449058	Software & Licensing	Install SPSS on a Mac
+20447916	Accounts, Logins & Permissions	Email account and A1 license for student worker
+20448105	Accounts, Logins & Permissions	Email account and A1 license for student worker
+20444770	ID Badges & Door Access	First ID badge
+20442603	Recurring Scheduled IT Jobs	Monthly 911 endpoint location certification
+20444105	Computers, Loaners & Equipment	Set up student loaner Mac station in FHL 113
+20444098	Computers, Loaners & Equipment	Set up loaner laptop cabinet in FHL 113
+20443907	Computers, Loaners & Equipment	Image and check loaner laptops
+20442249	Software & Licensing	Adobe account for new employee
+20444726	D2L Tools, Zoom & Teaching Help	Student cannot see private group discussion in D2L
+20444721	D2L Course Sites & Enrollment	Copy an earlier EDU 200 course and set up its discussions
+20444719	Business Apps, TDX, Web & Knowledge Base	Change cost allocation on a Search & Selection request; withdrawn (from form answers)
+20444717	ID Badges & Door Access	Reprint card whose ID did not match the card system
+20444707	D2L Tools, Zoom & Teaching Help	Zoom co-host setup for student accommodation
+20444682	Routine Classroom Checks	Logged round of room checks
+20444668	ID Badges & Door Access	First ID badge
+20444654	Computers, Loaners & Equipment	Show student how to print
+20444641	ID Badges & Door Access	First ID badge
+20444168	Business Apps, TDX, Web & Knowledge Base	Pull and analyze EnvisionWare usage data
+20443939	Computers, Loaners & Equipment	Set up two-monitor workstation in FH 148
+20444582	ID Badges & Door Access	ID badge for new student
+20444581	ID Badges & Door Access	ID badge for new student
+20444580	ID Badges & Door Access	ID badge for new student
+20444575	ID Badges & Door Access	ID badge for new student who was an employee
+20444574	ID Badges & Door Access	First ID badge
+20444573	ID Badges & Door Access	ID badge for new student
+20444567	ID Badges & Door Access	ID badge for new student
+20444553	ID Badges & Door Access	ID badge for new student
+20444515	Computers, Loaners & Equipment	Fall student loaner laptops (title only)
+20444523	D2L Tools, Zoom & Teaching Help	Questions on D2L new content experience and student view
+20443130	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20444522	D2L Course Sites & Enrollment	Course copy request
+20444520	D2L Tools, Zoom & Teaching Help	Remove quiz item from D2L gradebook
+20444519	D2L Tools, Zoom & Teaching Help	McGraw Hill integration access problem
+20444516	D2L Tools, Zoom & Teaching Help	Set up D2L gradebook from syllabus
+20439595	Accounts, Logins & Permissions	Guest accounts for summer at PSPSC
+20444444	ID Badges & Door Access	ID badge for new student
+20443918	Network, Servers & Security	Trace and configure network ports for ShareLink units
+20444435	D2L Tools, Zoom & Teaching Help	Activate Barnes & Noble First Day link in courses
+20443640	D2L Course Sites & Enrollment	Student sees old courses and is missing a module in D2L
+20443935	Classroom AV, Conference Rooms & Signage	Configure room for Zoom and ShareLink
+20444413	D2L Tools, Zoom & Teaching Help	Zoom breakout room coaching
+20444412	D2L Tools, Zoom & Teaching Help	D2L quiz and gradebook consultation
+20440309	ID Badges & Door Access	New ID badge
+20439930	Computers, Loaners & Equipment	Remove devices from Apple School Manager and Jamf
+20440008	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20439960	D2L Tools, Zoom & Teaching Help	Check a limited group discussion in D2L
+20439924	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20440138	Computers, Loaners & Equipment	Image replacement laptops
+20440139	Computers, Loaners & Equipment	Wipe laptops before sending to Saint Paul
+20440228	ID Badges & Door Access	ID badge for new student
+20440227	ID Badges & Door Access	ID badge for new CSG worker
+20439554	Computers, Loaners & Equipment	Clean, test and update student loaner laptops
+20440211	ID Badges & Door Access	ID badge for new student
+20439844	Computers, Loaners & Equipment	Desktop in room 205 will not power on
+20440136	Accounts, Logins & Permissions	Instructor cannot log in to classroom technology
+20439827	Recurring Scheduled IT Jobs	Monthly harvesting maintenance
+20440067	Classroom AV, Conference Rooms & Signage	Find camera solution for a class
+20440083	D2L Course Sites & Enrollment	Check course activity of student flagged as possible fraud
+20440076	D2L Course Sites & Enrollment	Course access for a student finishing an incomplete
+20439615	Computers, Loaners & Equipment	Coordinate e-waste disposal
+20439986	Computers, Loaners & Equipment	Manually upgrade macOS on auditorium iMac
+20440048	ID Badges & Door Access	New ID badge
+20440038	Business Apps, TDX, Web & Knowledge Base	Review and update expiring KB article
+20439977	D2L Course Sites & Enrollment	Post sample assignments to HSER 346 site
+20439967	D2L Course Sites & Enrollment	Report a student's course participation for an appeal
+20439929	Business Apps, TDX, Web & Knowledge Base	Consolidate Respondus KB articles
+20439923	ID Badges & Door Access	ID badge for new officer
+20439809	Software & Licensing	Classroom desktop is missing the MNCrash program
+20439523	ID Badges & Door Access	Restore student worker's card access to IET suite
+20439618	Accounts, Logins & Permissions	A1 license for student worker
+20439846	Computers, Loaners & Equipment	Sort storage-room cables for recycling
+20439843	Computers, Loaners & Equipment	Student printing help; printer cable found broken
+20439841	D2L Tools, Zoom & Teaching Help	Export D2L quizzes as Word documents
+20439818	Classroom AV, Conference Rooms & Signage	Faculty help rounds, mostly room audio and projector fixes
+20439819	Computers, Loaners & Equipment	Pack old cables and clear IT storage
+20439765	D2L Course Sites & Enrollment	Combined D2L site for two ACCT 340 sections
+20439585	Accounts, Logins & Permissions	TDX access for student worker
+20439533	Software & Licensing	Adobe account for new employee
+20448258	Accounts, Logins & Permissions	Shared drive access (title only)
+20448495	Accounts, Logins & Permissions	Qualtrics user lacks permission to receive a shared survey
+20449018	Routine Classroom Checks	Logged round of room checks
+20449012	Computers, Loaners & Equipment	Replace failing classroom desktop in 103
+20448543	Computers, Loaners & Equipment	Put lab image on a desktop
+20448747	Computers, Loaners & Equipment	Put staff image on a laptop
+20448865	D2L Course Sites & Enrollment	Copy last year's CJS 210 into the spring course
+20448947	Routine Classroom Checks	Logged round of room checks
+20448600	Computers, Loaners & Equipment	iPad stuck in restore mode after update
+20448903	ID Badges & Door Access	Replacement badge for security staff
+20448573	Computers, Loaners & Equipment	Upgrade or recover computers still on Windows 10
+20448899	ID Badges & Door Access	First ID badge
+20448888	ID Badges & Door Access	ID badge request (title only)
+20448887	ID Badges & Door Access	Replace expired badge
+20448825	ID Badges & Door Access	Badge no longer opens ramp or cyber center
+20447489	Computers, Loaners & Equipment	Meet with user to finish laptop updates
+20448584	Accounts, Logins & Permissions	Student workers cannot get in to the remote support site
+20439987	Computers, Loaners & Equipment	Manually upgrade macOS on a user's laptop
+20448639	Recurring Scheduled IT Jobs	Monthly harvesting maintenance
+20446919	Recurring Scheduled IT Jobs	Monthly harvesting maintenance
+20446969	Recurring Scheduled IT Jobs	Monthly review of administrative access
+20447047	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20447461	Network, Servers & Security	Add resources to Umbrella DNS virtual appliances
+20448133	D2L Tools, Zoom & Teaching Help	In-room help with a LockDown Browser exam
+20448749	ID Badges & Door Access	New ID badge
+20448746	Computers, Loaners & Equipment	Put staff image on a laptop
+20448744	ID Badges & Door Access	Reprint badge
+20448742	Routine Classroom Checks	Logged round of room checks
+20448605	Recurring Scheduled IT Jobs	Holiday closure message on phone line
+20448438	Accounts, Logins & Permissions	HTC student cannot sign in; no directory account found
+20448564	Software & Licensing	Request to install Duolingo test on loaner laptop
+20444534	Accounts, Logins & Permissions	Group policy so TREK faculty can sign in to laptops over Wi-Fi
+20443278	Computers, Loaners & Equipment	Image a Surface Pro
+20448529	Computers, Loaners & Equipment	Test staff image on a loaner laptop
+20448621	Accounts, Logins & Permissions	HTC student cannot sign in after password reset
+20443540	D2L Course Sites & Enrollment	Reset and copy three ACCT courses
+20448557	D2L Course Sites & Enrollment	Retrieve assignments from a withdrawn student
+20448249	Software & Licensing	Adobe account for new employee
+20448520	Thin Clients & Virtual Desktops	Test printing and Wi-Fi on thin clients at MEC
+20448620	Computers, Loaners & Equipment	Help student print from lab station
+20448619	Computers, Loaners & Equipment	Help student print from own laptop
+20448618	Computers, Loaners & Equipment	Help student print from lab station
+20448614	Computers, Loaners & Equipment	External webcam for lectures
+20448615	Computers, Loaners & Equipment	External webcam for a lecture
+20448566	Accounts, Logins & Permissions	Remove former student worker's TDX role
+20448599	ID Badges & Door Access	Replace expired badge
+20448596	Routine Classroom Checks	Logged round of room checks
+20447124	Recurring Scheduled IT Jobs	Monthly 911 endpoint location certification
+20448571	ID Badges & Door Access	Reprint lost badge
+20448510	Accounts, Logins & Permissions	Laptop did not pick up new StarID password
+20448522	Computers, Loaners & Equipment	Put staff image on a laptop
+20448540	ID Badges & Door Access	Reprint student badge
+20448304	Thin Clients & Virtual Desktops	Arrange thin clients in SEC 121
+20448445	Software & Licensing	Assign Power BI Pro license
+20448437	Routine Classroom Checks	Logged round of room checks
+20447028	Computers, Loaners & Equipment	Set up older MacBook Pro for film editing
+20448213	D2L Course Sites & Enrollment	Copy two ACCT courses to spring
+20448042	Classroom AV, Conference Rooms & Signage	Remote attendance option (Owl) for a non-Hy-Flex room
+20448025	D2L Tools, Zoom & Teaching Help	Embedded video in NURS 488 works inconsistently
+20448023	D2L Tools, Zoom & Teaching Help	Separate project and grade items for grad and undergrad students
+20448021	Accounts, Logins & Permissions	Add student worker to IT tools group
+20447925	Network, Servers & Security	Question on PHP vulnerabilities and patching
+20447913	Accounts, Logins & Permissions	Add student worker to IT tools group
+20445886	Business Apps, TDX, Web & Knowledge Base	Write room KB article for FH L119
+20441902	Computers, Loaners & Equipment	Upgrade unsupported macOS on a laptop
+20448293	Thin Clients & Virtual Desktops	Test thin client logins in lab and swap keyboards
+20448292	Classroom AV, Conference Rooms & Signage	Control panel in room 108 not switching sources
+20448289	Routine Classroom Checks	Logged round of room checks
+20448233	Software & Licensing	Install instructor software
+20448272	Computers, Loaners & Equipment	Remove devices from Apple School Manager and Jamf
+20448248	Software & Licensing	Adobe account for new employee
+20447066	Network, Servers & Security	Allow two iPads on Metro_Legacy Wi-Fi
+20447200	Computers, Loaners & Equipment	Test login on DBA laptops
+20448104	Accounts, Logins & Permissions	Activate Webex account for student worker
+20448103	Accounts, Logins & Permissions	Activate Webex account
+20448185	D2L Tools, Zoom & Teaching Help	Dark-background course slides for accessibility
+20448183	Routine Classroom Checks	Logged round of room checks
+20448142	ID Badges & Door Access	First ID badge
+20448140	D2L Tools, Zoom & Teaching Help	Turn on Respondus for spring courses
+20448071	Accounts, Logins & Permissions	Student mistyped password; also shown forms and printing
+20448070	Computers, Loaners & Equipment	Help student scan and print
+20448064	Accounts, Logins & Permissions	Locked-out student's password reset; also shown web print
+20448062	Routine Classroom Checks	Logged round of room checks
+20447112	Classroom AV, Conference Rooms & Signage	Help set up classroom for DBA testing
+20445796	Computers, Loaners & Equipment	Upgrade a staff cell phone
+20445797	Computers, Loaners & Equipment	Recover a returned cell phone
+20439989	Computers, Loaners & Equipment	Manually upgrade macOS on a user's laptop
+20447915	Accounts, Logins & Permissions	Give student worker rights to the ID card system
+20448015	ID Badges & Door Access	New ID badge
+20448012	ID Badges & Door Access	New ID badge
+20447468	Computers, Loaners & Equipment	Change printer screen option from App to Release
+20447605	Classroom AV, Conference Rooms & Signage	Room technology overview before presentations
+20447924	Routine Classroom Checks	Logged round of room checks
+20444040	Network, Servers & Security	Cannot connect HTC-issued computer to eduroam
+20447893	ID Badges & Door Access	Nursing badge
+20447862	ID Badges & Door Access	ID badge for returning student
+20443924	Computers, Loaners & Equipment	Automate Dell firmware updates through SCCM
+20447005	Classroom AV, Conference Rooms & Signage	Room demonstration before a conference
+20445349	Recurring Scheduled IT Jobs	Monthly review of administrative access
+20445882	Classroom AV, Conference Rooms & Signage	Decoder in L119 has camera and audio faults
+20447736	ID Badges & Door Access	New ID badge
+20447727	Routine Classroom Checks	Logged round of room checks
+20444973	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20447692	Accounts, Logins & Permissions	Student's Outlook access is disabled
+20447603	Computers, Loaners & Equipment	Test laptops with docking stations
+20447600	ID Badges & Door Access	ID card for new student
+20447478	Classroom AV, Conference Rooms & Signage	Set up Owl camera in H2200
+20447414	Computers, Loaners & Equipment	Poster printer setup and laptop cart location
+20447477	Computers, Loaners & Equipment	Set up computer at UED front desk
+20447454	Computers, Loaners & Equipment	Laptop returned by departing employee
+20447449	D2L Tools, Zoom & Teaching Help	Quiz integrity, LockDown Browser and Turnitin questions
+20447318	D2L Tools, Zoom & Teaching Help	Let students see quiz questions and answers
+20447411	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20445884	Computers, Loaners & Equipment	Update asset inventory for a college move
+20447387	ID Badges & Door Access	New ID badge
+20447368	Computers, Loaners & Equipment	Help student print
+20446971	Accounts, Logins & Permissions	Access to CAP server and operational data
+20447022	Network, Servers & Security	Update .NET on the iPaaS server
+20447365	Routine Classroom Checks	Logged round of room checks
+20447097	D2L Tools, Zoom & Teaching Help	Content module appears locked to NURS 304 students
+20447267	Routine Classroom Checks	Logged round of room checks
+20447247	Accounts, Logins & Permissions	Student password reset fixed station and printer sign-in
+20447233	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20447217	ID Badges & Door Access	Replace old badge
+20442276	Classroom AV, Conference Rooms & Signage	Set up temporary Owl camera in UED conference room
+20447153	Computers, Loaners & Equipment	Show student how to use web print
+20447152	Routine Classroom Checks	Logged round of room checks
+20445080	Recurring Scheduled IT Jobs	Monthly 911 endpoint location certification
+20447139	ID Badges & Door Access	Replacement badge
+20447109	D2L Tools, Zoom & Teaching Help	Review midterm quiz settings for MIS 335/635
+20447054	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20447051	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20447037	Thin Clients & Virtual Desktops	Replace thin client mouse
+20444423	D2L Tools, Zoom & Teaching Help	Where to leave feedback on D2L's new content experience
+20441295	Business Apps, TDX, Web & Knowledge Base	Create analytics database table for Power BI dashboards
+20446715	Software & Licensing	Trouble installing Office on personal computer
+20446704	ID Badges & Door Access	Remove a misprinted card's RFID from the credential system
+20446470	D2L Tools, Zoom & Teaching Help	Faculty has D2L questions for DSCI 455
+20446738	Accounts, Logins & Permissions	Which mailing list reaches staff only
+20447020	Computers, Loaners & Equipment	Return imaged student loaner laptops
+20447025	Routine Classroom Checks	Logged round of room checks
+20447014	Thin Clients & Virtual Desktops	Replace two thin client mice
+20446876	D2L Course Sites & Enrollment	Merge BIOL 489 and ESCI 489 sites
+20446832	Routine Classroom Checks	Logged round of room checks
+20446831	Routine Classroom Checks	Logged round of room checks, two unplugged AV units noted
+20445716	Computers, Loaners & Equipment	Prepare two printers for the HLC visit
+20446748	Software & Licensing	Adobe account for staff member
+20446708	Accounts, Logins & Permissions	Remove former student employee's TDX access
+20446742	ID Badges & Door Access	Replace damaged card
+20446690	ID Badges & Door Access	Reprint badge that failed at parking; clear old RFID
+20446668	Computers, Loaners & Equipment	Change the cost center on a cell phone line
+20446665	ID Badges & Door Access	Replace expired card
+20446656	ID Badges & Door Access	Faculty ID for someone with a student ID
+20446583	Computers, Loaners & Equipment	Clean and update student loaner laptops
+20446034	Computers, Loaners & Equipment	New batteries and imaging for loaner laptops
+20446150	D2L Course Sites & Enrollment	Copy content into and update IBUS 311
+20446151	Accounts, Logins & Permissions	Turn on employee email for student worker
+20446188	Accounts, Logins & Permissions	New HR staff member cannot use TDX or its dashboard
+20446207	D2L Course Sites & Enrollment	Are D2L shells created automatically for PLA/SDIS courses
+20446309	Accounts, Logins & Permissions	Force password reset on a fraud-affected StarID
+20446540	Routine Classroom Checks	Logged round of room checks
+20445475	Thin Clients & Virtual Desktops	Auto sign-in of thin clients to the MEC desktop pool
+20446455	ID Badges & Door Access	Nursing badge
+20446428	ID Badges & Door Access	Nursing badge
+20446426	ID Badges & Door Access	Nursing badge
+20446415	Computers, Loaners & Equipment	Help student print at correct paper size
+20446413	Computers, Loaners & Equipment	Replace keyboard at the lab printer station
+20446412	Routine Classroom Checks	Logged round of room checks
+20446410	Routine Classroom Checks	Logged round of room checks, missing Acrobat Reader noted
+20446408	Routine Classroom Checks	Logged round of room checks
+20446065	Business Apps, TDX, Web & Knowledge Base	Fix field editing and wording on the position request form
+20446384	ID Badges & Door Access	Second ID
+20446370	ID Badges & Door Access	ID for new student
+20445984	Accounts, Logins & Permissions	Student cannot log in to D2L; EPPN error
+20446356	ID Badges & Door Access	Replace lost badge
+20444785	Classroom AV, Conference Rooms & Signage	ShareLink app not displaying shared content
+20446182	Software & Licensing	Adobe account for new HR employee
+20446324	ID Badges & Door Access	Replace lost badge
+20446306	ID Badges & Door Access	First ID badge
+20442298	Accounts, Logins & Permissions	Staff member requests DHCP server access
+20445092	Network, Servers & Security	Install phone jack (title only)
+20440137	Network, Servers & Security	Connect training mannequin to Wi-Fi
+20443936	Accounts, Logins & Permissions	Azure sync not filling groups needed for IVS
+20443942	Accounts, Logins & Permissions	How scripts update door-access and other group memberships
+20445409	Network, Servers & Security	Open outbound ports on a script server
+20446143	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20446155	D2L Tools, Zoom & Teaching Help	D2L help during a staffing emergency
+20446130	ID Badges & Door Access	Replace lost badge
+20445978	Software & Licensing	Student cannot download Microsoft Project
+20446110	ID Badges & Door Access	Replace ID that fails at the printer
+20440074	Computers, Loaners & Equipment	Lifecycle replacement of a Mac
+20446028	Routine Classroom Checks	Logged round of room checks
+20446027	Computers, Loaners & Equipment	Image and check a laptop
+20446003	ID Badges & Door Access	First ID badge
+20446579	D2L Course Sites & Enrollment	New shell, course copy and enrollment mapping for BLAW 310
+20444702	Business Apps, TDX, Web & Knowledge Base	Adjust availability in Microsoft Bookings
+20445970	Accounts, Logins & Permissions	Add student worker to employee account group
+20445615	ID Badges & Door Access	ID for new student
+20445975	Accounts, Logins & Permissions	Student blocked until identity is verified
+20445983	Accounts, Logins & Permissions	Student could not sign in to email
+20445982	Software & Licensing	Use Photoshop through the virtual lab
+20445906	ID Badges & Door Access	Faculty badge
+20445904	ID Badges & Door Access	Expired card no longer opens ramp or buildings
+20443135	Recurring Scheduled IT Jobs	Biweekly executive status feed
+20445856	D2L Course Sites & Enrollment	Update course content and quiz order for astronomy
+20445847	ID Badges & Door Access	Replace lost badge
+20445765	ID Badges & Door Access	ID badge for new student
+20445634	Thin Clients & Virtual Desktops	Test reimaged thin clients in the lab
+20445614	Software & Licensing	Install Office on student's new computer
+20445087	D2L Tools, Zoom & Teaching Help	Clean up D2L gradebooks
+20444720	Business Apps, TDX, Web & Knowledge Base	Fix funding section of a Search & Selection request (from form answers)
+20445712	Computers, Loaners & Equipment	Instructor needs help printing
+20445473	D2L Tools, Zoom & Teaching Help	Assignment and gradebook setup in HSCD 590G
+20445390	Computers, Loaners & Equipment	Clean and image a student loaner laptop
+20445198	Network, Servers & Security	PBS website blocked by web filter
+20445310	D2L Tools, Zoom & Teaching Help	Use Kurzweil to read PDFs aloud
+20445613	ID Badges & Door Access	Replacement card
+20441629	Computers, Loaners & Equipment	Refresh TRIO laptops and review iPads
+20445065	Computers, Loaners & Equipment	Test-image AMD trial computers
+20445604	Classroom AV, Conference Rooms & Signage	Show visiting instructor the room 215 technology
+20445597	D2L Course Sites & Enrollment	Update lecture content in PSYC 317
+20445296	Recurring Scheduled IT Jobs	Monthly harvesting maintenance
+20444630	Classroom AV, Conference Rooms & Signage	Overview of room technology and ID card test
+20445534	ID Badges & Door Access	ID for new student; library printer jammed
+20445533	ID Badges & Door Access	ID card for new student
+20445478	Accounts, Logins & Permissions	Local user accounts on two nursing laptops
+20445527	ID Badges & Door Access	Replace lost ID card
+20445385	Business Apps, TDX, Web & Knowledge Base	Send calendar invites for safety training to all faculty
+20444859	Software & Licensing	Install Microsoft Project on personal computer
+20445083	Computers, Loaners & Equipment	Replace keyboard on SEC 212 computer
+20443136	Classroom AV, Conference Rooms & Signage	Projector and extended display faults in M2800
+20442152	Thin Clients & Virtual Desktops	Slow apps, lost connection and blank screen on thin client
+20442592	Classroom AV, Conference Rooms & Signage	Left and right projectors swapped in M1500
+20442153	Thin Clients & Virtual Desktops	Virtual desktop hangs on Group Policy at login in M2300
+20442029	Thin Clients & Virtual Desktops	Virtual desktop opened at small size in M2200
+20441966	Thin Clients & Virtual Desktops	Black screen and wrong scaling at login in M2500
+20445514	ID Badges & Door Access	Replace expired ID
+20445505	D2L Tools, Zoom & Teaching Help	Assignment due dates in D2L and ALEKS questions
+20444929	D2L Course Sites & Enrollment	Hide a second-half course until it starts
+20444865	D2L Tools, Zoom & Teaching Help	Student asked to interview IT staff for a class (best fit)
+20444852	ID Badges & Door Access	Card reader behaved oddly at exterior doors
+20442335	Classroom AV, Conference Rooms & Signage	Left and right projectors swapped in M1300
+20442590	Classroom AV, Conference Rooms & Signage	Extended display shows no signal
+20443020	Thin Clients & Virtual Desktops	Virtual desktop login hangs, then black screen in M2400
+20442026	Thin Clients & Virtual Desktops	Screen froze at login in M1900
+20442025	Thin Clients & Virtual Desktops	Virtual desktop opened at small size in M2100
+20442022	Classroom AV, Conference Rooms & Signage	Wall TV, projector and login faults in M2500
+20441964	Classroom AV, Conference Rooms & Signage	Projector would not start and login hung in M2800
+20441954	Thin Clients & Virtual Desktops	Long black screen at virtual desktop login in M2900
+20441926	Thin Clients & Virtual Desktops	Timed black-screen delays at login in M2600
+20445195	Accounts, Logins & Permissions	Guest accounts for SCSU class at PSPSC
+20445332	Computers, Loaners & Equipment	Put staff image on a laptop
+20439599	Computers, Loaners & Equipment	Replace library security-camera computer
+20443300	Accounts, Logins & Permissions	Callback about a virtual account
+20445176	Accounts, Logins & Permissions	Signed in to instructor account instead of student account
+20445442	D2L Tools, Zoom & Teaching Help	Change discussion groups after a withdrawal
+20444688	D2L Tools, Zoom & Teaching Help	Gradebook display settings for two courses
+20444594	ID Badges & Door Access	Upload cross-reference list for ID cards
+20445432	D2L Tools, Zoom & Teaching Help	Convert student's Apple Pages submission
+20445206	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20445279	D2L Tools, Zoom & Teaching Help	Extra credit in D2L gradebook
+20445410	ID Badges & Door Access	Replace returning student's expired badge
+20445394	ID Badges & Door Access	ID badge for new student
+20441775	Recurring Scheduled IT Jobs	Holiday closure checklist for hours, sign and phones
+20445073	D2L Course Sites & Enrollment	Reopen a summer course for students
+20441354	Network, Servers & Security	Test network around PSPSC building
+20445314	D2L Tools, Zoom & Teaching Help	Discussion link behaves differently in one week
+20445308	D2L Course Sites & Enrollment	Transfer and update content from past course
+20445307	D2L Tools, Zoom & Teaching Help	Video link rejected by D2L
+20445265	D2L Tools, Zoom & Teaching Help	Walkthrough of D2L assignments and discussions
+20445264	Classroom AV, Conference Rooms & Signage	Follow-up on classroom video playback
+20445262	Computers, Loaners & Equipment	Help student print
+20445259	D2L Course Sites & Enrollment	New enrollee asks when course site opens
+20445260	Classroom AV, Conference Rooms & Signage	Follow-up on laptop connection in L210
+20445254	Accounts, Logins & Permissions	Instructor used wrong username format to sign in
+20445230	ID Badges & Door Access	Replace altered nursing badge
+20444549	Software & Licensing	Install M365 suite for a Copilot user (from form answers; no description)
+20445218	ID Badges & Door Access	Replacement ID
+20445205	Computers, Loaners & Equipment	Clean and image loaner laptops
+20442511	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20442435	Recurring Scheduled IT Jobs	Monthly review of administrative access
+20445177	D2L Tools, Zoom & Teaching Help	Where to find options in D2L's new content experience
+20445175	D2L Tools, Zoom & Teaching Help	What login counts in D2L class progress mean
+20445174	D2L Tools, Zoom & Teaching Help	Student unsure content was available in CJS 360
+20445172	D2L Tools, Zoom & Teaching Help	Leftover release dates blocked students from content
+20445171	D2L Course Sites & Enrollment	Remove duplicate assignment folders in PSYC 100
+20445170	D2L Tools, Zoom & Teaching Help	Post a video announcement in D2L
+20445133	ID Badges & Door Access	Replace expired card
+20443001	Software & Licensing	Adobe account for new employee
+20444863	Classroom AV, Conference Rooms & Signage	Stand by at start of class for room technology
+20442553	Software & Licensing	Adobe Creative Cloud account for new faculty
+20445069	ID Badges & Door Access	ID badge for new student
+20445037	ID Badges & Door Access	ID badge for new student
+20444321	Accounts, Logins & Permissions	Give student employee access to instructor virtual desktops
+20445013	D2L Course Sites & Enrollment	Dropped student wants to be back in course right away
+20445015	ID Badges & Door Access	ID for new student
+20444517	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20444242	Thin Clients & Virtual Desktops	Blank screens and app errors on virtual desktop in M1700
+20442934	Classroom AV, Conference Rooms & Signage	Left and right projectors swapped in M1300
+20444977	ID Badges & Door Access	ID badge for new student
+20444550	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20444455	Software & Licensing	Assign Copilot license
+20444955	ID Badges & Door Access	Replace lost badge
+20444954	ID Badges & Door Access	ID badge for new student
+20444943	Routine Classroom Checks	Logged round of room checks
+20444332	Computers, Loaners & Equipment	Clean and image student loaner laptops
+20444926	D2L Tools, Zoom & Teaching Help	Create student groups in NURS 424
+20444925	D2L Tools, Zoom & Teaching Help	Create student groups in NURS 314
+20442698	D2L Course Sites & Enrollment	Set up THEA 321 site from syllabus
+20444908	ID Badges & Door Access	ID badge for new student
+20444907	ID Badges & Door Access	ID badge for new student
+20444870	Computers, Loaners & Equipment	Return cleaned and imaged laptops
+20444820	Computers, Loaners & Equipment	How to copy and paste on a new laptop
+20444819	D2L Course Sites & Enrollment	Copy WRIT 231 content
+20444803	Routine Classroom Checks	Logged round of room checks
+20444797	D2L Tools, Zoom & Teaching Help	Download a syllabus from D2L to share
+20444699	Classroom AV, Conference Rooms & Signage	Help starting class with room technology
+20444795	D2L Tools, Zoom & Teaching Help	Gradebook exemptions and private Q&A forum
+20444334	D2L Course Sites & Enrollment	Reset CFS 484 site to empty shell
+20444373	ID Badges & Door Access	ID badge for new staff
+20444355	ID Badges & Door Access	ID badge for new student
+20444294	ID Badges & Door Access	ID badge for new student
+20444293	ID Badges & Door Access	ID badge for new student
+20444292	ID Badges & Door Access	ID badge for new student
+20444291	ID Badges & Door Access	ID badge for new student
+20444290	D2L Course Sites & Enrollment	Merge two sections of 325L
+20444287	D2L Tools, Zoom & Teaching Help	Add Q&A forums to NURS 220 courses
+20442615	Software & Licensing	Assign Copilot license
+20444261	Software & Licensing	Install XAMPP on a loaner laptop for a course
+20443708	Computers, Loaners & Equipment	Set up monitors in a new office
+20443790	D2L Tools, Zoom & Teaching Help	Gradebook and discussion design consultation
+20444254	ID Badges & Door Access	ID badge for new student
+20444249	ID Badges & Door Access	New ID badge
+20444248	ID Badges & Door Access	Reprint ID
+20444247	ID Badges & Door Access	ID badge for new student
+20443912	D2L Tools, Zoom & Teaching Help	Use a protected Excel sheet in a D2L assignment
+20444241	ID Badges & Door Access	ID badge for new student
+20444240	ID Badges & Door Access	ID badge for new student
+20444232	ID Badges & Door Access	First ID badge
+20444228	ID Badges & Door Access	ID for new student
+20444222	ID Badges & Door Access	ID badge for new student
+20444220	ID Badges & Door Access	ID badge for new student
+20444215	ID Badges & Door Access	ID badge for new student
+20444214	ID Badges & Door Access	ID badge for new student
+20444211	ID Badges & Door Access	ID badge for new student
+20444210	ID Badges & Door Access	ID badge for new student
+20444207	ID Badges & Door Access	Reprint badge
+20444204	ID Badges & Door Access	New ID badge
+20444201	ID Badges & Door Access	New ID badge
+20444186	ID Badges & Door Access	First ID badge
+20444184	ID Badges & Door Access	First ID badge
+20444183	ID Badges & Door Access	First ID badge
+20444182	ID Badges & Door Access	First ID badge
+20443969	D2L Tools, Zoom & Teaching Help	Can an instructor use Respondus in PSYC 100
+20444181	ID Badges & Door Access	First ID badge
+20444180	ID Badges & Door Access	First ID badge
+20444177	ID Badges & Door Access	First ID badge
+20444176	ID Badges & Door Access	First ID badge
+20444011	D2L Tools, Zoom & Teaching Help	Weighted gradebook and discussion choices for MIS 694
+20444777	Routine Classroom Checks	Logged round of room checks
+20444175	ID Badges & Door Access	First ID badge
+20442182	Business Apps, TDX, Web & Knowledge Base	Update service desk hours in KB article
+20444083	D2L Tools, Zoom & Teaching Help	Turn on LockDown Browser for PSYC 312
+20444039	ID Badges & Door Access	Student asks whether ID card still works
+20444024	D2L Tools, Zoom & Teaching Help	Private Q&A forum for nursing informatics
+20444001	ID Badges & Door Access	Replace lost badge
+20443998	ID Badges & Door Access	ID for new student
+20443997	D2L Tools, Zoom & Teaching Help	One-to-one discussion areas for DENH 410
+20443996	ID Badges & Door Access	ID for new student
+20443987	Routine Classroom Checks	Logged round of room checks, update failures noted
+20443982	D2L Course Sites & Enrollment	Replace syllabus and lecture files in a course
+20443979	ID Badges & Door Access	First ID badge
+20443299	D2L Tools, Zoom & Teaching Help	Gradebook help for ACCT 512
+20443968	ID Badges & Door Access	First ID badge
+20442056	D2L Tools, Zoom & Teaching Help	D2L setup and grading session for community faculty
+20443955	ID Badges & Door Access	First ID badge
+20443952	D2L Course Sites & Enrollment	Combined PSYC 365I site with copied content
+20443941	D2L Tools, Zoom & Teaching Help	Q&A forums for NURS 410
+20443940	ID Badges & Door Access	First ID badge
+20443925	ID Badges & Door Access	Replacement ID
+20443420	Classroom AV, Conference Rooms & Signage	Projector image tearing and green dots in M2400
+20443902	D2L Course Sites & Enrollment	Student could not see courses before opening date
+20443885	ID Badges & Door Access	First ID badge
+20443869	D2L Tools, Zoom & Teaching Help	Attach files to assignments in new content experience
+20443662	D2L Course Sites & Enrollment	Reset MIS 100 section and copy colleague's content
+20443627	Classroom AV, Conference Rooms & Signage	Test room 107 technology after upgrade
+20443626	Classroom AV, Conference Rooms & Signage	Test room 106 technology after upgrade
+20443486	Classroom AV, Conference Rooms & Signage	Check-in support for a department meeting room
+20443618	ID Badges & Door Access	ID badge for new student
+20443610	ID Badges & Door Access	ID badge for new student
+20443574	D2L Tools, Zoom & Teaching Help	Add First Day textbook links to three courses
+20443571	D2L Tools, Zoom & Teaching Help	Add First Day textbook links
+20443548	ID Badges & Door Access	ID badge for new student
+20443543	ID Badges & Door Access	ID badge for new student
+20441550	Business Apps, TDX, Web & Knowledge Base	Bring ISRS tables into the reporting database
+20441674	D2L Course Sites & Enrollment	Rebuild UTP student handbook in a D2L site
+20442915	Computers, Loaners & Equipment	Headset for library study room
+20442917	Accounts, Logins & Permissions	Webex account for an extension
+20442935	Computers, Loaners & Equipment	Lend laptop charger for final exam
+20443469	ID Badges & Door Access	Replace old ID
+20443468	ID Badges & Door Access	First ID badge
+20443849	D2L Tools, Zoom & Teaching Help	Alternatives to VoiceThread and gradebook review
+20443844	ID Badges & Door Access	ID for new student
+20443841	D2L Course Sites & Enrollment	Add handouts to three course sites
+20443831	ID Badges & Door Access	First ID badge
+20443830	ID Badges & Door Access	First ID badge
+20443812	D2L Course Sites & Enrollment	Set up ETHS 304 from summer course
+20443822	ID Badges & Door Access	First ID badge
+20443820	ID Badges & Door Access	First ID badge
+20443802	D2L Course Sites & Enrollment	Upload three new syllabi and remove old items
+20443273	Computers, Loaners & Equipment	Update print systems after printer move
+20443770	D2L Tools, Zoom & Teaching Help	Checklists and content layout consultation
+20443743	ID Badges & Door Access	ID badge for new student
+20443742	D2L Course Sites & Enrollment	Set up weekly assignment folders in three courses
+20443735	D2L Tools, Zoom & Teaching Help	How to update a document in D2L
+20443716	ID Badges & Door Access	ID badge for new student
+20443680	ID Badges & Door Access	Replace badge that stopped opening suite and ramp
+20443007	D2L Tools, Zoom & Teaching Help	Drop lowest score in HSCI 330 gradebook
+20443438	ID Badges & Door Access	ID badge for new student
+20443435	ID Badges & Door Access	ID badge for new student
+20443026	D2L Tools, Zoom & Teaching Help	Custom grade calculation for CompTIA exam
+20443424	ID Badges & Door Access	First ID badge
+20443421	ID Badges & Door Access	ID badge for new student
+20443414	ID Badges & Door Access	ID badge for new student
+20443412	ID Badges & Door Access	ID badge for new student
+20443086	Computers, Loaners & Equipment	Return cleaned and imaged loaner laptops
+20443105	Computers, Loaners & Equipment	Swap three loaner laptops for newer ones
+20443127	D2L Tools, Zoom & Teaching Help	Set up First Day textbook link for MATH 115
+20443409	D2L Tools, Zoom & Teaching Help	Week 10 discussion missing from course content
+20443235	D2L Tools, Zoom & Teaching Help	Ways to let students type in class without AI tools
+20443406	ID Badges & Door Access	ID badge for new student
+20443405	D2L Course Sites & Enrollment	Course copy (title only)
+20443399	ID Badges & Door Access	ID badge for new student
+20443398	ID Badges & Door Access	Reprint; library printer not working
+20443388	ID Badges & Door Access	ID badge for new student
+20443375	ID Badges & Door Access	Replacement ID
+20443368	D2L Tools, Zoom & Teaching Help	Private discussions for two PSYC courses
+20443367	ID Badges & Door Access	First ID badge
+20443366	D2L Tools, Zoom & Teaching Help	Delete a stuck grade item in NURS 314
+20443310	Computers, Loaners & Equipment	Install docking station in an office
+20443285	D2L Course Sites & Enrollment	Clear MIS 100 site after instructor change
+20442820	D2L Course Sites & Enrollment	Course copy, banner and interface questions for CHEM 108
+20443238	D2L Tools, Zoom & Teaching Help	Packback and gradebook setup for two PSYC courses
+20443112	Recurring Scheduled IT Jobs	Biweekly executive status feed
+20443221	Routine Classroom Checks	Logged round of room checks
+20443208	D2L Tools, Zoom & Teaching Help	Summer gradebook help for ACCT 512
+20443173	D2L Course Sites & Enrollment	Merge NURS 304P sections and check course access
+20443165	ID Badges & Door Access	ID badge for new security officer
+20443132	ID Badges & Door Access	Replace old ID
+20443114	ID Badges & Door Access	ID badge for new staff member
+20443091	ID Badges & Door Access	ID badge for new employee
+20443084	ID Badges & Door Access	Replace old student ID
+20443083	ID Badges & Door Access	ID badge for new student
+20443082	ID Badges & Door Access	ID badge for new student
+20443079	ID Badges & Door Access	Replacement badge
+20443073	ID Badges & Door Access	ID badge for new student
+20443070	ID Badges & Door Access	First ID badge
+20443064	D2L Course Sites & Enrollment	Update HSVP 308 site to match syllabus
+20443059	ID Badges & Door Access	ID badge for new student
+20443053	ID Badges & Door Access	ID badge for new student
+20443052	ID Badges & Door Access	ID badge for new employee
+20443049	ID Badges & Door Access	ID badge for new employee
+20443048	ID Badges & Door Access	ID badge for new employee
+20443046	ID Badges & Door Access	ID badge for new employee
+20442798	Recurring Scheduled IT Jobs	Monthly harvesting maintenance
+20442013	Computers, Loaners & Equipment	Continuing problems with faculty laptop
+20442997	ID Badges & Door Access	New ID
+20442991	ID Badges & Door Access	New ID
+20442951	D2L Tools, Zoom & Teaching Help	Personal Q&A forums for several courses
+20442938	D2L Course Sites & Enrollment	Merge two course shells
+20442919	D2L Course Sites & Enrollment	Reset and refill DENH 600 development site
+20442903	ID Badges & Door Access	First ID badge
+20442902	ID Badges & Door Access	First ID badge
+20442859	D2L Tools, Zoom & Teaching Help	Q&A forums for NURS 424 and 425
+20442533	Computers, Loaners & Equipment	Replace docking station
+20442325	Accounts, Logins & Permissions	HTC student's account is disabled
+20442874	ID Badges & Door Access	ID badge for new CSG worker
+20442852	D2L Course Sites & Enrollment	Reset MIS 380 after instructor change
+20440894	Recurring Scheduled IT Jobs	Monthly 911 endpoint location certification
+20442184	Network, Servers & Security	Update service desk hours in phone system
+20442775	Software & Licensing	Adobe account for new faculty
+20442567	Classroom AV, Conference Rooms & Signage	Room support for a department meeting
+20442425	D2L Tools, Zoom & Teaching Help	Turn on Zoom integration in D2L courses
+20442682	Accounts, Logins & Permissions	Student cannot sign in at lab station
+20442762	Routine Classroom Checks	Logged round of room checks
+20442756	ID Badges & Door Access	ID badge for new student
+20442732	D2L Course Sites & Enrollment	Update HSER 455 site to match syllabus
+20442731	ID Badges & Door Access	New ID
+20442730	ID Badges & Door Access	New ID
+20442702	D2L Tools, Zoom & Teaching Help	Create one-week discussion in WRIT 131
+20442676	D2L Course Sites & Enrollment	Update HSER 346 site to match syllabus
+20442669	D2L Course Sites & Enrollment	Merge BIOL 417 and ESCI 417
+20442636	ID Badges & Door Access	ID badge for new staff member
+20442631	ID Badges & Door Access	ID badge for new student
+20441022	Accounts, Logins & Permissions	Century student cannot sign in at PSPSC computers
+20442616	ID Badges & Door Access	New ID
+20442566	ID Badges & Door Access	ID card for new student
+20442547	ID Badges & Door Access	Badge does not open parking ramp
+20442493	D2L Tools, Zoom & Teaching Help	Restructure Week 13 discussion forums
+20442522	Computers, Loaners & Equipment	Hard-drive disposal certificate for a copier
+20442314	Software & Licensing	Adobe ID for Mac user
+20442316	Software & Licensing	Adobe ID for faculty Mac
+20442482	D2L Course Sites & Enrollment	Temporary D2L account and development site for new faculty
+20442174	D2L Tools, Zoom & Teaching Help	Update Norton textbook links for new edition
+20442035	Business Apps, TDX, Web & Knowledge Base	Edit an existing digital form or process (from form answers)
+20441095	Computers, Loaners & Equipment	Check whether returned library iPads can be updated
+20442461	D2L Course Sites & Enrollment	Check student's course activity for a fraud review
+20442131	D2L Course Sites & Enrollment	Update modules and files in a course
+20440940	Network, Servers & Security	Firewall rules for PrintAware print auditing
+20441106	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20441049	Recurring Scheduled IT Jobs	Monthly review of administrative access
+20441274	Accounts, Logins & Permissions	Student worker needs license to sign in to Webex
+20441999	Software & Licensing	Adobe account for new faculty
+20441998	Software & Licensing	Adobe account for new faculty
+20442062	Classroom AV, Conference Rooms & Signage	Replace projector in room 103
+20442061	Routine Classroom Checks	Logged round of room checks
+20442058	D2L Course Sites & Enrollment	Build new course module with matching discussion
+20441458	Classroom AV, Conference Rooms & Signage	Mac will not display through USB-C in LIB 306
+20442028	Computers, Loaners & Equipment	Group policy updates fail on many room computers
+20441342	Computers, Loaners & Equipment	Desktop fails to image
+20441663	D2L Course Sites & Enrollment	Remove old and redundant D2L courses
+20441621	D2L Tools, Zoom & Teaching Help	Convert student's Apple Pages submission
+20441965	Classroom AV, Conference Rooms & Signage	Rear TV left on in M2800
+20441914	D2L Tools, Zoom & Teaching Help	Gradebook and assignment session
+20441907	ID Badges & Door Access	Replace faded badge that fails at doors
+20441888	ID Badges & Door Access	Replacement badge
+20441879	Software & Licensing	Adobe account to use Adobe Express
+20441601	Thin Clients & Virtual Desktops	Instructor virtual desktops show black screen in M2700
+20441720	Computers, Loaners & Equipment	Image a laptop
+20440680	ID Badges & Door Access	ID badge for library intern
+20441540	Accounts, Logins & Permissions	Guest login for a vendor
+20440635	Recurring Scheduled IT Jobs	Holiday closure updates
+20441776	ID Badges & Door Access	ID badge for new student
+20441245	Thin Clients & Virtual Desktops	Instructor station froze at login
+20441639	Software & Licensing	Adobe account for new employee
+20441678	D2L Course Sites & Enrollment	Copy MKTG 600 to spring
+20441465	Computers, Loaners & Equipment	Image a laptop
+20441706	Routine Classroom Checks	Second-floor room checks at MEC, black screen noted
+20441155	D2L Tools, Zoom & Teaching Help	Request to connect Genio to D2L
+20441451	Computers, Loaners & Equipment	Image and return student loaner laptops
+20441582	Computers, Loaners & Equipment	Upgrade unsupported macOS on a laptop
+20441079	Classroom AV, Conference Rooms & Signage	Lecture capture mode does not lower screens in two rooms
+20442452	D2L Course Sites & Enrollment	Check course activity for an identity-theft claim
+20442406	Routine Classroom Checks	Logged round of room checks
+20442348	D2L Tools, Zoom & Teaching Help	Rebuild personal Q&A forum in NURS 647
+20442293	Software & Licensing	Adobe account for new faculty
+20442057	Accounts, Logins & Permissions	Turn on employee email for student workers
+20442290	ID Badges & Door Access	ID badge for new staff member
+20441722	D2L Course Sites & Enrollment	Refresh CDATS site in D2L with links to KB articles
+20442275	Classroom AV, Conference Rooms & Signage	Update department Owl camera
+20442027	Software & Licensing	Adobe Creative Cloud stuck installing on a laptop
+20441343	Computers, Loaners & Equipment	Image a desktop
+20442273	ID Badges & Door Access	Extend expiring card that failed in SEC
+20442232	D2L Tools, Zoom & Teaching Help	Find content statistics in new content experience
+20442208	ID Badges & Door Access	ID badge for new student
+20442206	ID Badges & Door Access	ID badge for new student
+20442204	ID Badges & Door Access	ID badge for new student
+20442175	D2L Course Sites & Enrollment	Merge two HSER 368 sections
+20442023	Thin Clients & Virtual Desktops	Lost connection at station in M2900
+20442134	ID Badges & Door Access	ID badge for new student
+20440324	Business Apps, TDX, Web & Knowledge Base	Build Mission and Vision nomination form
+20441634	D2L Course Sites & Enrollment	Post student work examples to HSER 346 site
+20441568	ID Badges & Door Access	ID badge for new staff
+20441517	ID Badges & Door Access	New ID
+20441506	Computers, Loaners & Equipment	Wired mouse for FH 336
+20441504	ID Badges & Door Access	ID card for new student
+20439520	Recurring Scheduled IT Jobs	Monthly review of administrative access
+20439601	Recurring Scheduled IT Jobs	Monthly vulnerability management
+20440388	Software & Licensing	VirtualBox install blocked on a loaner laptop
+20441217	Computers, Loaners & Equipment	Upgrade old Windows 10 laptop
+20441403	ID Badges & Door Access	Nursing badge
+20441402	ID Badges & Door Access	ID for new student
+20441394	ID Badges & Door Access	ID for new student
+20441252	D2L Tools, Zoom & Teaching Help	Student needs help with a virtual meeting assignment
+20441362	Routine Classroom Checks	Second-floor room checks at MEC, no issues
+20441349	Classroom AV, Conference Rooms & Signage	Swap document camera in 209/211
+20441035	Classroom AV, Conference Rooms & Signage	Wrong audio output selected in M1900
+20441037	Computers, Loaners & Equipment	Image staff laptops
+20441033	Routine Classroom Checks	First- and second-floor room checks at MEC
+20440978	D2L Course Sites & Enrollment	Post journal example to HSER 346 site
+20440970	D2L Course Sites & Enrollment	Check activity and remove fraudulent student from courses
+20440965	Classroom AV, Conference Rooms & Signage	Document camera would not turn on in M1500
+20440962	Classroom AV, Conference Rooms & Signage	Correct the audio-output instruction sheet in M1800
+20440404	Computers, Loaners & Equipment	Image and assign staff laptops
+20440697	Computers, Loaners & Equipment	Image and assign staff laptops
+20440875	Business Apps, TDX, Web & Knowledge Base	Update VoiceThread KB article
+20440800	Business Apps, TDX, Web & Knowledge Base	Test of a USO updates form
+20440473	Network, Servers & Security	Faculty laptop cannot connect to Wi-Fi at home
+20440829	Accounts, Logins & Permissions	Former student wants temporary email access
+20440830	Accounts, Logins & Permissions	Former student wants temporary email access
+20440827	Business Apps, TDX, Web & Knowledge Base	Test of remote support link in a ticket (title only)
+20440821	D2L Tools, Zoom & Teaching Help	Reopen and extend a student's exam
+20440500	ID Badges & Door Access	Two more access cards for IET suite
+20440562	D2L Tools, Zoom & Teaching Help	Add bonus points to NURS 462 gradebook
+20440778	ID Badges & Door Access	ID badge for new student
+20440733	Classroom AV, Conference Rooms & Signage	Take down instructor stations for classroom upgrade
+20439688	Recurring Scheduled IT Jobs	Monthly 911 endpoint location certification
+20440447	Network, Servers & Security	Allow iPad on Metro_Legacy Wi-Fi
+20440028	Computers, Loaners & Equipment	Image instructor station computers
+20440029	Computers, Loaners & Equipment	Image instructor station computers
+20440650	Business Apps, TDX, Web & Knowledge Base	Update Respondus KB article
+20439661	D2L Course Sites & Enrollment	Report a student's course participation
+20441028	D2L Course Sites & Enrollment	Prepare HIST 333 site for fall: gradebook, quizzes and dates
+20441331	D2L Tools, Zoom & Teaching Help	Ways to set up journal assignments
+20441319	Classroom AV, Conference Rooms & Signage	Wall TV left on in M2800
+20441320	Thin Clients & Virtual Desktops	Black screen at instructor station login
+20441314	Classroom AV, Conference Rooms & Signage	Room display in M2110 showed unavailable
+20441312	D2L Course Sites & Enrollment	Post journal example to HSER 346 site
+20441296	Thin Clients & Virtual Desktops	Instructor could not get into virtual desktop in M1900
+20440888	Computers, Loaners & Equipment	Laptops fail to image
+20440622	Network, Servers & Security	Phones for three classrooms
+20440093	Computers, Loaners & Equipment	Student cannot print at MEC
+20441278	ID Badges & Door Access	Replace lost card
+20441247	ID Badges & Door Access	ID for new student
+20441246	ID Badges & Door Access	ID for new student
+20441036	Computers, Loaners & Equipment	Laptops fail to image
+20441207	ID Badges & Door Access	Replace worn ID
+20441197	ID Badges & Door Access	Reprint ID with better photo
+20440882	Classroom AV, Conference Rooms & Signage	Will VGA connection remain after classroom upgrade
+20440570	Software & Licensing	Adobe account for new employee
+20440094	Classroom AV, Conference Rooms & Signage	Owl camera for a class in H2200
+20440569	D2L Course Sites & Enrollment	New faculty needs course materials or development site
+20440472	Network, Servers & Security	Faculty laptop cannot connect to Wi-Fi at home
+20440615	ID Badges & Door Access	Replace lost nursing badge
+20440088	D2L Tools, Zoom & Teaching Help	Custom quiz grade formula
+20439536	Software & Licensing	BlueZone for new HR employee
+20440477	ID Badges & Door Access	ID badge for new student
+20440219	ID Badges & Door Access	Restore student worker's door access
+20440469	ID Badges & Door Access	New ID badge
+20440461	ID Badges & Door Access	ID badge for new student
+20440459	ID Badges & Door Access	New ID badge
+20439907	Accounts, Logins & Permissions	Set up staff member's access to remote support site
+20440400	ID Badges & Door Access	ID badge for new student
+20440236	Classroom AV, Conference Rooms & Signage	Rename speaker and microphone in 104 and test meetings
+20440403	Computers, Loaners & Equipment	Check newly imaged laptops and their Adobe install
+20441104	D2L Course Sites & Enrollment	Post student paper to HSER 346 site
+20440889	Classroom AV, Conference Rooms & Signage	Wall TV repeatedly found on in M2800
+20440825	Software & Licensing	Adobe account and Creative Cloud install
+20440927	Network, Servers & Security	Laptop could not reach domain from third-floor dock
+20441038	Recurring Scheduled IT Jobs	Monthly harvesting maintenance
+20441034	Computers, Loaners & Equipment	Move monitors to a new office

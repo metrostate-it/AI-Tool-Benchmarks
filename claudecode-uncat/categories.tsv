@@ -1,0 +1,13 @@
+code	category	definition
+BDG	RFID Badges & ID Cards	New, replacement, reprinted, expired, lost or non-working campus ID/RFID and nursing badges, plus card door-access levels.
+ACA	D2L & Academic Technology	Faculty and student help with D2L Brightspace (course copies, merges, resets, gradebooks, quizzes, discussions, content), LockDown Browser/Respondus, First Day links, Zoom teaching and participation checks.
+CLS	Classrooms, AV & Digital Signage	Routine classroom checks and the instructor-station, projector, audio, Owl, Zoom Room, ShareLink and digital-signage problems found in teaching and meeting spaces.
+OSL	Endpoint Imaging, Lifecycle & Configuration	Imaging and QC of staff, lab and loaner laptops/desktops; OS upgrades and end-of-life remediation (Win10/Win11 22H2, macOS); SCCM/Jamf/Group Policy device settings.
+ACC	Accounts, Access & Licenses	Creating, changing or removing accounts and rights: Adobe, M365/A1, Copilot, Webex, AD and TDX groups, guest/alumni/vendor access, server and application permissions.
+HW	Hardware, Peripherals & Asset Inventory	Failed or replaced devices and peripherals, docks, monitors, phones, printers, equipment moves, asset release/recycling/e-waste and inventory work.
+REC	Recurring Scheduled Operations	Repeating, calendar-driven work: monthly admin-access reviews, vulnerability management, 911 endpoint certification, harvesting, biweekly status feeds and holiday/seasonal hours updates.
+LOG	Login, Password & Printing Help	Walk-up and phone help for students (and occasionally instructors) who cannot sign in to lab machines, need a password reset, or need help printing/web print.
+DOC	Documentation, Forms & Internal Process	KB article writing and review, TDX/automation form changes, reports, campus communications, test tickets and other internal process work.
+SW	Software Install & Application Help	Installing or troubleshooting specific applications (Office, Adobe CC, SPSS, Project, VirtualBox, Kurzweil, etc.), file conversions and app how-to.
+NET	Network, Server, Telecom & Data	Firewall/port and wifi/MAC requests, eduroam and wired connectivity, server/VM and database work, web filtering, phones/jacks and identity-sync infrastructure.
+THN	Thin Client Upgrades & Issues	ThinOS 9-to-10 upgrades, Wyse config groups and tags, thin-client certificate/802.1X errors and thin-client lab setup and testing.

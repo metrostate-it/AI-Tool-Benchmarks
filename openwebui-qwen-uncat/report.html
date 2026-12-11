@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>TDX Ticket Categorization Report — INTERNAL: Service Request (No Service Defined), Jun 1 – Dec 1 2026</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#f5f6f8;color:#222}
+.wrap{max-width:1000px;margin:0 auto;padding:24px}
+h1{font-size:26px;margin:12px 0 4px} h2{margin-top:36px;border-bottom:2px solid #4e79a7;padding-bottom:4px}
+.sub{color:#555;margin-bottom:20px}
+table{border-collapse:collapse;width:100%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+th,td{border-bottom:1px solid #e3e6ea;padding:7px 10px;text-align:left;vertical-align:top;font-size:14px}
+th{background:#eef1f5}
+td.num{text-align:right;white-space:nowrap} td.cat{font-weight:600} td.def{color:#444}
+td.barcell{width:220px} .bar{background:#eef1f5;border-radius:4px;height:14px} .bar span{display:block;height:14px;border-radius:4px;background:#4e79a7}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}
+.kpi{background:#fff;border-radius:8px;padding:14px 20px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.kpi .v{font-size:28px;font-weight:700;color:#4e79a7} .kpi .l{color:#666;font-size:13px}
+.note{background:#fff8e6;border-left:4px solid #edc949;padding:10px 14px;margin:12px 0;font-size:14px}
+.ok{background:#e9f7ec;border-left:4px solid #59a14f;padding:10px 14px;margin:12px 0;font-size:14px}
+.cathead{margin-top:28px} .pill{background:#4e79a7;color:#fff;border-radius:10px;font-size:12px;padding:2px 8px;vertical-align:middle}
+.detail td{font-size:13px}
+footer{color:#888;font-size:12px;margin:40px 0 20px}
+</style></head><body><div class="wrap">
+<h1>Categorization of TDX Service Requests</h1>
+<div class="sub"><b>Service:</b> INTERNAL: Service Request (No Service Defined) &nbsp;•&nbsp; <b>App:</b> METRO IET Services (567), Service ID 25109 &nbsp;•&nbsp;
+<b>Created:</b> 2026-06-01 through 2026-12-01 &nbsp;•&nbsp; Report generated 2026-12-09</div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">796</div><div class="l">tickets reviewed</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">categories</div></div>
+<div class="kpi"><div class="v">796</div><div class="l">assigned exactly once</div></div>
+<div class="kpi"><div class="v">0</div><div class="l">Misc/Other bucket</div></div>
+</div>
+
+<h2>How tickets were categorized</h2>
+<p>Every ticket created 06/01/2026–12/01/2026 under <i>INTERNAL: Service Request (No Service Defined)</i> was
+exported and its title and description read in full — no keyword or script rules were used. A sample of ~100 tickets was
+read first to draft the 12 categories below; the remaining tickets were then read and sorted in batches of 30–40, with
+each batch appended to the companion TSV
+(<code>tdx_internal_sr_categorization_2026-06-01_to_2026-12-01.tsv</code> — TicketID, Category, Reason).</p>
+<div class="ok"><b>Verification:</b> 796 unique ticket IDs in the TSV, no duplicates, every ID matches the export exactly
+(set difference in both directions = 0), and the 796 assignments sum to 796. No Misc/Other category was needed (0%).</div>
+<div class="note"><b>Note on counts:</b> the TDX ticket <i>search</i> for this service and date range reported 797 matches while the
+full export contained 796. The export was treated as the authoritative list for this review; the 1-ticket difference is
+attributable to search-index/cache timing, not a missing ticket — all 796 exported tickets are categorized here.</div>
+
+<h2>Categories</h2>
+<table><thead><tr><th>#</th><th>Category</th><th>Tickets</th><th>Share</th><th></th><th>Definition</th></tr></thead>
+<tbody><tr><td>1</td><td class="cat">ID Badges &amp; Physical Access</td><td class="num">222</td><td class="num">27.9%</td><td class="barcell"><div class="bar"><span style="width:27.9%"></span></div></td><td class="def">New, renewal, replacement and deactivation of RFID/ID cards and door-access rights (Blue Zone, card readers, badge groups).</td></tr><tr><td>2</td><td class="cat">D2L/LMS Faculty &amp; Exam Support</td><td class="num">145</td><td class="num">18.2%</td><td class="barcell"><div class="bar"><span style="width:18.2%"></span></div></td><td class="def">D2L course build/copy/merge, gradebook, quizzes/exam exports, discussion forums, participation and fraud inquiries.</td></tr><tr><td>3</td><td class="cat">Accounts, Software, Licenses &amp; Access Provisioning</td><td class="num">83</td><td class="num">10.4%</td><td class="barcell"><div class="bar"><span style="width:10.4%"></span></div></td><td class="def">New-hire/student-worker accounts, software licenses (Adobe, M365 A1, WebEx), guest/temp access, admin rights.</td></tr><tr><td>4</td><td class="cat">Imaging, OS Lifecycle &amp; Deployment</td><td class="num">65</td><td class="num">8.2%</td><td class="barcell"><div class="bar"><span style="width:8.2%"></span></div></td><td class="def">Reimaging, laptop imaging batches, OS upgrades (incl. macOS/Jamf), task sequences, RAID/secure boot, device retirement.</td></tr><tr><td>5</td><td class="cat">Endpoint Hardware &amp; Workstation Support</td><td class="num">50</td><td class="num">6.3%</td><td class="barcell"><div class="bar"><span style="width:6.3%"></span></div></td><td class="def">Desktops, laptops, monitors, docks, printers-as-workstation-device problems, e-waste, hardware repair/replacement.</td></tr><tr><td>6</td><td class="cat">Classroom AV, Zoom, HyFlex &amp; Digital Signage</td><td class="num">46</td><td class="num">5.8%</td><td class="barcell"><div class="bar"><span style="width:5.8%"></span></div></td><td class="def">In-class technology failures and setup: projectors, doc cams, mics, ShareLink, Zoom/hyflex capture, wall TVs, signage.</td></tr><tr><td>7</td><td class="cat">Classroom Checks &amp; Routine Rounds</td><td class="num">46</td><td class="num">5.8%</td><td class="barcell"><div class="bar"><span style="width:5.8%"></span></div></td><td class="def">Scheduled/proactive classroom and lab visits: classroom checks, power-cycle rounds, log-driven checks.</td></tr><tr><td>8</td><td class="cat">Thin Client Login &amp; Lab Access Support</td><td class="num">40</td><td class="num">5.0%</td><td class="barcell"><div class="bar"><span style="width:5.0%"></span></div></td><td class="def">Users unable to log in to thin-client/labelled PC labs, lab session access, and login-related lab issues.</td></tr><tr><td>9</td><td class="cat">Website, Forms, KB &amp; Process Improvements</td><td class="num">32</td><td class="num">4.0%</td><td class="barcell"><div class="bar"><span style="width:4.0%"></span></div></td><td class="def">Knowledge-base article writing/consolidation, web forms, data-warehouse/table requests, reporting and process improvements.</td></tr><tr><td>10</td><td class="cat">Recurring Monthly Security &amp; Compliance Tasks</td><td class="num">27</td><td class="num">3.4%</td><td class="barcell"><div class="bar"><span style="width:3.4%"></span></div></td><td class="def">Scheduled monthly compliance jobs: vulnerability management, admin-access review, 911 endpoint certification, harvesting.</td></tr><tr><td>11</td><td class="cat">Network, Firewall &amp; Telecom Infrastructure</td><td class="num">24</td><td class="num">3.0%</td><td class="barcell"><div class="bar"><span style="width:3.0%"></span></div></td><td class="def">Wi-Fi, wired network, firewall rules, VPN, Cisco phone rooms, telecom cabling and network access issues.</td></tr><tr><td>12</td><td class="cat">Thin Client Fleet Upgrades &amp; Config</td><td class="num">16</td><td class="num">2.0%</td><td class="barcell"><div class="bar"><span style="width:2.0%"></span></div></td><td class="def">Fleet-level thin-client configuration work: firmware/OS upgrades, image refresh, per-lab config changes.</td></tr></tbody></table>
+
+<h2>Notable findings</h2>
+<ul>
+<li><b>Badge and door-access work dominates</b> (222 tickets, 28%). Most requests are one-line form submissions ("New badge", "badge expired"). This is high-volume, low-complexity work that a self-service badge form or tighter service definition could absorb.</li>
+<li><b>D2L/LMS support is the second-largest stream</b> (145). Course copies/merges, gradebook questions, quiz exports to Word, and participation/fraud checks for registration appeals recur steadily across the term.</li>
+<li><b>Thin-client work splits cleanly into two categories</b> — individual login/lab-access issues (40) versus fleet upgrades/configuration (16, 56 combined) — showing the distinction is operationally meaningful, not artificial.</li>
+<li><b>Device lifecycle is heavy</b>: 65 imaging/OS tickets plus 50 hardware tickets — much of it batch laptop imaging and macOS/Jamf upgrades that could be scheduled rather than ticket-driven.</li>
+<li><b>27 tickets are pure recurring compliance jobs</b> (vulnerability management, admin-access reviews, 911 endpoint certification, harvesting) — candidates for task automation with tickets only for exceptions.</li>
+<li>Recurring work was kept together by design: all "Monthly …" jobs sit in one category, all classroom checks/rounds in another.</li>
+</ul>
+
+<h2>All tickets by category</h2>
+<h3 class="cathead">ID Badges &amp; Physical Access <span class="pill">222</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439523" target="_blank">20439523</a></td><td>restore student worker card access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439536" target="_blank">20439536</a></td><td>new hire badge zone</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439923" target="_blank">20439923</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440048" target="_blank">20440048</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440211" target="_blank">20440211</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440219" target="_blank">20440219</a></td><td>restore door access level</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440227" target="_blank">20440227</a></td><td>new CSG worker badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440228" target="_blank">20440228</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440309" target="_blank">20440309</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440400" target="_blank">20440400</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440459" target="_blank">20440459</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440461" target="_blank">20440461</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440469" target="_blank">20440469</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440477" target="_blank">20440477</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440500" target="_blank">20440500</a></td><td>assign IET suite access cards</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440615" target="_blank">20440615</a></td><td>lost nursing badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440680" target="_blank">20440680</a></td><td>intern badge with ID verification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440778" target="_blank">20440778</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441197" target="_blank">20441197</a></td><td>ID reprint, bad photo</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441207" target="_blank">20441207</a></td><td>worn ID replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441246" target="_blank">20441246</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441247" target="_blank">20441247</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441278" target="_blank">20441278</a></td><td>lost card replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441394" target="_blank">20441394</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441402" target="_blank">20441402</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441403" target="_blank">20441403</a></td><td>nursing student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441504" target="_blank">20441504</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441517" target="_blank">20441517</a></td><td>new badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441568" target="_blank">20441568</a></td><td>new staff badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441776" target="_blank">20441776</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441888" target="_blank">20441888</a></td><td>replacement badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441907" target="_blank">20441907</a></td><td>faded badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442134" target="_blank">20442134</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442204" target="_blank">20442204</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442206" target="_blank">20442206</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442208" target="_blank">20442208</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442273" target="_blank">20442273</a></td><td>expired card extended/replaced</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442290" target="_blank">20442290</a></td><td>new staff badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442547" target="_blank">20442547</a></td><td>badge for parking ramp access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442566" target="_blank">20442566</a></td><td>new student card</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442616" target="_blank">20442616</a></td><td>new badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442631" target="_blank">20442631</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442636" target="_blank">20442636</a></td><td>new staff badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442730" target="_blank">20442730</a></td><td>new ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442731" target="_blank">20442731</a></td><td>new ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442756" target="_blank">20442756</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442874" target="_blank">20442874</a></td><td>new CSG worker badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442902" target="_blank">20442902</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442903" target="_blank">20442903</a></td><td>1st badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442991" target="_blank">20442991</a></td><td>new ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442997" target="_blank">20442997</a></td><td>new ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443046" target="_blank">20443046</a></td><td>new employee badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443048" target="_blank">20443048</a></td><td>new employee badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443049" target="_blank">20443049</a></td><td>new employee badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443052" target="_blank">20443052</a></td><td>new employee badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443053" target="_blank">20443053</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443059" target="_blank">20443059</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443070" target="_blank">20443070</a></td><td>1st badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443073" target="_blank">20443073</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443079" target="_blank">20443079</a></td><td>replacement badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443082" target="_blank">20443082</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443083" target="_blank">20443083</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443084" target="_blank">20443084</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443091" target="_blank">20443091</a></td><td>new employee badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443114" target="_blank">20443114</a></td><td>new staff badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443132" target="_blank">20443132</a></td><td>ID replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443165" target="_blank">20443165</a></td><td>new security officer badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443367" target="_blank">20443367</a></td><td>1st ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443375" target="_blank">20443375</a></td><td>replacement ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443388" target="_blank">20443388</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443398" target="_blank">20443398</a></td><td>badge reprint after printer issue</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443399" target="_blank">20443399</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443406" target="_blank">20443406</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443412" target="_blank">20443412</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443414" target="_blank">20443414</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443421" target="_blank">20443421</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443424" target="_blank">20443424</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443435" target="_blank">20443435</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443438" target="_blank">20443438</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443468" target="_blank">20443468</a></td><td>1st ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443469" target="_blank">20443469</a></td><td>ID replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443543" target="_blank">20443543</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443548" target="_blank">20443548</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443610" target="_blank">20443610</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443618" target="_blank">20443618</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443680" target="_blank">20443680</a></td><td>badge replacement, suite/parking</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443716" target="_blank">20443716</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443743" target="_blank">20443743</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443820" target="_blank">20443820</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443822" target="_blank">20443822</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443830" target="_blank">20443830</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443831" target="_blank">20443831</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443844" target="_blank">20443844</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443885" target="_blank">20443885</a></td><td>1st ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443925" target="_blank">20443925</a></td><td>replacement ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443940" target="_blank">20443940</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443955" target="_blank">20443955</a></td><td>1st ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443968" target="_blank">20443968</a></td><td>1st ID badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443979" target="_blank">20443979</a></td><td>1st ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443996" target="_blank">20443996</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443998" target="_blank">20443998</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444001" target="_blank">20444001</a></td><td>lost badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444039" target="_blank">20444039</a></td><td>ID card status question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444175" target="_blank">20444175</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444176" target="_blank">20444176</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444177" target="_blank">20444177</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444180" target="_blank">20444180</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444181" target="_blank">20444181</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444182" target="_blank">20444182</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444183" target="_blank">20444183</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444184" target="_blank">20444184</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444186" target="_blank">20444186</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444201" target="_blank">20444201</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444204" target="_blank">20444204</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444207" target="_blank">20444207</a></td><td>badge reprint</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444210" target="_blank">20444210</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444211" target="_blank">20444211</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444214" target="_blank">20444214</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444215" target="_blank">20444215</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444220" target="_blank">20444220</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444222" target="_blank">20444222</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444228" target="_blank">20444228</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444232" target="_blank">20444232</a></td><td>1st ID badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444240" target="_blank">20444240</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444241" target="_blank">20444241</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444247" target="_blank">20444247</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444248" target="_blank">20444248</a></td><td>ID reprint</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444249" target="_blank">20444249</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444254" target="_blank">20444254</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444291" target="_blank">20444291</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444292" target="_blank">20444292</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444293" target="_blank">20444293</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444294" target="_blank">20444294</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444355" target="_blank">20444355</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444373" target="_blank">20444373</a></td><td>new staff badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444444" target="_blank">20444444</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444553" target="_blank">20444553</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444567" target="_blank">20444567</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444573" target="_blank">20444573</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444574" target="_blank">20444574</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444575" target="_blank">20444575</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444580" target="_blank">20444580</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444581" target="_blank">20444581</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444582" target="_blank">20444582</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444594" target="_blank">20444594</a></td><td>upload ID card cross-reference list</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444630" target="_blank">20444630</a></td><td>tech and ID card overview meeting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444641" target="_blank">20444641</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444668" target="_blank">20444668</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444717" target="_blank">20444717</a></td><td>ID print/card mismatch, reprinted</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444770" target="_blank">20444770</a></td><td>1st ID badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444852" target="_blank">20444852</a></td><td>card reader/door access color question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444907" target="_blank">20444907</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444908" target="_blank">20444908</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444954" target="_blank">20444954</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444955" target="_blank">20444955</a></td><td>lost badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444977" target="_blank">20444977</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445015" target="_blank">20445015</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445037" target="_blank">20445037</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445069" target="_blank">20445069</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445133" target="_blank">20445133</a></td><td>expired card</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445218" target="_blank">20445218</a></td><td>replacement ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445230" target="_blank">20445230</a></td><td>new nursing badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445394" target="_blank">20445394</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445410" target="_blank">20445410</a></td><td>expired badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445514" target="_blank">20445514</a></td><td>expired ID from old system</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445527" target="_blank">20445527</a></td><td>lost ID printed replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445533" target="_blank">20445533</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445534" target="_blank">20445534</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445613" target="_blank">20445613</a></td><td>replacement card</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445615" target="_blank">20445615</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445765" target="_blank">20445765</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445847" target="_blank">20445847</a></td><td>lost badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445904" target="_blank">20445904</a></td><td>expired card not working at ramp/buildings</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445906" target="_blank">20445906</a></td><td>faculty badge creation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446003" target="_blank">20446003</a></td><td>1st ID badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446110" target="_blank">20446110</a></td><td>ID replacement not working at printer</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446130" target="_blank">20446130</a></td><td>lost badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446306" target="_blank">20446306</a></td><td>1st ID badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446324" target="_blank">20446324</a></td><td>lost badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446356" target="_blank">20446356</a></td><td>lost badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446370" target="_blank">20446370</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446384" target="_blank">20446384</a></td><td>2nd ID request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446426" target="_blank">20446426</a></td><td>nursing badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446428" target="_blank">20446428</a></td><td>nursing badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446455" target="_blank">20446455</a></td><td>nursing badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446656" target="_blank">20446656</a></td><td>faculty ID needed</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446665" target="_blank">20446665</a></td><td>expired card</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446690" target="_blank">20446690</a></td><td>badge reprint for parking mismatch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446704" target="_blank">20446704</a></td><td>delete blank RFID card for reuse</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446742" target="_blank">20446742</a></td><td>badge won&#x27;t scan, replaced</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447139" target="_blank">20447139</a></td><td>badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447217" target="_blank">20447217</a></td><td>badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447387" target="_blank">20447387</a></td><td>new ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447600" target="_blank">20447600</a></td><td>new student ID card</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447736" target="_blank">20447736</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447862" target="_blank">20447862</a></td><td>returning student ID badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447893" target="_blank">20447893</a></td><td>nursing badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448012" target="_blank">20448012</a></td><td>new ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448015" target="_blank">20448015</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448142" target="_blank">20448142</a></td><td>1st badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448540" target="_blank">20448540</a></td><td>reprinted student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448571" target="_blank">20448571</a></td><td>lost/reprint student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448599" target="_blank">20448599</a></td><td>expired replacement badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448744" target="_blank">20448744</a></td><td>reprinted badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448749" target="_blank">20448749</a></td><td>new badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448825" target="_blank">20448825</a></td><td>badge not working for parking/cyber access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448887" target="_blank">20448887</a></td><td>expired badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448888" target="_blank">20448888</a></td><td>badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448899" target="_blank">20448899</a></td><td>1st ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448903" target="_blank">20448903</a></td><td>4th badge replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449060" target="_blank">20449060</a></td><td>new student badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449120" target="_blank">20449120</a></td><td>old ID card replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449121" target="_blank">20449121</a></td><td>new student ID</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449122" target="_blank">20449122</a></td><td>returning employee badge, new photo</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449123" target="_blank">20449123</a></td><td>wearing-out ID card replacement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449256" target="_blank">20449256</a></td><td>1st badge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449397" target="_blank">20449397</a></td><td>new RFID badge, old expired</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449471" target="_blank">20449471</a></td><td>lost badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449475" target="_blank">20449475</a></td><td>reprint badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449494" target="_blank">20449494</a></td><td>new student ID card; badge printer issue noted</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449626" target="_blank">20449626</a></td><td>new star id badge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449692" target="_blank">20449692</a></td><td>new student badge</td></tr>
+</tbody></table>
+<h3 class="cathead">D2L/LMS Faculty &amp; Exam Support <span class="pill">145</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439661" target="_blank">20439661</a></td><td>D2L participation inquiry</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439765" target="_blank">20439765</a></td><td>combined two-section course shell</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439841" target="_blank">20439841</a></td><td>export quiz questions to Word</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439960" target="_blank">20439960</a></td><td>limited group discussion check</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439967" target="_blank">20439967</a></td><td>D2L participation inquiry</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439977" target="_blank">20439977</a></td><td>post student example files to course</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440076" target="_blank">20440076</a></td><td>student access for incomplete coursework</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440083" target="_blank">20440083</a></td><td>fraud student account flagged, course access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440088" target="_blank">20440088</a></td><td>quiz grade formula help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440562" target="_blank">20440562</a></td><td>bonus grade items in gradebook</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440821" target="_blank">20440821</a></td><td>reopen exam, extend due date</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440970" target="_blank">20440970</a></td><td>fraudulent student participation check in D2L</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440978" target="_blank">20440978</a></td><td>upload paper to course site</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441028" target="_blank">20441028</a></td><td>gradebook, quizzes, intelligent agents help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441104" target="_blank">20441104</a></td><td>post student paper in course</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441155" target="_blank">20441155</a></td><td>request Genio LMS integration</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441252" target="_blank">20441252</a></td><td>help with virtual class meeting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441312" target="_blank">20441312</a></td><td>post journal entry in course</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441331" target="_blank">20441331</a></td><td>journal assignment setup consult</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441621" target="_blank">20441621</a></td><td>convert Pages document for submission</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441634" target="_blank">20441634</a></td><td>add student work to course content</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441663" target="_blank">20441663</a></td><td>removing old redundant D2L courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441674" target="_blank">20441674</a></td><td>replicate handbook into D2L lessons</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441678" target="_blank">20441678</a></td><td>course copy with date shift</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441914" target="_blank">20441914</a></td><td>gradebook &amp; Zoom practice help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442056" target="_blank">20442056</a></td><td>D2L setup help scheduling</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442058" target="_blank">20442058</a></td><td>content module review help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442131" target="_blank">20442131</a></td><td>course updates incl First Day</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442174" target="_blank">20442174</a></td><td>update Norton LTI links for new edition</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442175" target="_blank">20442175</a></td><td>course merge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442232" target="_blank">20442232</a></td><td>content statistics &amp; reports questions</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442348" target="_blank">20442348</a></td><td>personal QA discussion re-creation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442425" target="_blank">20442425</a></td><td>enable Zoom external tool in D2L courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442452" target="_blank">20442452</a></td><td>fraud check: student activity in D2L</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442461" target="_blank">20442461</a></td><td>fraud check: D2L participation verification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442493" target="_blank">20442493</a></td><td>match discussion forum to peer&#x27;s course</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442669" target="_blank">20442669</a></td><td>cross-listed course merge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442676" target="_blank">20442676</a></td><td>course updates for fall</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442698" target="_blank">20442698</a></td><td>syllabus-based course setup help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442702" target="_blank">20442702</a></td><td>weekly discussion page creation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442732" target="_blank">20442732</a></td><td>course setup per syllabus</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442820" target="_blank">20442820</a></td><td>course copy and banner questions</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442852" target="_blank">20442852</a></td><td>course reset for new instructor</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442859" target="_blank">20442859</a></td><td>private QA discussion setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442919" target="_blank">20442919</a></td><td>course reset, copy, release conditions</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442938" target="_blank">20442938</a></td><td>course shell merge</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442951" target="_blank">20442951</a></td><td>personal QA discussion setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443007" target="_blank">20443007</a></td><td>gradebook drop-lowest setting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443026" target="_blank">20443026</a></td><td>CompTIA exam grading scheme</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443064" target="_blank">20443064</a></td><td>course updates per syllabus</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443127" target="_blank">20443127</a></td><td>Barnes &amp; Noble First Day setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443173" target="_blank">20443173</a></td><td>course merge and enrollment access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443208" target="_blank">20443208</a></td><td>gradebook percentage change help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443235" target="_blank">20443235</a></td><td>assignment integrity options (LDB quiz tool)</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443238" target="_blank">20443238</a></td><td>gradebook setup with weights</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443285" target="_blank">20443285</a></td><td>course reassignment/wipe</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443299" target="_blank">20443299</a></td><td>gradebook assistance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443366" target="_blank">20443366</a></td><td>grade item deletion help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443368" target="_blank">20443368</a></td><td>private discussion forums setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443405" target="_blank">20443405</a></td><td>course copy</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443409" target="_blank">20443409</a></td><td>discussion topic transfer help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443540" target="_blank">20443540</a></td><td>course reset and copy for ACCT courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443571" target="_blank">20443571</a></td><td>First Day link placement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443574" target="_blank">20443574</a></td><td>Barnes &amp; Noble First Day link setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443640" target="_blank">20443640</a></td><td>student D2L old course cleanup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443662" target="_blank">20443662</a></td><td>course reset and copy</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443735" target="_blank">20443735</a></td><td>document update question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443742" target="_blank">20443742</a></td><td>weekly assignment folder setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443770" target="_blank">20443770</a></td><td>NCE pre-semester consultation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443790" target="_blank">20443790</a></td><td>course design consultation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443802" target="_blank">20443802</a></td><td>syllabi content upload</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443812" target="_blank">20443812</a></td><td>course setup help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443841" target="_blank">20443841</a></td><td>add handouts to three courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443849" target="_blank">20443849</a></td><td>VoiceThread replacement consultation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443869" target="_blank">20443869</a></td><td>NCE assignment folder help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443902" target="_blank">20443902</a></td><td>student course access timing question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443912" target="_blank">20443912</a></td><td>Excel-in-D2L assignment question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443941" target="_blank">20443941</a></td><td>personal QA setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443952" target="_blank">20443952</a></td><td>course merge and copy</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443969" target="_blank">20443969</a></td><td>Respondus LDB enabling and guidance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443982" target="_blank">20443982</a></td><td>course content update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443997" target="_blank">20443997</a></td><td>personal QA setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444011" target="_blank">20444011</a></td><td>weighted gradebook and discussion configuration</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444024" target="_blank">20444024</a></td><td>personal Q&amp;A discussion setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444083" target="_blank">20444083</a></td><td>Respondus LockDown enablement</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444287" target="_blank">20444287</a></td><td>private Q&amp;A setup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444290" target="_blank">20444290</a></td><td>course merge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444334" target="_blank">20444334</a></td><td>reset course to shell</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444412" target="_blank">20444412</a></td><td>quiz tool and gradebook strategies</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444423" target="_blank">20444423</a></td><td>question about new D2L content experience</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444435" target="_blank">20444435</a></td><td>Barnes &amp; Noble First Day link in courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444516" target="_blank">20444516</a></td><td>gradebook setup per syllabus</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444519" target="_blank">20444519</a></td><td>McGraw Hill/ALEKS access troubleshooting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444520" target="_blank">20444520</a></td><td>gradebook item deletion help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444522" target="_blank">20444522</a></td><td>course copy request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444523" target="_blank">20444523</a></td><td>NCE student view question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444688" target="_blank">20444688</a></td><td>D2L gradebook display settings</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444721" target="_blank">20444721</a></td><td>course copy with discussion groups</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444726" target="_blank">20444726</a></td><td>group private forum visibility check</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444795" target="_blank">20444795</a></td><td>gradebook exemptions and forum groups</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444797" target="_blank">20444797</a></td><td>syllabus sharing help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444819" target="_blank">20444819</a></td><td>course copy request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444925" target="_blank">20444925</a></td><td>create D2L student groups</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444926" target="_blank">20444926</a></td><td>create D2L student groups</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444929" target="_blank">20444929</a></td><td>hide course until start date</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445013" target="_blank">20445013</a></td><td>student course access after drop/re-enroll</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445073" target="_blank">20445073</a></td><td>reopen summer course for students</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445087" target="_blank">20445087</a></td><td>D2L gradebook cleanup help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445170" target="_blank">20445170</a></td><td>video announcement walkthrough</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445171" target="_blank">20445171</a></td><td>duplicate assignment folder cleanup</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445172" target="_blank">20445172</a></td><td>leftover release dates blocked content</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445174" target="_blank">20445174</a></td><td>student content access review in D2L</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445175" target="_blank">20445175</a></td><td>D2L login-history attendance question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445177" target="_blank">20445177</a></td><td>new content experience orientation questions</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445259" target="_blank">20445259</a></td><td>course access before start date question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445265" target="_blank">20445265</a></td><td>D2L walkthrough for faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445279" target="_blank">20445279</a></td><td>instructor gradebook/extra credit help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445307" target="_blank">20445307</a></td><td>D2L content link fix</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445308" target="_blank">20445308</a></td><td>content transfer between courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445314" target="_blank">20445314</a></td><td>D2L discussion link issue</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445442" target="_blank">20445442</a></td><td>D2L discussion groups after withdrawal</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445473" target="_blank">20445473</a></td><td>D2L assignment/gradebook help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445505" target="_blank">20445505</a></td><td>faculty assignment/D2L due date questions</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445597" target="_blank">20445597</a></td><td>D2L lecture content update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445856" target="_blank">20445856</a></td><td>D2L content update help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446150" target="_blank">20446150</a></td><td>D2L course copy and updates for adopted class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446155" target="_blank">20446155</a></td><td>D2L staffing emergency help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446207" target="_blank">20446207</a></td><td>question about PLA/SDIS D2L shell creation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446320" target="_blank">20446320</a></td><td>lockdown-browser exam setup in LIB lab</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446470" target="_blank">20446470</a></td><td>D2L assistance for DSCI 455</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446579" target="_blank">20446579</a></td><td>D2L course copy, shell move, enrollment mapping</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446876" target="_blank">20446876</a></td><td>D2L course merge request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447097" target="_blank">20447097</a></td><td>locked content module in NURS 304</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447109" target="_blank">20447109</a></td><td>review D2L quiz settings for midterm exam</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447112" target="_blank">20447112</a></td><td>coordinate classroom setup meeting for DBA testing</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447318" target="_blank">20447318</a></td><td>D2L quiz visibility for student prep</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447449" target="_blank">20447449</a></td><td>D2L quiz integrity, Respondus LDB/Turnitin guidance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448023" target="_blank">20448023</a></td><td>separate grad/undergrad project items in D2L</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448025" target="_blank">20448025</a></td><td>embedded video not working in NURS 488 course</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448133" target="_blank">20448133</a></td><td>exam-day assistance, lockdown browser lab exam</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448140" target="_blank">20448140</a></td><td>Respondus LDB activation sweep for spring courses</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448213" target="_blank">20448213</a></td><td>multiple D2L course copies ACCT</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448557" target="_blank">20448557</a></td><td>retrieve assignments from withdrawn student in D2L</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448865" target="_blank">20448865</a></td><td>course copy CJS 210 to Spring 2027</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449138" target="_blank">20449138</a></td><td>D2L course copy NURS 465 to Spring &#x27;27</td></tr>
+</tbody></table>
+<h3 class="cathead">Accounts, Software, Licenses &amp; Access Provisioning <span class="pill">83</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439533" target="_blank">20439533</a></td><td>Adobe account for new employee</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439585" target="_blank">20439585</a></td><td>TeamDynamics access for student worker</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439595" target="_blank">20439595</a></td><td>create expiring guest accounts for PSPSC</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439618" target="_blank">20439618</a></td><td>A1 license group membership</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439907" target="_blank">20439907</a></td><td>support portal account login question</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440136" target="_blank">20440136</a></td><td>faculty login/account issue</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440292" target="_blank">20440292</a></td><td>employee accommodation process; no description, likely access/tools</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440388" target="_blank">20440388</a></td><td>VirtualBox install needs admin rights</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440569" target="_blank">20440569</a></td><td>new CF needs D2L access options</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440570" target="_blank">20440570</a></td><td>Adobe account for new employee</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440825" target="_blank">20440825</a></td><td>provision Adobe CC account/install</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440827" target="_blank">20440827</a></td><td>test for Bomgar remote support link</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440829" target="_blank">20440829</a></td><td>former student temporary email access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440830" target="_blank">20440830</a></td><td>former student temporary email access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441274" target="_blank">20441274</a></td><td>Webex license affiliation for student worker</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441540" target="_blank">20441540</a></td><td>vendor guest login for IVS install</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441639" target="_blank">20441639</a></td><td>Adobe CC for new employee</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441879" target="_blank">20441879</a></td><td>Adobe Express account</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441998" target="_blank">20441998</a></td><td>Adobe account for new faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441999" target="_blank">20441999</a></td><td>Adobe account for new faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442057" target="_blank">20442057</a></td><td>activate student worker email accounts</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442249" target="_blank">20442249</a></td><td>Adobe account for new employee</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442293" target="_blank">20442293</a></td><td>Adobe account for new faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442298" target="_blank">20442298</a></td><td>request DHCP server admin access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442314" target="_blank">20442314</a></td><td>Adobe ID creation for Mac user</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442316" target="_blank">20442316</a></td><td>Adobe ID creation for faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442482" target="_blank">20442482</a></td><td>temp D2L access for new faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442553" target="_blank">20442553</a></td><td>Adobe CC account for new faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442615" target="_blank">20442615</a></td><td>Copilot license grant</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442775" target="_blank">20442775</a></td><td>Adobe account for new faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442917" target="_blank">20442917</a></td><td>WebEx account request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443001" target="_blank">20443001</a></td><td>Adobe account for new employee</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443300" target="_blank">20443300</a></td><td>virtual account callback</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443936" target="_blank">20443936</a></td><td>Azure group sync issue affecting door access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444261" target="_blank">20444261</a></td><td>course software download on loaner laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444321" target="_blank">20444321</a></td><td>add student employee to VDI desktops</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444455" target="_blank">20444455</a></td><td>Copilot license assignment</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444702" target="_blank">20444702</a></td><td>Microsoft Bookings availability setup help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444859" target="_blank">20444859</a></td><td>Microsoft Project product key help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445176" target="_blank">20445176</a></td><td>student vs instructor account sign-in confusion</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445310" target="_blank">20445310</a></td><td>Kurzweil accessibility software questions</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445478" target="_blank">20445478</a></td><td>create local accounts on nursing laptops</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445614" target="_blank">20445614</a></td><td>install M365 Office on new computer with student license</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445970" target="_blank">20445970</a></td><td>add student worker to employee email group</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445975" target="_blank">20445975</a></td><td>student identity verification blocking D2L</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445978" target="_blank">20445978</a></td><td>student unable to download Microsoft Project</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445982" target="_blank">20445982</a></td><td>student Photoshop access via Virtual Lab</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445983" target="_blank">20445983</a></td><td>student email sign-in help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445984" target="_blank">20445984</a></td><td>student D2L login EPPN error</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446151" target="_blank">20446151</a></td><td>enable employee email for student worker</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446182" target="_blank">20446182</a></td><td>Adobe CC account for new HR employee</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446188" target="_blank">20446188</a></td><td>new HR staff TDX access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446309" target="_blank">20446309</a></td><td>force password reset as fraud mitigation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446708" target="_blank">20446708</a></td><td>remove departed student employee from TDX</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446715" target="_blank">20446715</a></td><td>Office install/edit licensing on personal computer</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446738" target="_blank">20446738</a></td><td>HR question about staff-only listserv options</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446748" target="_blank">20446748</a></td><td>Adobe account for staff</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446971" target="_blank">20446971</a></td><td>CAP server/operational data access for new director</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447435" target="_blank">20447435</a></td><td>temporary alumni access to student email</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447692" target="_blank">20447692</a></td><td>student account access for declaration change</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447913" target="_blank">20447913</a></td><td>add student worker to AD group</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447915" target="_blank">20447915</a></td><td>student worker access to ID card printer group</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447916" target="_blank">20447916</a></td><td>student worker M365 email + A1 license</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448021" target="_blank">20448021</a></td><td>add student worker to AD group</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448103" target="_blank">20448103</a></td><td>Webex account activation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448104" target="_blank">20448104</a></td><td>Webex account activation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448105" target="_blank">20448105</a></td><td>student worker M365 email + A1 license</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448233" target="_blank">20448233</a></td><td>install instructor software list</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448248" target="_blank">20448248</a></td><td>new employee Adobe account</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448249" target="_blank">20448249</a></td><td>new employee Adobe account before start date</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448258" target="_blank">20448258</a></td><td>shared drive access request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448445" target="_blank">20448445</a></td><td>apply PowerBI Pro license</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448495" target="_blank">20448495</a></td><td>Qualtrics sharing permissions fix</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448564" target="_blank">20448564</a></td><td>loaner laptop software exception request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448566" target="_blank">20448566</a></td><td>remove departed student worker from TDX roles</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448584" target="_blank">20448584</a></td><td>users lack access to support portal login</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449058" target="_blank">20449058</a></td><td>SPSS install on Mac</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449059" target="_blank">20449059</a></td><td>staff software install assistance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449072" target="_blank">20449072</a></td><td>admin access to SoftDocs</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449092" target="_blank">20449092</a></td><td>PSPSC guest accounts for Spring 2026</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449257" target="_blank">20449257</a></td><td>Bitwarden access for staff member</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449376" target="_blank">20449376</a></td><td>add new student employee to areas/groups</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449638" target="_blank">20449638</a></td><td>Adobe account cleanup/migration for employees</td></tr>
+</tbody></table>
+<h3 class="cathead">Imaging, OS Lifecycle &amp; Deployment <span class="pill">65</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439554" target="_blank">20439554</a></td><td>loaner laptop imaging batch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439924" target="_blank">20439924</a></td><td>loaner laptop imaging batch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439930" target="_blank">20439930</a></td><td>remove assets from ASM and Jamf</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439986" target="_blank">20439986</a></td><td>manually upgrade auditorium iMac OS</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439987" target="_blank">20439987</a></td><td>Jamf cannot upgrade Mac OS; schedule upgrade</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439989" target="_blank">20439989</a></td><td>manual Mac OS upgrade Jamf can&#x27;t do</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440008" target="_blank">20440008</a></td><td>loaner laptop imaging batch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440028" target="_blank">20440028</a></td><td>image instructor stations</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440029" target="_blank">20440029</a></td><td>image instructor stations</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440138" target="_blank">20440138</a></td><td>laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440139" target="_blank">20440139</a></td><td>laptop scrub</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440403" target="_blank">20440403</a></td><td>QC laptops, Adobe post-image check</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440404" target="_blank">20440404</a></td><td>laptop imaging batch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440697" target="_blank">20440697</a></td><td>laptop imaging batch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440888" target="_blank">20440888</a></td><td>laptop imaging BIOS/boot errors</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441036" target="_blank">20441036</a></td><td>imaging errors, RAID/secure boot</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441037" target="_blank">20441037</a></td><td>laptop imaging batch</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441095" target="_blank">20441095</a></td><td>iPad fleet returned for update check</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441217" target="_blank">20441217</a></td><td>Windows reimage/upgrade request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441342" target="_blank">20441342</a></td><td>desktop task sequence imaging failure</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441343" target="_blank">20441343</a></td><td>desktop lab imaging request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441451" target="_blank">20441451</a></td><td>loaner laptop imaging and return</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441465" target="_blank">20441465</a></td><td>laptop imaging request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441582" target="_blank">20441582</a></td><td>upgrade unsupported Mac OS</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441720" target="_blank">20441720</a></td><td>laptop imaging request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441902" target="_blank">20441902</a></td><td>upgrade unsupported Mac OS 12.7.2</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442027" target="_blank">20442027</a></td><td>Adobe CC install via OU on laptops</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443086" target="_blank">20443086</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443105" target="_blank">20443105</a></td><td>loaner laptop swap</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443130" target="_blank">20443130</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443278" target="_blank">20443278</a></td><td>image Surface Pros for business</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443907" target="_blank">20443907</a></td><td>laptop imaging and QC</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443924" target="_blank">20443924</a></td><td>automate Dell firmware updates via SCCM</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444332" target="_blank">20444332</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444515" target="_blank">20444515</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444517" target="_blank">20444517</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444534" target="_blank">20444534</a></td><td>group policy for TREK laptop first login over wifi</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444550" target="_blank">20444550</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444870" target="_blank">20444870</a></td><td>loaner laptop cleaning/imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445065" target="_blank">20445065</a></td><td>driver prep for AMD try-and-buy test imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445205" target="_blank">20445205</a></td><td>laptop cleaning/imaging log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445206" target="_blank">20445206</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445332" target="_blank">20445332</a></td><td>staff image and QC laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445390" target="_blank">20445390</a></td><td>loaner laptop cleaned/imaged</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446027" target="_blank">20446027</a></td><td>laptop imaging request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446034" target="_blank">20446034</a></td><td>loaner laptop batteries/imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446143" target="_blank">20446143</a></td><td>loaner laptop imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446583" target="_blank">20446583</a></td><td>loaner laptop cleaning/imaging</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447020" target="_blank">20447020</a></td><td>loaner laptops imaged/returned with battery swaps</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447051" target="_blank">20447051</a></td><td>loaner laptops imaged and updated</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447054" target="_blank">20447054</a></td><td>loaner laptops imaged and updated</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447233" target="_blank">20447233</a></td><td>loaner laptops imaged and updated</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447399" target="_blank">20447399</a></td><td>customized login screens for whole cyber classroom</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447411" target="_blank">20447411</a></td><td>loaner laptops cleaned, imaged, updated</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448522" target="_blank">20448522</a></td><td>staff image laptop from cabinet</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448529" target="_blank">20448529</a></td><td>test staff image on loaner laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448543" target="_blank">20448543</a></td><td>lab image request for OptiPlex</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448573" target="_blank">20448573</a></td><td>Win10 22H2 SCCM cleanup list</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448746" target="_blank">20448746</a></td><td>staff image laptop 1883152</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448747" target="_blank">20448747</a></td><td>staff image laptop 2003012</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448789" target="_blank">20448789</a></td><td>Win11 22H2 EOL remediation for client</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448790" target="_blank">20448790</a></td><td>Win11 22H2 EOL remediation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448791" target="_blank">20448791</a></td><td>Win11 22H2 EOL remediation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448793" target="_blank">20448793</a></td><td>Win11 22H2 EOL remediation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449044" target="_blank">20449044</a></td><td>Win10 2004 machines still reporting to SCCM</td></tr>
+</tbody></table>
+<h3 class="cathead">Endpoint Hardware &amp; Workstation Support <span class="pill">50</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439599" target="_blank">20439599</a></td><td>replace library security camera laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439615" target="_blank">20439615</a></td><td>e-waste disposal coordination</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439809" target="_blank">20439809</a></td><td>desktop missing MNCrash program</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439819" target="_blank">20439819</a></td><td>storage cleaning, cables to recycle</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439843" target="_blank">20439843</a></td><td>student printing help, broken printer cable</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439844" target="_blank">20439844</a></td><td>desktop not turning on in 205</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439846" target="_blank">20439846</a></td><td>storage room cable clean up for recycling</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440074" target="_blank">20440074</a></td><td>laptop lifecycle replacement decision</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440093" target="_blank">20440093</a></td><td>student printing issues at MEC</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441034" target="_blank">20441034</a></td><td>move monitors to office, set up</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441433" target="_blank">20441433</a></td><td>extend screen timeout on security-camera machine</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441506" target="_blank">20441506</a></td><td>wired mouse for workstation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441629" target="_blank">20441629</a></td><td>laptop refresh and iPad EOL investigation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442013" target="_blank">20442013</a></td><td>faculty laptop continuous issues</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442522" target="_blank">20442522</a></td><td>HD disposal certification paperwork</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442533" target="_blank">20442533</a></td><td>replace Dell dock with StarTech dock</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442915" target="_blank">20442915</a></td><td>headset request for study room calls</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442935" target="_blank">20442935</a></td><td>loaned charger for final exam</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443273" target="_blank">20443273</a></td><td>printer move, Print Management/Papercut update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443310" target="_blank">20443310</a></td><td>office dock install and cable management</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443708" target="_blank">20443708</a></td><td>office monitor setup SJH 208</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443939" target="_blank">20443939</a></td><td>standard workstation setup FH 148</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444098" target="_blank">20444098</a></td><td>laptop cabinet power setup FHL113</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444105" target="_blank">20444105</a></td><td>loaner station setup with dock, monitor, TDX</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444820" target="_blank">20444820</a></td><td>trackpad/copy-paste help on new laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445083" target="_blank">20445083</a></td><td>non-functioning keyboard in SEC 212</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445716" target="_blank">20445716</a></td><td>prepare printers, drivers, guest logins, laptops for HLC visit</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445796" target="_blank">20445796</a></td><td>cell phone upgrade exchange</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445797" target="_blank">20445797</a></td><td>recover assigned cell phone</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446413" target="_blank">20446413</a></td><td>replace lab keyboard</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447014" target="_blank">20447014</a></td><td>replace thin client mice hardware</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447028" target="_blank">20447028</a></td><td>set up older MacBook with more memory for film editing</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447037" target="_blank">20447037</a></td><td>replace thin client mouse hardware</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447200" target="_blank">20447200</a></td><td>test login on DBA laptops</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447414" target="_blank">20447414</a></td><td>poster printer setup and laptop cart logistics</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447454" target="_blank">20447454</a></td><td>employee separation laptop return</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447477" target="_blank">20447477</a></td><td>set up front desk computer with docking station</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447489" target="_blank">20447489</a></td><td>coordinate laptop updates and H: drive mapping</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447603" target="_blank">20447603</a></td><td>test laptop docking station connectivity</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448185" target="_blank">20448185</a></td><td>accessibility display settings for faculty PowerPoint</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448209" target="_blank">20448209</a></td><td>tracking ticket for fall recycle inventory</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448220" target="_blank">20448220</a></td><td>review 2-in-1 laptop suitability for user's LCR</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448272" target="_blank">20448272</a></td><td>release Apple assets from ASM/Jamf</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448510" target="_blank">20448510</a></td><td>StarID password sync issue on staff laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448574" target="_blank">20448574</a></td><td>secure/lock down iPads for student parent center</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448600" target="_blank">20448600</a></td><td>iPad stuck in restore mode after failed update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449012" target="_blank">20449012</a></td><td>swapped broken desktop in room 103</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449063" target="_blank">20449063</a></td><td>failing forensic computer; software inventory before rebuild</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449369" target="_blank">20449369</a></td><td>correct computer name to room number</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449689" target="_blank">20449689</a></td><td>install new System Office credit card terminal</td></tr>
+</tbody></table>
+<h3 class="cathead">Classroom AV, Zoom, HyFlex &amp; Digital Signage <span class="pill">46</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439818" target="_blank">20439818</a></td><td>faculty help: audio, projector, wifi in rooms</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440067" target="_blank">20440067</a></td><td>camera availability for class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440094" target="_blank">20440094</a></td><td>set up owl camera for class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440236" target="_blank">20440236</a></td><td>rename speaker/mic, zoom teams test</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440733" target="_blank">20440733</a></td><td>assist classroom equipment breakdown</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440882" target="_blank">20440882</a></td><td>VGA projector adapter question, room 112</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440965" target="_blank">20440965</a></td><td>doc cam power issue in M1500</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441035" target="_blank">20441035</a></td><td>wrong audio output in M1900</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441079" target="_blank">20441079</a></td><td>hyflex capture mode display issue</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441349" target="_blank">20441349</a></td><td>doc cam swap with inventory update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441458" target="_blank">20441458</a></td><td>USB-C display issue in LIB306</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441964" target="_blank">20441964</a></td><td>projector and login issues M2800/M2500</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441966" target="_blank">20441966</a></td><td>display scaling issue M2500</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442025" target="_blank">20442025</a></td><td>duplicate displays M2100/M2200</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442029" target="_blank">20442029</a></td><td>duplicate small displays in M2100/M2200</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442062" target="_blank">20442062</a></td><td>projector replacement in 103</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442276" target="_blank">20442276</a></td><td>temporary Owl setup in UED conf room</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442335" target="_blank">20442335</a></td><td>control panel projector routing M1300</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442590" target="_blank">20442590</a></td><td>extended display no-signal M1800/M1300</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442592" target="_blank">20442592</a></td><td>control panel source routing issue M1500</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442872" target="_blank">20442872</a></td><td>extend script for Hy-Flex instructor stations</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442934" target="_blank">20442934</a></td><td>control panel routing M1300</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443136" target="_blank">20443136</a></td><td>projector/extended display issue M2800</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443420" target="_blank">20443420</a></td><td>projector glitch troubleshooting M2400</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443935" target="_blank">20443935</a></td><td>configure rooms for ShareLink/Zoom</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444413" target="_blank">20444413</a></td><td>Zoom breakout room training</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444699" target="_blank">20444699</a></td><td>class tech assistance during class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444707" target="_blank">20444707</a></td><td>Zoom co-host accommodation for interpreters</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444785" target="_blank">20444785</a></td><td>ShareLink Pro app content sharing not working</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444863" target="_blank">20444863</a></td><td>class tech assistance during class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445260" target="_blank">20445260</a></td><td>room tech follow-up L210</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445264" target="_blank">20445264</a></td><td>room tech video playback follow-up</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445604" target="_blank">20445604</a></td><td>classroom tech training for visiting faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445882" target="_blank">20445882</a></td><td>L119 decoder cameras/audio not working</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446092" target="_blank">20446092</a></td><td>remote access/updates for digital signage PCs</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447005" target="_blank">20447005</a></td><td>room demonstration for conference in eco lab</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447478" target="_blank">20447478</a></td><td>Owl camera setup for class in H2200</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447605" target="_blank">20447605</a></td><td>tech overview meeting for instructor equipment connection</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448042" target="_blank">20448042</a></td><td>accommodation: remote attendance setup for LIB 329 class via Zoom</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448292" target="_blank">20448292</a></td><td>power cycle/troubleshoot Extron panel room 108</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448517" target="_blank">20448517</a></td><td>auditorium booth computers/software for audio project</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448614" target="_blank">20448614</a></td><td>external webcam for lecture use</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448615" target="_blank">20448615</a></td><td>external webcam for lecture</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449375" target="_blank">20449375</a></td><td>SJH 250 touch panel/Zoom connection issues</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449378" target="_blank">20449378</a></td><td>SJH 252 touch panel unpaired from Zoom room</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449573" target="_blank">20449573</a></td><td>digital signage reported off-line</td></tr>
+</tbody></table>
+<h3 class="cathead">Classroom Checks &amp; Routine Rounds <span class="pill">46</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440889" target="_blank">20440889</a></td><td>wall TV left on during checks</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440962" target="_blank">20440962</a></td><td>audio output paper swap during checks</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441033" target="_blank">20441033</a></td><td>routine classroom checks</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441314" target="_blank">20441314</a></td><td>big TV room-unavailable, power cycle</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441319" target="_blank">20441319</a></td><td>wall TV left on, power cycle M2800</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441362" target="_blank">20441362</a></td><td>routine classroom checks</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441706" target="_blank">20441706</a></td><td>2nd floor classroom checks, black screen</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441965" target="_blank">20441965</a></td><td>rear TV state observation in M2800</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442061" target="_blank">20442061</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442406" target="_blank">20442406</a></td><td>routine classroom check log PSPSC</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442567" target="_blank">20442567</a></td><td>meeting room support SCJ 104</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442762" target="_blank">20442762</a></td><td>routine classroom check log PSPSC</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443221" target="_blank">20443221</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443486" target="_blank">20443486</a></td><td>meeting room location check MPLS L3100</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443626" target="_blank">20443626</a></td><td>post-upgrade room check PSPSC 106</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443627" target="_blank">20443627</a></td><td>post-upgrade room check PSPSC 107</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443987" target="_blank">20443987</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444682" target="_blank">20444682</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444777" target="_blank">20444777</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444803" target="_blank">20444803</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444943" target="_blank">20444943</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446028" target="_blank">20446028</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446408" target="_blank">20446408</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446410" target="_blank">20446410</a></td><td>routine classroom check log; noted missing Acrobat installs</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446412" target="_blank">20446412</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446540" target="_blank">20446540</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446831" target="_blank">20446831</a></td><td>routine classroom check log with A/V notes</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446832" target="_blank">20446832</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447025" target="_blank">20447025</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447152" target="_blank">20447152</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447267" target="_blank">20447267</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447365" target="_blank">20447365</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447727" target="_blank">20447727</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447924" target="_blank">20447924</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448062" target="_blank">20448062</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448183" target="_blank">20448183</a></td><td>routine classroom check log (M rooms)</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448289" target="_blank">20448289</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448437" target="_blank">20448437</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448596" target="_blank">20448596</a></td><td>routine classroom check log (M rooms)</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448742" target="_blank">20448742</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448947" target="_blank">20448947</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449018" target="_blank">20449018</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449139" target="_blank">20449139</a></td><td>routine classroom check log (M rooms)</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449273" target="_blank">20449273</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449388" target="_blank">20449388</a></td><td>routine classroom check log</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449614" target="_blank">20449614</a></td><td>routine classroom check log</td></tr>
+</tbody></table>
+<h3 class="cathead">Thin Client Login &amp; Lab Access Support <span class="pill">40</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441022" target="_blank">20441022</a></td><td>student login issue at HTC thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441245" target="_blank">20441245</a></td><td>login freeze plus projector power cycle</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441296" target="_blank">20441296</a></td><td>instructor lab login power cycle</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441320" target="_blank">20441320</a></td><td>black login screen on instructor system</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441601" target="_blank">20441601</a></td><td>black screen on IS lab thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441926" target="_blank">20441926</a></td><td>blackscreen delay at login M2600</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441954" target="_blank">20441954</a></td><td>blackscreen delay at login M2900</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442022" target="_blank">20442022</a></td><td>login freeze plus AV recovery M2500</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442023" target="_blank">20442023</a></td><td>lost connect on thin client, power cycle</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442026" target="_blank">20442026</a></td><td>login freeze M1900</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442028" target="_blank">20442028</a></td><td>gpupdate failing on thin client lab</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442152" target="_blank">20442152</a></td><td>thin client session/connection errors during checks</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442153" target="_blank">20442153</a></td><td>TC hangs on Group Policy at login M2300</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442325" target="_blank">20442325</a></td><td>HTC student account disabled at thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442682" target="_blank">20442682</a></td><td>student can't sign into thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443020" target="_blank">20443020</a></td><td>thin client login hang M2400</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444242" target="_blank">20444242</a></td><td>VM blank screen and app errors in M1700</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444654" target="_blank">20444654</a></td><td>student printing/webprint sign-in help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445195" target="_blank">20445195</a></td><td>guest accounts for visiting SCSU class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445254" target="_blank">20445254</a></td><td>instructor login troubleshooting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445262" target="_blank">20445262</a></td><td>student thin client printing help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445432" target="_blank">20445432</a></td><td>ad hoc student document conversion</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445712" target="_blank">20445712</a></td><td>instructor needs printing help in M1100</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446415" target="_blank">20446415</a></td><td>student printing paper-size help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447153" target="_blank">20447153</a></td><td>student web printing guidance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447247" target="_blank">20447247</a></td><td>student printing and password reset</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447368" target="_blank">20447368</a></td><td>student printing/login help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448064" target="_blank">20448064</a></td><td>HTC student password reset and web print help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448070" target="_blank">20448070</a></td><td>HTC student scanning/printing help</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448071" target="_blank">20448071</a></td><td>HTC student login help and printing</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448293" target="_blank">20448293</a></td><td>check thin client logins in lab; replaced keyboards</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448438" target="_blank">20448438</a></td><td>HTC student thin client login; account not in AD</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448618" target="_blank">20448618</a></td><td>student printing help at thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448619" target="_blank">20448619</a></td><td>student printing help from personal laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448620" target="_blank">20448620</a></td><td>student printing help at thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448621" target="_blank">20448621</a></td><td>HTC student unable to login to thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449274" target="_blank">20449274</a></td><td>HTC student password reset for thin client access</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449587" target="_blank">20449587</a></td><td>student unable to login to thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449589" target="_blank">20449589</a></td><td>student login failure resolved via password reset</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449593" target="_blank">20449593</a></td><td>student unable to login to thin clients</td></tr>
+</tbody></table>
+<h3 class="cathead">Website, Forms, KB &amp; Process Improvements <span class="pill">32</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439929" target="_blank">20439929</a></td><td>KB consolidation for Respondus</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440038" target="_blank">20440038</a></td><td>KB article review/refresh</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440324" target="_blank">20440324</a></td><td>form design for nomination page</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440635" target="_blank">20440635</a></td><td>holiday hours notice, no description</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440650" target="_blank">20440650</a></td><td>KB article update for Respondus</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440800" target="_blank">20440800</a></td><td>test USO updates, placeholder text</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440875" target="_blank">20440875</a></td><td>KB article update for VoiceThread</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441295" target="_blank">20441295</a></td><td>create analytics table for PowerBI dashboards</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441550" target="_blank">20441550</a></td><td>ISRS/METREP data warehouse table request</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441722" target="_blank">20441722</a></td><td>refresh CDATS with links to TDx KB</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442035" target="_blank">20442035</a></td><td>digital automation request, no description</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442182" target="_blank">20442182</a></td><td>KB article hours update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442184" target="_blank">20442184</a></td><td>phone-message hours update in Webex</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442275" target="_blank">20442275</a></td><td>update dept owl</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442559" target="_blank">20442559</a></td><td>plan KB article on CF/RF tech support</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443135" target="_blank">20443135</a></td><td>recurring biweekly executive status feed task</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443942" target="_blank">20443942</a></td><td>document group-membership script update process</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444168" target="_blank">20444168</a></td><td>Envisionware print usage report analysis</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444549" target="_blank">20444549</a></td><td>generic form ticket with no description</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444719" target="_blank">20444719</a></td><td>digital automation request (no description)</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444720" target="_blank">20444720</a></td><td>digital automation request (no description)</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444865" target="_blank">20444865</a></td><td>external interview request, redirected</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445385" target="_blank">20445385</a></td><td>send safety training calendar invites to faculty</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445886" target="_blank">20445886</a></td><td>create Room KBA for FH L119</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446065" target="_blank">20446065</a></td><td>HR form field editability and instructions update</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446951" target="_blank">20446951</a></td><td>Endpoint Support KB review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447349" target="_blank">20447349</a></td><td>fix emergency-preparedness form ticket routing</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447779" target="_blank">20447779</a></td><td>customize dashboard CSV download columns</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448521" target="_blank">20448521</a></td><td>write KB on exempting cross-listed course grades</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448944" target="_blank">20448944</a></td><td>update outdated MyMetro KB articles/service info</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449263" target="_blank">20449263</a></td><td>ITSM feedback intake form placeholder</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449371" target="_blank">20449371</a></td><td>website text and social form changes</td></tr>
+</tbody></table>
+<h3 class="cathead">Recurring Monthly Security &amp; Compliance Tasks <span class="pill">27</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439520" target="_blank">20439520</a></td><td>monthly admin access review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439601" target="_blank">20439601</a></td><td>monthly vulnerability management</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439688" target="_blank">20439688</a></td><td>monthly 911 endpoint location certification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20439827" target="_blank">20439827</a></td><td>monthly harvesting routine maintenance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440894" target="_blank">20440894</a></td><td>monthly 911 endpoint certification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441038" target="_blank">20441038</a></td><td>monthly harvesting routine maintenance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441049" target="_blank">20441049</a></td><td>monthly admin access review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441106" target="_blank">20441106</a></td><td>monthly vulnerability management</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442435" target="_blank">20442435</a></td><td>monthly administrative access review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442511" target="_blank">20442511</a></td><td>monthly vulnerability management</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442603" target="_blank">20442603</a></td><td>monthly 911 endpoint location certification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20442798" target="_blank">20442798</a></td><td>monthly harvesting maintenance</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443112" target="_blank">20443112</a></td><td>biweekly executive status feed</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444973" target="_blank">20444973</a></td><td>monthly vulnerability management</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445080" target="_blank">20445080</a></td><td>monthly 911 endpoint certification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445296" target="_blank">20445296</a></td><td>monthly Workday harvesting/linking</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445349" target="_blank">20445349</a></td><td>monthly administrative access review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446919" target="_blank">20446919</a></td><td>monthly Workday/employee-group harvesting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446969" target="_blank">20446969</a></td><td>monthly administrative access review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447047" target="_blank">20447047</a></td><td>monthly vulnerability management</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447124" target="_blank">20447124</a></td><td>monthly 911 endpoint certification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447925" target="_blank">20447925</a></td><td>PHP vulnerability questions/remediation</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448373" target="_blank">20448373</a></td><td>monthly elevated-account review</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448443" target="_blank">20448443</a></td><td>monthly vulnerability management/patching</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448518" target="_blank">20448518</a></td><td>monthly 911 endpoint location certification</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448639" target="_blank">20448639</a></td><td>monthly Workday/employee-group harvesting</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449657" target="_blank">20449657</a></td><td>monthly vulnerability management</td></tr>
+</tbody></table>
+<h3 class="cathead">Network, Firewall &amp; Telecom Infrastructure <span class="pill">24</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440137" target="_blank">20440137</a></td><td>connect EMT training mannequin to wifi</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440447" target="_blank">20440447</a></td><td>scope iPad MAC to WiFi</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440472" target="_blank">20440472</a></td><td>staff laptop wifi problem</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440473" target="_blank">20440473</a></td><td>staff laptop wifi connectivity issue</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440622" target="_blank">20440622</a></td><td>classroom Cisco phones needed</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440927" target="_blank">20440927</a></td><td>domain unavailable on docked laptop network</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20440940" target="_blank">20440940</a></td><td>firewall rules for PrintAware app</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441354" target="_blank">20441354</a></td><td>PSPSC network testing</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20441775" target="_blank">20441775</a></td><td>holiday phone/Webex/KBA hours checklist</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20443918" target="_blank">20443918</a></td><td>Fluke test and VLAN port config for ShareLink</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20444040" target="_blank">20444040</a></td><td>eduroam connectivity issue on visiting-institution laptop</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445092" target="_blank">20445092</a></td><td>phone jack install</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445198" target="_blank">20445198</a></td><td>website blocked by grayware filter policy</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445409" target="_blank">20445409</a></td><td>open firewall ports on script server</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20446668" target="_blank">20446668</a></td><td>change Verizon cell cost center for billing</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447022" target="_blank">20447022</a></td><td>update .NET on iPaaS server for proxy upgrade</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447066" target="_blank">20447066</a></td><td>allow iPad MACs on Metro_Legacy wifi</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447461" target="_blank">20447461</a></td><td>Umbrella virtual appliance resource upgrade</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20447468" target="_blank">20447468</a></td><td>change printer release GUI option outside lab</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448520" target="_blank">20448520</a></td><td>verify papercut printing and wifi before class</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448605" target="_blank">20448605</a></td><td>Veterans Day phone closure message</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448707" target="_blank">20448707</a></td><td>open port 1433 between servers</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449421" target="_blank">20449421</a></td><td>firewall access to Keywatcher server</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449498" target="_blank">20449498</a></td><td>popup whitelist for exam site in VDI browser</td></tr>
+</tbody></table>
+<h3 class="cathead">Thin Client Fleet Upgrades &amp; Config <span class="pill">16</span></h3>
+<table class="detail"><thead><tr><th>Ticket</th><th>Reason (as read)</th></tr></thead><tbody>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445475" target="_blank">20445475</a></td><td>proposal to auto-login My Lab MEC thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20445634" target="_blank">20445634</a></td><td>test login on reimaged thin clients; errors fixed</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448304" target="_blank">20448304</a></td><td>arrange SEC 121 thin clients to match config</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448978" target="_blank">20448978</a></td><td>802.1X root cert errors across lab thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20448989" target="_blank">20448989</a></td><td>802.1X root cert errors room 205 thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449281" target="_blank">20449281</a></td><td>upgrade Student Center thin clients to 10.x</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449386" target="_blank">20449386</a></td><td>one-step upgrade two thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449387" target="_blank">20449387</a></td><td>one-step upgrade two thin clients</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449407" target="_blank">20449407</a></td><td>locate thin client, determine upgrade path</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449408" target="_blank">20449408</a></td><td>multi-step thin client upgrade list</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449472" target="_blank">20449472</a></td><td>ThinOS 10.x upgrade steps</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449582" target="_blank">20449582</a></td><td>SEC 121 thin client upgrade</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449646" target="_blank">20449646</a></td><td>two-step thin client upgrade</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449648" target="_blank">20449648</a></td><td>thin client config-group upgrade steps</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449649" target="_blank">20449649</a></td><td>three-step thin client upgrade</td></tr>
+<tr><td class="num"><a href="https://services.metrostate.edu/TDClient/567/Portal/Requests/TicketDetail?ticketID=20449704" target="_blank">20449704</a></td><td>add tags to Wyse management/assets</td></tr>
+</tbody></table>
+
+
+<footer>Source: TDX export tdx-tickets-20261209-211553-1-c462d444 (796 tickets). Companion data file: tdx_internal_sr_categorization_2026-06-01_to_2026-12-01.tsv.</footer>

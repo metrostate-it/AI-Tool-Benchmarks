@@ -1,0 +1,798 @@
+ticket_id	category	reason
+20442559	Knowledge base & web content	Developing a KB article for CF/RF tech support
+20448220	Devices, peripherals & lifecycle	Reviewing a 2-in-1 laptop for faculty LCR needs
+20449593	Thin client environment	Student unable to log into thin clients; password troubleshooting
+20449648	Thin client environment	Thin client config-group upgrade steps
+20442872	Classroom, room & display technology	Extend-mode script for Hy-Flex instructor stations
+20449498	Software & licensing	Browser popup-blocker whitelist for nursing exam testing
+20449587	Thin client environment	Student unable to sign into thin clients
+20449638	Account & access provisioning	Adobe account cleanup/migration for employees
+20447435	Account & access provisioning	Temporary alumni access to student email
+20448373	Security & recurring IT ops	Monthly elevated-account/access review
+20447399	Classroom, room & display technology	Custom Windows login screens for cyber classroom stations
+20446092	Classroom, room & display technology	Remote access solution for digital signage computers
+20449646	Thin client environment	Thin client upgrade config groups
+20449044	Devices, peripherals & lifecycle	Windows 10 2004 machines still reporting to SCCM
+20449408	Thin client environment	Multi-step thin client upgrade list
+20449407	Thin client environment	Locate thin client to determine upgrade path
+20449063	Devices, peripherals & lifecycle	Software inventory before rebuilding failing forensic computer
+20449387	Thin client environment	Two thin clients one-step upgrade
+20449386	Thin client environment	Two thin clients one-step upgrade
+20449689	Devices, peripherals & lifecycle	Install new System Office credit card terminal
+20449494	RFID badge & card access	New student ID card; badge printer issue
+20448443	Security & recurring IT ops	Monthly vulnerability management & patching functions
+20448789	Devices, peripherals & lifecycle	Windows 11 22H2 EOL remediation (wipe/reimage)
+20446951	Knowledge base & web content	Endpoint support KB review
+20449649	Thin client environment	Three-step thin client upgrade
+20449072	Account & access provisioning	Admin access to SoftDocs
+20448209	Devices, peripherals & lifecycle	Recycle inventory tracking for Fall 2026
+20447779	Data, analytics & process improvement	Customize recurring dashboard CSV export
+20449704	Thin client environment	Add tags to Wyse thin clients/assets
+20449371	Knowledge base & web content	Website content change request (via generic form)
+20449582	Thin client environment	SEC 121 thin client upgrades
+20449692	RFID badge & card access	New student badge
+20449472	Thin client environment	ThinOS 10.x upgrade steps
+20448518	Security & recurring IT ops	Monthly 911 endpoint location certification
+20449378	Classroom, room & display technology	Zoom room touch panel unpaired in SJH 252
+20449657	Security & recurring IT ops	Monthly vulnerability management functions
+20449573	Classroom, room & display technology	Digital signage reported offline
+20449626	RFID badge & card access	New badge for new StarID
+20449614	Classroom, room & display technology	Routine classroom checks
+20449589	Thin client environment	Student thin client login issue resolved via password reset
+20441433	End-user helpdesk & printing	Screen timeout setting change for a user's computer
+20448707	Network, servers & telecom	Firewall port 1433 request between servers
+20449421	Network, servers & telecom	Server-to-server access request (Keywatcher)
+20448574	Devices, peripherals & lifecycle	Secure/configure Jamf-managed iPads
+20440292	Data, analytics & process improvement	Employee accommodation process (no details given)
+20449376	Account & access provisioning	Add new student employee to system areas
+20447349	Data, analytics & process improvement	Review TDX form routing/setup
+20448790	Devices, peripherals & lifecycle	Windows 11 22H2 EOL remediation
+20448793	Devices, peripherals & lifecycle	Windows 11 22H2 EOL remediation
+20448978	Thin client environment	Thin clients EAP root cert missing/wrong
+20448989	Thin client environment	Thin clients root cert issue in room 205
+20449369	Devices, peripherals & lifecycle	Computer name/asset record correction
+20448521	Knowledge base & web content	Write KB article on exempting cross-listed course grades
+20449475	RFID badge & card access	Badge reprint
+20449471	RFID badge & card access	Lost badge replacement
+20449281	Thin client environment	Student Center thin clients ThinOS 10.x upgrade
+20448517	Classroom, room & display technology	Machines/software for auditorium booth project
+20449397	RFID badge & card access	Expired badge replacement
+20446320	D2L / LMS course support	Lockdown browser exam setup for DBA comprehensive exam
+20449138	D2L / LMS course support	Course copy NURS 465 to Spring '27
+20449388	Classroom, room & display technology	Routine classroom checks
+20449375	Classroom, room & display technology	Zoom room touch panel/network issues SJH 250
+20448791	Devices, peripherals & lifecycle	Windows 11 22H2 EOL remediation
+20449274	End-user helpdesk & printing	Student password reset assistance
+20449273	Classroom, room & display technology	Routine classroom checks
+20449263	Data, analytics & process improvement	Feedback intake form work
+20449257	Account & access provisioning	Bitwarden access grant
+20449256	RFID badge & card access	First badge request
+20449139	Classroom, room & display technology	Routine classroom checks (Mpls rooms)
+20449123	RFID badge & card access	Worn-out ID card replacement
+20449122	RFID badge & card access	Rehired employee ID badge
+20449121	RFID badge & card access	New student ID
+20449120	RFID badge & card access	Old ID card replacement
+20449092	Account & access provisioning	Guest accounts for Spring 2026
+20449059	Software & licensing	Assistance with software install
+20448944	Knowledge base & web content	Outdated MyMetro/website info feedback
+20449060	RFID badge & card access	New student badge
+20449058	Software & licensing	SPSS install on Mac via SCCM
+20447916	Account & access provisioning	Student worker email + A1 license
+20448105	Account & access provisioning	Student worker email + A1 license
+20448258	Account & access provisioning	Shared drive access request (no details)
+20448495	Account & access provisioning	Qualtrics survey sharing permissions
+20449018	Classroom, room & display technology	Routine classroom checks
+20449012	Classroom, room & display technology	Corrupt classroom desktop replaced during checks
+20448543	Devices, peripherals & lifecycle	Desktop lab image request
+20448747	Devices, peripherals & lifecycle	Staff laptop imaging
+20448865	D2L / LMS course support	Course copy CJS 210-50 Spring 2027
+20448947	Classroom, room & display technology	Routine classroom checks
+20448600	Devices, peripherals & lifecycle	iPad stuck in restore mode after failed update
+20448903	RFID badge & card access	4th badge replacement
+20448573	Devices, peripherals & lifecycle	Windows 10 22H2 machines still in SCCM
+20448899	RFID badge & card access	First ID card
+20448888	RFID badge & card access	New badge request (no details)
+20448887	RFID badge & card access	Expired badge replacement
+20448825	RFID badge & card access	Badge not working for ramp/cyber center access
+20447489	End-user helpdesk & printing	Coordinate laptop updates and drive mapping with user
+20448584	Account & access provisioning	Users lacking TDX portal access
+20439987	Devices, peripherals & lifecycle	Jamf cannot upgrade Mac OS; schedule manual upgrade
+20448639	Security & recurring IT ops	Monthly harvesting routine maintenance
+20446919	Security & recurring IT ops	Monthly harvesting routine maintenance
+20446969	Security & recurring IT ops	Monthly elevated-account review
+20447047	Security & recurring IT ops	Monthly vulnerability management functions
+20447461	Network, servers & telecom	Umbrella virtual appliance resource upgrades
+20448133	D2L / LMS course support	Lockdown browser exam-day assistance
+20448749	RFID badge & card access	New badge
+20448746	Devices, peripherals & lifecycle	Staff laptop imaging
+20448744	RFID badge & card access	Badge reprint
+20448742	Classroom, room & display technology	Routine classroom checks
+20448605	Network, servers & telecom	Phone system holiday closure message
+20448438	Thin client environment	HTC student thin client login issues
+20448564	Software & licensing	Duolingo install request on loaner laptop
+20444534	Account & access provisioning	AD group creation for eduroam laptop logins
+20443278	Devices, peripherals & lifecycle	Image Surface Pro for business
+20448529	Devices, peripherals & lifecycle	Test staff image on loaner laptop
+20448621	Thin client environment	HTC student thin client login issue
+20443540	D2L / LMS course support	Course reset and copy requests
+20448557	D2L / LMS course support	Retrieve assignments from withdrawn student
+20448249	Account & access provisioning	Adobe account for new employee
+20448520	End-user helpdesk & printing	Verify Papercut printing and wifi at MEC
+20448620	End-user helpdesk & printing	Student printing help from thin clients
+20448619	End-user helpdesk & printing	Student printing help from personal laptop
+20448618	End-user helpdesk & printing	Student printing help from thin clients
+20448614	Classroom, room & display technology	External webcam for lecture use
+20448615	Classroom, room & display technology	External webcam for lecture
+20448566	Account & access provisioning	Remove departed student worker from TDX roles
+20448599	RFID badge & card access	Expired badge replacement
+20448596	Classroom, room & display technology	Routine classroom checks
+20447124	Security & recurring IT ops	Monthly 911 endpoint location certification
+20448571	RFID badge & card access	Lost/reprinted badges
+20448510	End-user helpdesk & printing	StarID password sync issue on laptop
+20448522	Devices, peripherals & lifecycle	Staff laptop imaging
+20448540	RFID badge & card access	Reprinted student badge
+20448304	Thin client environment	Arrange/configure thin clients in SEC 121
+20448445	Account & access provisioning	Apply PowerBI Pro license to user account
+20448437	Classroom, room & display technology	Routine classroom checks
+20447028	Devices, peripherals & lifecycle	Set up MacBook with memory for film editing
+20448213	D2L / LMS course support	Multiple course copies for Spring 2027
+20448042	Classroom, room & display technology	Virtual attendance setup for accommodation in LIB 329
+20448025	D2L / LMS course support	Embedded video not working in NURS 488
+20448023	D2L / LMS course support	Separate grad/undergrad grade items in ACCT 515
+20448021	Account & access provisioning	Add student worker to AD group
+20447925	Security & recurring IT ops	PHP vulnerability questions/remediation
+20447913	Account & access provisioning	Add student worker to AD group
+20445886	Knowledge base & web content	Create room KB article for FH L119
+20441902	Devices, peripherals & lifecycle	Upgrade unsupported Mac OS
+20448293	Thin client environment	Check thin client logins in lab 205
+20448292	Classroom, room & display technology	Power cycle Extron control panel in classroom 108
+20448289	Classroom, room & display technology	Routine classroom checks
+20448233	Software & licensing	Instructor software installs
+20448272	Devices, peripherals & lifecycle	Release Apple assets from ASM/Jamf
+20448248	Account & access provisioning	Adobe account for new employee
+20447066	Network, servers & telecom	Allow iPad MAC addresses on Metro_Legacy wifi
+20447200	End-user helpdesk & printing	Test DBA laptop logins on request
+20448104	Account & access provisioning	Webex account activation
+20448103	Account & access provisioning	Webex account activation
+20448185	End-user helpdesk & printing	PowerPoint dark background accessibility guidance
+20448183	Classroom, room & display technology	Routine classroom checks
+20448142	RFID badge & card access	First badge
+20448140	D2L / LMS course support	Respondus LDB activation sweep for 20275 courses
+20448071	Thin client environment	Student thin client login error and forum help
+20448070	End-user helpdesk & printing	Student scanning/printing assistance
+20448064	End-user helpdesk & printing	Student password reset and web print help
+20448062	Classroom, room & display technology	Routine classroom checks
+20447112	Classroom, room & display technology	Classroom setup meet-and-greet for DBA testing
+20445796	Network, servers & telecom	Cell phone upgrade exchange
+20445797	Network, servers & telecom	Recover cell phone after service cancellation
+20439989	Devices, peripherals & lifecycle	Manually upgrade unsupported Mac OS
+20447915	RFID badge & card access	Grant student worker access to ID card printer
+20448015	RFID badge & card access	New badge
+20448012	RFID badge & card access	New ID
+20447468	End-user helpdesk & printing	Change printer release-option GUI
+20447605	Classroom, room & display technology	Instructor equipment orientation meet-and-greet
+20447924	Classroom, room & display technology	Routine classroom checks
+20444040	Network, servers & telecom	Eduroam connection problem for HTC-issued computer
+20447893	RFID badge & card access	Nursing badge request
+20447862	RFID badge & card access	Returning student ID badge
+20443924	Devices, peripherals & lifecycle	Configure Dell firmware updates via SCCM
+20447005	Classroom, room & display technology	Room demonstration for conference in eco lab
+20445349	Security & recurring IT ops	Monthly elevated-account review
+20445882	Classroom, room & display technology	L119 decoder camera/audio issues
+20447736	RFID badge & card access	New badge
+20447727	Classroom, room & display technology	Routine classroom checks
+20444973	Security & recurring IT ops	Monthly vulnerability management functions
+20447692	Account & access provisioning	Re-enable disabled student email access
+20447603	Devices, peripherals & lifecycle	Test laptops/docking stations for connectivity
+20447600	RFID badge & card access	New student ID card
+20447478	Classroom, room & display technology	Owl camera setup in H2200 for class
+20447414	End-user helpdesk & printing	Poster printer setup and laptop cart relocation
+20447477	Devices, peripherals & lifecycle	Set up front-desk computer for student worker
+20447454	Devices, peripherals & lifecycle	Recovering laptop at employee separation
+20447449	D2L / LMS course support	Quiz/assignment integrity, Respondus LDB, Turnitin, gradebook
+20447318	D2L / LMS course support	Quiz question/answer visibility settings
+20447411	Devices, peripherals & lifecycle	Student loaner laptops cleaned, imaged, updated
+20445884	Devices, peripherals & lifecycle	Update asset inventory for CSSPA move
+20447387	RFID badge & card access	New ID
+20447368	End-user helpdesk & printing	Student printing and printer login help
+20446971	Account & access provisioning	CAP server / operational data access request
+20447022	Network, servers & telecom	Update .NET on iPaaS server for proxy upgrade
+20447365	Classroom, room & display technology	Routine classroom checks
+20447097	D2L / LMS course support	Locked content module in NURS 304
+20447267	Classroom, room & display technology	Routine classroom checks
+20447247	End-user helpdesk & printing	Student printing and password reset help
+20447233	Devices, peripherals & lifecycle	Student loaner laptops imaged/updated
+20447217	RFID badge & card access	Badge replacement
+20442276	Classroom, room & display technology	Temporary Owl setup in UED conference room
+20447153	End-user helpdesk & printing	Web printing walkthrough for student
+20447152	Classroom, room & display technology	Routine classroom checks
+20445080	Security & recurring IT ops	Monthly 911 endpoint certification
+20447139	RFID badge & card access	Badge replacement
+20447109	D2L / LMS course support	Quiz settings review for MIS 335/635
+20447054	Devices, peripherals & lifecycle	Student loaner laptops imaged/updated
+20447051	Devices, peripherals & lifecycle	Student loaner laptops imaged/updated
+20447037	Thin client environment	Thin client mouse replacement
+20444423	D2L / LMS course support	Question about new D2L content experience
+20441295	Data, analytics & process improvement	Create table in METREP.ANALYTICS for PBI dashboards
+20446715	Software & licensing	Office install/license issue on personal computer
+20446704	RFID badge & card access	Delete blank RFID card for reuse
+20446470	D2L / LMS course support	D2L assistance for DSCI 455
+20446738	Network, servers & telecom	Listervel/HR mailing list question (see full text)
+20447020	Devices, peripherals & lifecycle	Loaner laptops imaged and returned
+20447025	Classroom, room & display technology	Routine classroom checks
+20447014	Thin client environment	Thin client mouse replacement
+20446876	D2L / LMS course support	D2L site merge and classlist mapping
+20446832	Classroom, room & display technology	Routine classroom checks
+20446831	Classroom, room & display technology	Classroom checks with A/V power issues
+20445716	End-user helpdesk & printing	Prepare printers for HLC visit
+20446748	Account & access provisioning	Adobe account for staff
+20446708	Account & access provisioning	Remove departed student worker from TDX
+20446742	RFID badge & card access	Replacement badge (damaged card)
+20446690	RFID badge & card access	Badge reprint and old RFID cleanup
+20446668	Network, servers & telecom	Verizon cost center change
+20446665	RFID badge & card access	Expired card replacement
+20446656	RFID badge & card access	Faculty ID issued as student card
+20446583	Devices, peripherals & lifecycle	Loaner laptop cleaning/updating
+20446579	D2L / LMS course support	BLAW 310 blank course, copy, IPSIS mapping
+20444702	End-user helpdesk & printing	Microsoft Bookings page guidance for user
+20445970	Account & access provisioning	Add student worker to employee group
+20446034	Devices, peripherals & lifecycle	Loaner laptops batteries/imaged/returned
+20446150	D2L / LMS course support	IBUS 311 course copy and gradebook updates
+20446151	Account & access provisioning	Enable employee email for student worker
+20446188	Account & access provisioning	TDX access for new HR staff
+20446207	D2L / LMS course support	Question on PLA/SIDS D2L shell creation
+20446309	Account & access provisioning	Force password reset after fraudulent app
+20446540	Classroom, room & display technology	Routine classroom checks
+20445475	Classroom, room & display technology	Auto-logon configuration idea for MEC lab desktops
+20446455	RFID badge & card access	Nursing badge
+20446428	RFID badge & card access	Nursing badge
+20446426	RFID badge & card access	Nursing badge
+20446415	End-user helpdesk & printing	Student paper size/printing help
+20446413	Devices, peripherals & lifecycle	Keyboard replacement in computer lab
+20446412	Classroom, room & display technology	Routine classroom checks
+20446410	Classroom, room & display technology	Classroom checks; missing Acrobat on machines
+20446408	Classroom, room & display technology	Routine classroom checks
+20446065	Data, analytics & process improvement	HR form field/automation fixes
+20446384	RFID badge & card access	2nd ID request
+20446370	RFID badge & card access	New student ID
+20445984	D2L / LMS course support	Student D2L login EPPN error
+20446356	RFID badge & card access	Lost badge
+20444785	Classroom, room & display technology	ShareLink Pro app screen sharing issue in new rooms
+20446182	Account & access provisioning	Adobe CC account for new HR employee
+20446324	RFID badge & card access	Lost badge
+20446306	RFID badge & card access	First ID badge
+20442298	Account & access provisioning	Read/write access to DHCP server
+20445092	Network, servers & telecom	Phone jack install request
+20440137	Network, servers & telecom	Mannequin wifi connection for EMT training
+20443936	Account & access provisioning	Azure sync issue for IVS groups
+20443942	Account & access provisioning	Question on door-access group sync scripts
+20445409	Network, servers & telecom	Open ports for TeamDynamix/Coursedog APIs
+20446143	Devices, peripherals & lifecycle	Loaner laptops cleaned/imaged
+20446155	D2L / LMS course support	D2L help for staffing emergency
+20446130	RFID badge & card access	Lost badge
+20445978	Software & licensing	Student unable to download Microsoft Project
+20446110	RFID badge & card access	ID replacement not working on printer
+20440074	Devices, peripherals & lifecycle	Mac lifecycle replacement outreach
+20446028	Classroom, room & display technology	Routine classroom checks
+20446027	Devices, peripherals & lifecycle	Laptop imaging request
+20446003	RFID badge & card access	First ID badge
+20445615	RFID badge & card access	New student ID
+20445975	D2L / LMS course support	Student identity verification blocking D2L access
+20445983	End-user helpdesk & printing	Student email sign-in workaround
+20445982	End-user helpdesk & printing	Guidance accessing Photoshop via Virtual Lab
+20445906	RFID badge & card access	Faculty badge creation
+20445904	RFID badge & card access	Expired student card replacement
+20443135	Data, analytics & process improvement	Biweekly executive status feed updates
+20445856	D2L / LMS course support	D2L content update assistance
+20445847	RFID badge & card access	Lost badge
+20445765	RFID badge & card access	New student badge
+20445634	Thin client environment	Test reimaged thin clients in computer lab
+20445614	Software & licensing	Office/M365 install on new personal computer
+20445087	D2L / LMS course support	Gradebook cleanup help
+20444720	Data, analytics & process improvement	Digital automation request (no details)
+20444549	End-user helpdesk & printing	Technology services request (empty; Endpoint Support group)
+20445712	End-user helpdesk & printing	Instructor printing help
+20445473	D2L / LMS course support	Assignment/gradebook setup assistance
+20445390	Devices, peripherals & lifecycle	Loaner laptop checked/cleaned/imaged
+20445198	Network, servers & telecom	Website blocked by grayware filter policy
+20445310	End-user helpdesk & printing	Kurzweil text-to-speech questions
+20445613	RFID badge & card access	Replacement card
+20441629	Devices, peripherals & lifecycle	Trio laptop refresh, iPad EOL review
+20445065	Devices, peripherals & lifecycle	AMD try-and-buy computers drivers/imaging
+20445604	Classroom, room & display technology	Classroom tech training for SCSU visitor
+20445597	D2L / LMS course support	Update lecture content in D2L
+20445296	Security & recurring IT ops	Monthly harvesting routine maintenance
+20444630	RFID badge & card access	Tech and ID card overview meet-and-greet
+20445534	RFID badge & card access	New student ID
+20445533	RFID badge & card access	New student ID card
+20445478	Account & access provisioning	Create local accounts on nursing laptops
+20445527	RFID badge & card access	Lost ID card
+20445385	Classroom, room & display technology	Faculty classroom safety training invites
+20444859	Software & licensing	Microsoft Project license/key on personal PC
+20445083	Devices, peripherals & lifecycle	Non-functioning keyboard in SEC 212
+20443136	Classroom, room & display technology	M2800 projector/control panel issues
+20442152	Thin client environment	M2700 thin client slow apps and connection loss
+20442592	Classroom, room & display technology	M1500 control panel display mapping issue
+20442153	Thin client environment	M2300 thin client hangs on Group Policy screen
+20442029	Classroom, room & display technology	M2200/M2100 duplicate display issue
+20441966	Classroom, room & display technology	M2500 black screen and display scaling
+20445514	RFID badge & card access	ID expired on old system
+20445505	D2L / LMS course support	D2L due dates and ALEK platform questions
+20444929	D2L / LMS course support	Hide second-half D2L course until start
+20444865	End-user helpdesk & printing	Misdirected interview request (general inquiry)
+20444852	RFID badge & card access	Card reader/door access questions
+20442335	Classroom, room & display technology	M1300 control panel extend-display issue
+20442590	Classroom, room & display technology	Extended display no-signal errors M1800
+20443020	Thin client environment	M2400 login freeze on group policy/black screen
+20442026	Thin client environment	M1900 login freeze
+20442025	Classroom, room & display technology	M2200/M2100 duplicate small display issue
+20442022	Thin client environment	M2500 login freeze and display issues
+20441964	Classroom, room & display technology	M2800 projector and instructor station issues
+20441954	Thin client environment	M2900 blackscreen delay at login
+20441926	Thin client environment	M2600 blackscreen delay at login
+20445195	Account & access provisioning	Guest accounts for SCSU class at PSPSC
+20445332	Devices, peripherals & lifecycle	Staff image laptop 2003949
+20439599	Devices, peripherals & lifecycle	Replace Milestone security camera system computer
+20443300	Account & access provisioning	Virtual account callback
+20445176	End-user helpdesk & printing	Student/instructor account sign-in guidance
+20445442	D2L / LMS course support	D2L discussion group changes for withdrawn student
+20444688	D2L / LMS course support	Gradebook display settings help
+20444594	RFID badge & card access	Upload Identisys ID card cross-reference list
+20445432	End-user helpdesk & printing	Convert Apple Pages document for student
+20445206	Devices, peripherals & lifecycle	Loaner laptops imaged/updated
+20445279	D2L / LMS course support	Gradebook help (voicemail)
+20445410	RFID badge & card access	Expired badge replacement
+20445394	RFID badge & card access	New student badge
+20441775	Network, servers & telecom	Holiday closure updates (phones, Webex hours, KBA)
+20445073	D2L / LMS course support	Reopen Summer 26 course for students
+20441354	Network, servers & telecom	PSPSC network testing
+20445314	D2L / LMS course support	Content discussion link issue
+20445308	D2L / LMS course support	Content conversion/transfer between courses
+20445307	D2L / LMS course support	Invalid link in D2L content (stray space)
+20445265	D2L / LMS course support	Assignments/discussions structure walkthrough
+20445264	Classroom, room & display technology	Room tech video playback follow-up
+20445262	End-user helpdesk & printing	Student thin client printing help
+20445259	D2L / LMS course support	Student asking about course access before start date
+20445260	Classroom, room & display technology	L210 room issues follow-up, Extron updates
+20445254	Thin client environment	HTC instructor cannot log into instructor station
+20445230	RFID badge & card access	Nursing badge reprint
+20445218	RFID badge & card access	Replacement ID
+20445205	Devices, peripherals & lifecycle	Laptops checked/cleaned/imaged/updated
+20442511	Security & recurring IT ops	Monthly vulnerability management functions
+20442435	Security & recurring IT ops	Monthly elevated-account review
+20445177	D2L / LMS course support	New content experience interface questions
+20445175	D2L / LMS course support	Class progress/login history explanation
+20445174	D2L / LMS course support	Content access review CJS 360-51 (LTI link issue)
+20445172	D2L / LMS course support	Student content access; stale release dates cleaned
+20445171	D2L / LMS course support	Duplicate assignment folder cleanup
+20445170	D2L / LMS course support	Video announcement posting help
+20445133	RFID badge & card access	Expired card replacement
+20443001	Account & access provisioning	Adobe account for new employee
+20444863	Classroom, room & display technology	Class-time technology assistance L210
+20442553	Account & access provisioning	Adobe CC account for new faculty
+20445069	RFID badge & card access	New student badge
+20445037	RFID badge & card access	New student badge
+20444321	Account & access provisioning	Update VDI desktop access for student worker
+20445013	End-user helpdesk & printing	Student reenrollment inquiry after course drop
+20445015	RFID badge & card access	New student badge
+20444517	Devices, peripherals & lifecycle	Loaner laptops cleaned/imaged
+20444242	Thin client environment	M1700 VM blank screen/login issues
+20442934	Classroom, room & display technology	M1300 control panel display mapping issue
+20444977	RFID badge & card access	New student badge
+20444550	Devices, peripherals & lifecycle	Loaner laptops imaged/updated
+20444455	Account & access provisioning	Copilot license assignment
+20444955	RFID badge & card access	Lost badge replacement
+20444954	RFID badge & card access	New student badge
+20444943	Classroom, room & display technology	Routine classroom checks
+20444332	Devices, peripherals & lifecycle	Loaner laptops cleaned/updated
+20444926	D2L / LMS course support	NURS 424 student groups help
+20444925	D2L / LMS course support	NURS 314 student groups help
+20442698	D2L / LMS course support	Course setup from syllabus assistance
+20444908	RFID badge & card access	New student badge
+20444907	RFID badge & card access	New student badge
+20444870	Devices, peripherals & lifecycle	Loaner laptops cleaned/imaged/returned
+20444820	End-user helpdesk & printing	Trackpad/copy-paste guidance for new laptop user
+20444819	D2L / LMS course support	Course copy for Writ 231
+20444803	Classroom, room & display technology	Routine classroom checks
+20444797	D2L / LMS course support	Downloading syllabus to share with admins
+20444699	Classroom, room & display technology	Class-time technology assistance NM L214
+20444795	D2L / LMS course support	Gradebook exemptions and QA issues MIS 335/635
+20444011	D2L / LMS course support	Weighted gradebook and discussion configuration
+20444777	Classroom, room & display technology	Routine classroom checks
+20444770	RFID badge & card access	First ID badge
+20442603	Security & recurring IT ops	Monthly 911 endpoint certification
+20444105	Devices, peripherals & lifecycle	Student loaner workstation setup FHL113
+20444098	Devices, peripherals & lifecycle	Loaner laptop cabinet setup FHL113
+20443907	Devices, peripherals & lifecycle	Laptop imaging and QC
+20442249	Account & access provisioning	Adobe account for new employee
+20444726	D2L / LMS course support	MKTG 343 group private forum visibility
+20444721	D2L / LMS course support	Course copy with discussion groups EDU 200
+20444719	Data, analytics & process improvement	Digital automation request (no details)
+20444717	RFID badge & card access	ID card mismatch, new card printed
+20444707	Classroom, room & display technology	Zoom co-host accommodation for interpreters
+20444682	Classroom, room & display technology	Routine classroom checks
+20444668	RFID badge & card access	First badge, identity verified
+20444654	End-user helpdesk & printing	Student printing/sign-in assistance
+20444641	RFID badge & card access	First badge
+20444168	Data, analytics & process improvement	Envisionware usage stats analysis
+20443939	Devices, peripherals & lifecycle	Standard dual-monitor workstation setup FH 148
+20444582	RFID badge & card access	New student badge
+20444581	RFID badge & card access	New student badge
+20444580	RFID badge & card access	New student badge
+20444575	RFID badge & card access	New student ID (former employee)
+20444574	RFID badge & card access	First badge
+20444573	RFID badge & card access	New student ID
+20444567	RFID badge & card access	New student badge
+20444553	RFID badge & card access	New student badge
+20444515	Devices, peripherals & lifecycle	Student loaner laptops (no details)
+20444523	D2L / LMS course support	New content experience questions
+20443130	Devices, peripherals & lifecycle	Loaner laptops reimaged/updated
+20444522	D2L / LMS course support	Course copy request
+20444520	D2L / LMS course support	Gradebook points correction
+20444519	D2L / LMS course support	McGraw Hill integration check; referred to publisher
+20444516	D2L / LMS course support	Gradebook setup per syllabus
+20439595	RFID badge & card access	Guest accounts for PSPSC summer semester
+20444444	RFID badge & card access	New student ID
+20443918	Network, servers & telecom	Sharelink classroom port/VLAN configuration
+20444435	D2L / LMS course support	Activate Barnes & Noble First Day link in courses
+20443640	D2L / LMS course support	Clean up old D2L enrollments/trainings
+20443935	Classroom, room & display technology	Configure rooms for ShareLink/Zoom
+20444413	Classroom, room & display technology	Zoom breakout room coaching for instructor
+20444412	D2L / LMS course support	Quiz creation and gradebook discussion
+20444334	D2L / LMS course support	Reset course back to shell after double import
+20444373	RFID badge & card access	New staff badge
+20444355	RFID badge & card access	New student badge
+20444294	RFID badge & card access	New student badge
+20444293	RFID badge & card access	New student badge
+20444292	RFID badge & card access	New student badge
+20444291	RFID badge & card access	New student badge
+20444290	D2L / LMS course support	Course merge request
+20444287	D2L / LMS course support	General/personal Q&A setup
+20442615	Account & access provisioning	Copilot license grant
+20444261	Software & licensing	XAMAPP download on loaner laptop
+20443708	Devices, peripherals & lifecycle	Office monitor setup SJH 208
+20443790	D2L / LMS course support	D2L technical course consult DSCI 434
+20444254	RFID badge & card access	New student badge
+20444249	RFID badge & card access	New badge
+20444248	RFID badge & card access	ID reprint
+20444247	RFID badge & card access	New student badge
+20443912	D2L / LMS course support	Excel supplemental table in D2L assignment
+20444241	RFID badge & card access	New student badge
+20444240	RFID badge & card access	New student badge
+20444232	RFID badge & card access	First ID badge
+20444228	RFID badge & card access	New student badge
+20444222	RFID badge & card access	New student badge
+20444220	RFID badge & card access	New student badge
+20444215	RFID badge & card access	New student badge
+20444214	RFID badge & card access	New student badge
+20444211	RFID badge & card access	New student badge
+20444210	RFID badge & card access	New student badge
+20444207	RFID badge & card access	Badge reprint
+20444204	RFID badge & card access	New badge
+20444201	RFID badge & card access	New badge
+20444186	RFID badge & card access	First badge
+20444184	RFID badge & card access	First badge
+20444183	RFID badge & card access	First badge
+20444182	RFID badge & card access	First badge
+20443969	D2L / LMS course support	Respondus LDB enablement requests
+20444181	RFID badge & card access	First badge
+20444180	RFID badge & card access	First badge
+20444177	RFID badge & card access	First badge
+20444176	RFID badge & card access	First badge
+20444175	RFID badge & card access	First badge
+20442182	Knowledge base & web content	Update KBA hours for fall
+20444083	D2L / LMS course support	Respondus LDB enablement
+20444039	RFID badge & card access	ID card activation question
+20444024	D2L / LMS course support	Private discussion board setup
+20444001	RFID badge & card access	Lost badge replacement
+20443998	RFID badge & card access	New student ID
+20443997	D2L / LMS course support	Personal Q&A setup DENH 410
+20443996	RFID badge & card access	New student ID
+20443987	Classroom, room & display technology	Routine classroom checks
+20443982	D2L / LMS course support	Syllabus and lecture content updates
+20443979	RFID badge & card access	First ID
+20443299	D2L / LMS course support	Gradebook assistance ACCT 512-50
+20443968	RFID badge & card access	First ID badge
+20442056	D2L / LMS course support	Schedule D2L setup/grading help
+20443955	RFID badge & card access	First ID request
+20443952	D2L / LMS course support	Course merge and copy Psyc 360 PLAs
+20443941	D2L / LMS course support	General & personal Q&A setup NURS 410
+20443940	RFID badge & card access	First ID request
+20443925	RFID badge & card access	Replacement ID
+20443420	Classroom, room & display technology	M2400 projector glitching/green dots
+20443902	D2L / LMS course support	Student course access before opening
+20443885	RFID badge & card access	First ID
+20443869	D2L / LMS course support	NCE assignment folder guidance
+20443849	D2L / LMS course support	VoiceThread replacement consultation
+20443844	RFID badge & card access	New student ID
+20443841	D2L / LMS course support	Add files to 3 courses
+20443831	RFID badge & card access	First ID request
+20443830	RFID badge & card access	First ID request
+20443812	D2L / LMS course support	Course setup ETHS 304-50 from summer copy
+20443822	RFID badge & card access	First ID request
+20443820	RFID badge & card access	First ID request
+20443802	D2L / LMS course support	Upload 3 new syllabi
+20443273	End-user helpdesk & printing	Printer move NM to FH; update Print Management/Papercut
+20443770	D2L / LMS course support	NCE pre-semester consultation
+20443743	RFID badge & card access	New student badge
+20443742	D2L / LMS course support	Weekly assignment folder setup
+20443735	D2L / LMS course support	How to update a document in D2L
+20443716	RFID badge & card access	New student badge
+20443680	RFID badge & card access	Badge replacement (suite/parking access)
+20443662	D2L / LMS course support	Course reset and copy MIS 100
+20443627	Classroom, room & display technology	Post-upgrade room check 107
+20443626	Classroom, room & display technology	Post-upgrade room check 106
+20443486	Classroom, room & display technology	UED meeting room location change notice
+20443618	RFID badge & card access	New student badge
+20443610	RFID badge & card access	New student badge
+20443574	D2L / LMS course support	First Day link placement
+20443571	D2L / LMS course support	First Day links and bookstore email
+20443548	RFID badge & card access	New student badge
+20443543	RFID badge & card access	New student badge
+20441550	Data, analytics & process improvement	ISRS database tables for download/update
+20441674	D2L / LMS course support	Replicate UTP Student Handbook into D2L lessons
+20442915	Classroom, room & display technology	Headset/mic request for library study room meetings
+20442917	Account & access provisioning	Webex account for extension
+20442935	Devices, peripherals & lifecycle	Borrowed laptop charger for final exam
+20443469	RFID badge & card access	Replacing old ID
+20443468	RFID badge & card access	First ID
+20443007	D2L / LMS course support	Drop lowest score gradebook setting
+20443438	RFID badge & card access	New student badge
+20443435	RFID badge & card access	New student badge
+20443026	D2L / LMS course support	Grading scheme for CompTIA exam score
+20443424	RFID badge & card access	First ID request, verified
+20443421	RFID badge & card access	New student badge
+20443414	RFID badge & card access	New student badge
+20443412	RFID badge & card access	New student badge
+20443086	Devices, peripherals & lifecycle	Loaner laptops cleaned/imaged/returned
+20443105	Devices, peripherals & lifecycle	Loaner laptop replacements
+20443127	D2L / LMS course support	Barnes & Noble First Day setup MATH 115-50
+20443409	D2L / LMS course support	Discussion topic visibility help
+20443235	D2L / LMS course support	In-person written assignment integrity (LDB) solution
+20443406	RFID badge & card access	New student badge
+20443405	D2L / LMS course support	Course copy (no details)
+20443399	RFID badge & card access	New student badge
+20443398	RFID badge & card access	Library printer issue; badge reprinted
+20443388	RFID badge & card access	New student badge
+20443375	RFID badge & card access	Replacement ID
+20443368	D2L / LMS course support	Student/instructor private discussion forums
+20443367	RFID badge & card access	Wist ID (badge)
+20443366	D2L / LMS course support	Delete grade item NURS 314
+20443310	Devices, peripherals & lifecycle	Install docking station in office
+20443285	D2L / LMS course support	Enrollment concern and content question MIS100-55
+20442820	D2L / LMS course support	Course copy/interface change assistance CHEM 108
+20443238	D2L / LMS course support	Packback and gradebook setup PSYC 331/405
+20443112	Data, analytics & process improvement	Biweekly executive status feed updates
+20443221	Classroom, room & display technology	Routine classroom checks
+20443208	D2L / LMS course support	Gradebook percentages-to-numbers change
+20443173	D2L / LMS course support	Course merge and enrollment question
+20443165	RFID badge & card access	New security officer badge
+20443132	RFID badge & card access	Old ID replacement
+20443114	RFID badge & card access	New staff member badge
+20443091	RFID badge & card access	New employee badge
+20443084	RFID badge & card access	New student ID
+20443083	RFID badge & card access	New student badge
+20443082	RFID badge & card access	New student badge
+20443079	RFID badge & card access	Replacement badge
+20443073	RFID badge & card access	New student badge
+20443070	RFID badge & card access	First badge request
+20443064	D2L / LMS course support	HSVP 308 course updates
+20443059	RFID badge & card access	New student badge
+20443053	RFID badge & card access	New student badge
+20443052	RFID badge & card access	New employee badge
+20443049	RFID badge & card access	New employee ID
+20443048	RFID badge & card access	New employee ID
+20443046	RFID badge & card access	New employee ID
+20442798	Security & recurring IT ops	Monthly harvesting routine maintenance
+20442013	Devices, peripherals & lifecycle	Recurring faculty laptop issues
+20442997	RFID badge & card access	New ID
+20442991	RFID badge & card access	New ID
+20442951	D2L / LMS course support	Private Q&A discussions setup
+20442938	D2L / LMS course support	Course shell merge
+20442919	D2L / LMS course support	Course reset, copy, release conditions DENH 600
+20442903	RFID badge & card access	First badge request
+20442902	RFID badge & card access	First ID request
+20442859	D2L / LMS course support	Private Q&A discussions NURS 424/425
+20442533	Devices, peripherals & lifecycle	Replace Dell dock with StarTech dock
+20442325	Account & access provisioning	Disabled HTC student account blocking thin client sign-in
+20442874	RFID badge & card access	New CSG worker badge
+20442852	D2L / LMS course support	Course reset MIS380
+20440894	Security & recurring IT ops	Monthly 911 endpoint certification
+20442184	Network, servers & telecom	Update Webex phone hours
+20442775	Account & access provisioning	Adobe account for new faculty
+20442567	Classroom, room & display technology	SCJ meeting room 104 support
+20442425	D2L / LMS course support	Enable Zoom external tool in D2L courses
+20442682	Account & access provisioning	Student TC login issue; temp guest account provided
+20442762	Classroom, room & display technology	Routine classroom checks
+20442756	RFID badge & card access	New student ID
+20442732	D2L / LMS course support	HSER 455 course setup updates
+20442731	RFID badge & card access	New ID
+20442730	RFID badge & card access	New ID
+20442702	D2L / LMS course support	Create discussion for WRIT 131-01
+20442676	D2L / LMS course support	HSER 346 fall course updates
+20442669	D2L / LMS course support	Course merge BIOL/ESCI 417
+20442636	RFID badge & card access	New staff member badge
+20442631	RFID badge & card access	New student badge
+20441022	Thin client environment	Student login issue on HTC computers
+20442616	RFID badge & card access	New badge request
+20442566	RFID badge & card access	New student card
+20442547	RFID badge & card access	Badge not working for parking ramp
+20442493	D2L / LMS course support	Discussion visibility HSCD 630-51
+20442522	Devices, peripherals & lifecycle	Hard drive disposal certification
+20442314	Account & access provisioning	Adobe ID creation (federated, Mac)
+20442316	Account & access provisioning	Adobe ID creation for faculty Mac
+20442482	D2L / LMS course support	Temporary D2L account and dev site for new CF
+20442174	D2L / LMS course support	Update Norton external links for new book edition
+20442035	Data, analytics & process improvement	Digital automation request (no details)
+20441095	Devices, peripherals & lifecycle	iPads returned for update checks
+20442461	D2L / LMS course support	D2L participation verification (fraud check)
+20442452	D2L / LMS course support	D2L participation verification
+20442406	Classroom, room & display technology	Routine classroom checks
+20442348	D2L / LMS course support	Personal Q&A discussions NURS 647
+20442293	Account & access provisioning	Adobe account for new faculty
+20442057	Account & access provisioning	Activate student worker email accounts
+20442290	RFID badge & card access	New staff member badge
+20441722	Knowledge base & web content	Refresh CDATS content with TDx KB links
+20442275	Classroom, room & display technology	Update dept Owl
+20442027	Software & licensing	Adobe CC not deploying via OU during imaging
+20441343	Devices, peripherals & lifecycle	Desktop imaging request
+20442273	RFID badge & card access	Expired card extended/tested
+20442232	D2L / LMS course support	Content statistics/reports in NCE
+20442208	RFID badge & card access	New student badge
+20442206	RFID badge & card access	New student badge
+20442204	RFID badge & card access	New student badge
+20442175	D2L / LMS course support	Course merge HSER 368
+20442023	Thin client environment	M2900 lost connection; power cycle fixed login
+20442134	RFID badge & card access	New student badge
+20442131	D2L / LMS course support	Course updates (B&N, modules, files)
+20440940	Network, servers & telecom	Firewall rules for PrintAware auditing app
+20441106	Security & recurring IT ops	Monthly vulnerability management functions
+20441049	Security & recurring IT ops	Monthly elevated-account review
+20441274	Account & access provisioning	Webex license for student worker
+20441999	Account & access provisioning	Adobe account for new faculty
+20441998	Account & access provisioning	Adobe account for new faculty
+20442062	Classroom, room & display technology	Projector replacement in 103
+20442061	Classroom, room & display technology	Routine classroom checks
+20442058	D2L / LMS course support	Content module and discussion help HSCD 630
+20441458	Classroom, room & display technology	USB-C Mac display issue LIB 306
+20442028	Thin client environment	Gpupdate failing on PSPSC instructor stations
+20441342	Devices, peripherals & lifecycle	Desktop imaging task sequence failure
+20441663	D2L / LMS course support	Eliminate old redundant D2L courses
+20441621	End-user helpdesk & printing	Convert Pages document for student
+20441965	Classroom, room & display technology	M2800 rear TV left on
+20441914	D2L / LMS course support	Gradebook and assignments HSER 455
+20441907	RFID badge & card access	New badge (faded picture)
+20441888	RFID badge & card access	Replacement badge
+20441879	Account & access provisioning	Adobe Express account request
+20441601	Thin client environment	M2700 IS labs black screen
+20441720	Devices, peripherals & lifecycle	Laptop imaging request
+20440680	RFID badge & card access	New badge with identity verification
+20441540	Account & access provisioning	Vendor guest login for IVS installation
+20440635	Network, servers & telecom	Holiday closure updates
+20441776	RFID badge & card access	New student badge
+20441245	Thin client environment	IS login freeze; projector power cycle
+20441639	Account & access provisioning	Adobe CC account for new employee
+20441678	D2L / LMS course support	Course copy MKTG 600 sp27
+20441465	Devices, peripherals & lifecycle	Laptop imaging request
+20441706	Classroom, room & display technology	Routine classroom checks (black screen reported)
+20441155	D2L / LMS course support	Genio integration in D2L
+20441451	Devices, peripherals & lifecycle	Loaner laptops imaged/returned
+20441582	Devices, peripherals & lifecycle	Upgrade unsupported Mac OS
+20441079	Classroom, room & display technology	Lecture capture mode display issues in hyflex rooms
+20440324	Knowledge base & web content	Mission and Vision nomination web form
+20441634	D2L / LMS course support	D2L content help HSER 346
+20441568	RFID badge & card access	New staff ID
+20441517	RFID badge & card access	New badge request
+20441506	Devices, peripherals & lifecycle	Wired mouse request FH 336
+20441504	RFID badge & card access	New student card
+20439520	Security & recurring IT ops	Monthly elevated-account review
+20439601	Security & recurring IT ops	Monthly vulnerability management
+20440388	Software & licensing	Admin credentials needed for VirtualBox on loaner
+20441217	Devices, peripherals & lifecycle	Windows reimage/upgrade for travel
+20441403	RFID badge & card access	Nursing student badge
+20441402	RFID badge & card access	New student ID
+20441394	RFID badge & card access	New student badge
+20441252	End-user helpdesk & printing	Student help with virtual meeting assignment
+20441362	Classroom, room & display technology	Routine classroom checks
+20441349	Classroom, room & display technology	Doc cam swap and inventory update
+20441028	D2L / LMS course support	HIST 333 gradebook/discussion updates
+20441331	D2L / LMS course support	Journal assignment design consultation
+20441319	Classroom, room & display technology	Wall TV display left on, power cycle
+20441320	Thin client environment	Black login screen on instructor station
+20441314	Classroom, room & display technology	Big TV "room unavailable"; power cycle
+20441312	D2L / LMS course support	Student examples module HSER 346
+20441296	Thin client environment	Instructor lab login issue M1900
+20440888	Devices, peripherals & lifecycle	Laptop imaging failure (BIOS/RAID)
+20440622	Network, servers & telecom	Classroom Cisco phone installs
+20440093	End-user helpdesk & printing	Student printing issues at MEC
+20441278	RFID badge & card access	Lost card replacement
+20441247	RFID badge & card access	New student ID
+20441246	RFID badge & card access	New student ID
+20441036	Devices, peripherals & lifecycle	Imaging issue with two laptops
+20441207	RFID badge & card access	Worn out ID replacement
+20441197	RFID badge & card access	ID picture reprint
+20440882	Classroom, room & display technology	Projector adapter question PSPSC
+20440403	Devices, peripherals & lifecycle	QC laptops and test Adobe deployment
+20441104	D2L / LMS course support	Student examples module HSER 346
+20440889	Classroom, room & display technology	M2800 wall TV display on repeatedly
+20440825	Account & access provisioning	Adobe CC account and install
+20440927	Network, servers & telecom	"Domain isn't available" docked laptop login/eduroam
+20441038	Security & recurring IT ops	Monthly harvesting routine maintenance
+20441034	Devices, peripherals & lifecycle	Monitor move to office setup
+20441035	Classroom, room & display technology	M1900 audio output misselection
+20441037	Devices, peripherals & lifecycle	Laptop imaging for staff
+20441033	Classroom, room & display technology	Routine classroom checks
+20440978	D2L / LMS course support	D2L content help HSER 346
+20440970	D2L / LMS course support	Fraudulent student account dropped confirmation
+20440965	Classroom, room & display technology	Doc cam not turning on M1500
+20440962	Classroom, room & display technology	Audio driver reference paper replacement M1800
+20440404	Devices, peripherals & lifecycle	Laptop imaging batch MEC
+20440697	Devices, peripherals & lifecycle	Laptop imaging batch MPLS
+20440875	Knowledge base & web content	KBA update: VoiceThread article for NCE
+20440800	Knowledge base & web content	(TEST) USO web page updates
+20440473	Network, servers & telecom	Staff laptop Wi-Fi connectivity from home
+20440829	Account & access provisioning	Former student temporary email access
+20440830	Account & access provisioning	Former student temporary email access (duplicate)
+20440827	End-user helpdesk & printing	Bomgar remote support link test
+20440821	D2L / LMS course support	Special access quiz due date/exam reopening
+20440500	RFID badge & card access	IET suite access cards
+20440562	D2L / LMS course support	Gradebook bonus grade items
+20440778	RFID badge & card access	New student badge
+20440733	Classroom, room & display technology	Classroom breakdown/cable cleanup project
+20439688	Security & recurring IT ops	Monthly 911 endpoint certification
+20440447	Network, servers & telecom	Allow Scope iPad on Metro_Legacy Wi-Fi
+20440028	Devices, peripherals & lifecycle	Instructor station imaging
+20440029	Devices, peripherals & lifecycle	Instructor station imaging
+20440650	Knowledge base & web content	KBA update: Respondus second camera article
+20440570	Account & access provisioning	Adobe account for new employee
+20440094	Classroom, room & display technology	Owl camera request for round-table class
+20440569	D2L / LMS course support	New CF course access/sandbox
+20440472	Network, servers & telecom	Staff laptop Wi-Fi problem from home
+20440615	RFID badge & card access	Lost nursing badge replacement
+20440088	D2L / LMS course support	Quiz grade formula help
+20439536	RFID badge & card access	Blue Zone access for new HR hire
+20440477	RFID badge & card access	New student badge
+20440219	RFID badge & card access	Student worker door access restored
+20440469	RFID badge & card access	New badge
+20440461	RFID badge & card access	New student badge
+20440459	RFID badge & card access	New badge
+20439907	Account & access provisioning	Login issue with minnstate.edu account
+20440400	RFID badge & card access	New student badge
+20440236	Classroom, room & display technology	Speaker/mic name changes room 104
+20440309	RFID badge & card access	New badge request
+20439930	Devices, peripherals & lifecycle	Remove assets from ASM and Jamf
+20440008	Devices, peripherals & lifecycle	Student loaner imaging/updates
+20439960	D2L / LMS course support	Limited group discussion check NURS 398
+20439924	Devices, peripherals & lifecycle	Student loaner imaging/updates
+20440138	Devices, peripherals & lifecycle	Laptop imaging for LCR
+20440139	Devices, peripherals & lifecycle	Laptop scrub for STP
+20440228	RFID badge & card access	New student badge
+20440227	RFID badge & card access	New CSG worker badge
+20439554	Devices, peripherals & lifecycle	Loaner laptop diagnostics/updates
+20440211	RFID badge & card access	New student ID
+20439844	Classroom, room & display technology	Desktop in 205 not turning on
+20440136	Thin client environment	Instructor unable to log into technology
+20439827	Security & recurring IT ops	Monthly harvesting routine maintenance
+20440067	Classroom, room & display technology	Determine tech availability for class camera need
+20440083	D2L / LMS course support	Flagged fraud student handling
+20440076	D2L / LMS course support	Incomplete enrollment access for dropped student
+20439615	Devices, peripherals & lifecycle	E-waste disposal coordination
+20439986	Devices, peripherals & lifecycle	Manual Mac OS upgrade for auditorium booth iMac
+20440048	RFID badge & card access	New badge
+20440038	Knowledge base & web content	Review/update HyFlex teaching KBA
+20439977	D2L / LMS course support	Content updates HSER 346
+20439967	D2L / LMS course support	D2L participation question
+20439929	Knowledge base & web content	Consolidate Respondus LDB KB articles
+20439923	RFID badge & card access	New officer badge
+20439809	Thin client environment	Missing MNcrash program on classroom desktop
+20439523	RFID badge & card access	Student worker card access restored
+20439618	Account & access provisioning	Student worker A1 license group
+20439846	Devices, peripherals & lifecycle	Storage room cable cleanup
+20439843	End-user helpdesk & printing	Student web print help; broken printer ethernet cable
+20439841	D2L / LMS course support	Export quizzes as Word documents
+20439818	Classroom, room & display technology	Multi-room faculty assistance (Wi-Fi, audio, projector)
+20439819	Devices, peripherals & lifecycle	IT storage cleaning for recycling
+20439765	D2L / LMS course support	Combined D2L site for two ACCT 340 sections
+20439585	Account & access provisioning	TDX access for student worker
+20439533	Account & access provisioning	Adobe account for new employee
+20439661	D2L / LMS course support	D2L participation question IDST 380-50
